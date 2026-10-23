@@ -1,0 +1,43 @@
+{
+  "_note": "Fixtures for tests/test_g2g3g4.py. Chinese kept out of Python source. Values were observed on the real code BEFORE the 2026-10-15 fix (see DSH-output remediation report); they are the no-regression reference for the normal samples.",
+  "hs_out_of_scope": ["量子芯片", "月球土壤"],
+  "hs_must_keep": [
+    ["智能手机", "8517.1300"],
+    ["保温杯", "9617.0090"],
+    ["啤酒", "2203.0000"],
+    ["无人机", "8806.2110"],
+    ["咖啡", "0901.2100"],
+    ["棉制T恤", "6109.1000"],
+    ["笔记本电脑", "8471.3090"],
+    ["口红", "3304.1000"],
+    ["不锈钢保温杯", "9617.0090"],
+    ["小轿车", "8703.2130"]
+  ],
+  "hs_clearly_low": [
+    ["元宇宙眼镜", 100.0]
+  ],
+  "chapter_out_of_scope": ["量子芯片", "月球土壤", "反物质引擎"],
+  "chapter_must_keep": [
+    ["鸡胗", "NOTE-008"],
+    ["医用口罩", "NOTE-016"],
+    ["光伏焊带", "NOTE-015"],
+    ["电子保温杯", "NOTE-010"]
+  ],
+  "tools_allowed": [
+    ["search_hs_code", {"query": "保温杯", "top_k": 3}],
+    ["scan_risk", {"keywords": ["低价进口", "关联公司"]}],
+    ["search_regulation", {"query": "完税价格", "top_k": 3}],
+    ["search_classification_decision", {"query": "光伏焊带"}],
+    ["search_origin_rules", {"list_agreements": true}],
+    ["search_origin_rules", {"hs_code": "8471.3090"}],
+    ["search_invalid_decisions", {"decision_ids": ["Z2006-0706"]}],
+    ["search_boundary_rules", {"query": "鸡胗"}],
+    ["search_chapter_notes", {"query": "鸡胗", "top_k": 3}]
+  ],
+  "tools_rejected": [
+    ["get_tax_rate", {"hs_code": "8471.3090"}],
+    ["search_regulations", {"query": "完税价格"}],
+    ["run_shell", {"cmd": "id"}],
+    ["search_hs_code", {"query": "a", "shell": "b"}]
+  ]
+}

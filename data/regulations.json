@@ -1,0 +1,211 @@
+[
+  {
+    "regId": "R-A-BASE",
+    "lawName": "中华人民共和国海关确定进出口货物计税价格办法",
+    "orderNo": "海关总署令第213号（2024年第273号令修正）",
+    "article": "第五条",
+    "topic": "price",
+    "text": "【要旨·待核对原文】进口货物的计税价格以成交价格为基础确定，并应包括货物运抵境内输入地点起卸前的运输及其相关费用、保险费。",
+    "sourceUrl": "http://www.customs.gov.cn/eportal/fileDir/customs/resource/cms/2024/11/2024113015094779583.pdf",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-A-RELATION",
+    "lawName": "中华人民共和国海关确定进出口货物计税价格办法",
+    "orderNo": "海关总署令第213号（2024年第273号令修正）",
+    "article": "第十七条、第十八条",
+    "topic": "price",
+    "text": "【要旨·待核对原文】买卖双方存在特殊关系的，纳税义务人应如实申报；特殊关系影响成交价格的，海关不予接受其申报价格，依次按规定方法估价。",
+    "sourceUrl": "http://www.customs.gov.cn/eportal/fileDir/customs/resource/cms/2024/11/2024113015094779583.pdf",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-A-ROYALTY",
+    "lawName": "中华人民共和国海关确定进出口货物计税价格办法",
+    "orderNo": "海关总署令第213号（2024年第273号令修正）",
+    "article": "第十一条、第十三条",
+    "topic": "price",
+    "text": "【要旨·待核对原文】由买方直接或间接支付、与进口货物有关且构成该货物向境内销售条件的特许权使用费，应计入计税价格。",
+    "sourceUrl": "http://www.customs.gov.cn/eportal/fileDir/customs/resource/cms/2024/11/2024113015094779583.pdf",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-A-ADD",
+    "lawName": "中华人民共和国海关确定进出口货物计税价格办法",
+    "orderNo": "海关总署令第213号（2024年第273号令修正）",
+    "article": "第十一条",
+    "topic": "price",
+    "text": "【要旨·待核对原文】由买方负担的佣金（购货佣金除外）、容器费、包装费、协助价值等，未计入成交价格的应调增计入计税价格。",
+    "sourceUrl": "http://www.customs.gov.cn/eportal/fileDir/customs/resource/cms/2024/11/2024113015094779583.pdf",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-A-PROCEEDS",
+    "lawName": "中华人民共和国海关确定进出口货物计税价格办法",
+    "orderNo": "海关总署令第213号（2024年第273号令修正）",
+    "article": "第十一条第（四）项",
+    "topic": "price",
+    "text": "【要旨·待核对原文】卖方直接或间接获得买方因转售、处置或使用进口货物而产生的任何收益，该部分收益应计入计税价格。",
+    "sourceUrl": "http://www.customs.gov.cn/eportal/fileDir/customs/resource/cms/2024/11/2024113015094779583.pdf",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-B-CLASSIFY",
+    "lawName": "中华人民共和国海关进出口货物商品归类管理规定",
+    "orderNo": "海关总署令第252号（2024年第273号令修正）",
+    "article": "相关条款",
+    "topic": "classify",
+    "text": "【要旨·待核对原文】纳税义务人应依法如实、准确申报商品归类，并对申报归类的准确性负责；归类要素应申报完整。",
+    "sourceUrl": "http://www.customs.gov.cn/customs/302249/zfxxgk/hggzk/index.html",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-B-GIR2",
+    "lawName": "《进出口税则》归类总规则",
+    "orderNo": "归类总规则二（一）",
+    "article": "规则二（一）",
+    "topic": "classify",
+    "text": "【要旨·待核对原文】品目所列货物应视为包括该货物的不完整品、未制成品及未组装或拆散件，只要其已具有完整品或制成品的基本特征。",
+    "sourceUrl": "http://www.customs.gov.cn/customs/302249/zfxxgk/hggzk/index.html",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-B-GIR3",
+    "lawName": "《进出口税则》归类总规则",
+    "orderNo": "归类总规则三",
+    "article": "规则三",
+    "topic": "classify",
+    "text": "【要旨·待核对原文】混合物、组合货物当看似可归入多个品目时，按最具体描述、基本特征原则归类，不能确定时从后归类。",
+    "sourceUrl": "http://www.customs.gov.cn/customs/302249/zfxxgk/hggzk/index.html",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-B-PRERULING",
+    "lawName": "中华人民共和国海关预裁定管理暂行办法",
+    "orderNo": "海关总署令第236号（经262号、273号令修正）",
+    "article": "相关条款",
+    "topic": "classify",
+    "text": "【要旨·待核对原文】企业可在货物进出口前，就商品归类等事项向海关申请预裁定，预裁定决定有效期内对申请人具有约束力。",
+    "sourceUrl": "http://www.customs.gov.cn/customs/302249/zfxxgk/hggzk/index.html",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-C-ORIGIN",
+    "lawName": "中华人民共和国进出口货物原产地条例",
+    "orderNo": "国务院令",
+    "article": "相关条款",
+    "topic": "origin",
+    "text": "【要旨·待核对原文】享受协定税率须符合相应优惠贸易协定原产地规则，并持有效原产地证书/声明，满足直接运输要求。",
+    "sourceUrl": "https://flk.npc.gov.cn",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-C-SUBSTANTIAL",
+    "lawName": "优惠原产地管理规定及各自贸协定",
+    "orderNo": "署令及各FTA",
+    "article": "实质性改变标准",
+    "topic": "origin",
+    "text": "【要旨·待核对原文】原产地按完全获得或实质性改变（区域价值成分RVC、税则归类改变CTC、特定加工工序等）标准判定，第三方简单加工/中转不改变原产地。",
+    "sourceUrl": "http://www.customs.gov.cn",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-D-PROCESS",
+    "lawName": "中华人民共和国海关加工贸易货物监管办法",
+    "orderNo": "海关总署令（以规章库现行版为准）",
+    "article": "相关条款",
+    "topic": "processing",
+    "text": "【要旨·待核对原文】加工贸易货物应专料专用、账实相符；保税货物未经海关许可不得擅自销售、转让、抵押、质押、留置或移作他用。",
+    "sourceUrl": "http://www.customs.gov.cn/customs/302249/zfxxgk/hggzk/index.html",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-D-CONSUMPTION",
+    "lawName": "中华人民共和国海关加工贸易单耗管理办法",
+    "orderNo": "海关总署令",
+    "article": "相关条款",
+    "topic": "processing",
+    "text": "【要旨·待核对原文】单耗应如实申报并符合单耗标准；海关可对单耗进行核定，单耗异常且无正当理由将被调整。",
+    "sourceUrl": "http://www.customs.gov.cn/customs/302249/zfxxgk/hggzk/index.html",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-E-REDUCE",
+    "lawName": "中华人民共和国海关进出口货物减免税管理办法",
+    "orderNo": "海关总署令第179号（以现行版为准）",
+    "article": "监管年限相关条款",
+    "topic": "exemption",
+    "text": "【要旨·待核对原文】减免税货物在海关监管年限内，未经海关许可不得擅自转让、抵押、移作他用或变更使用地点；监管期内解除监管应按规定补税。",
+    "sourceUrl": "http://www.customs.gov.cn/customs/302249/zfxxgk/hggzk/index.html",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-F-LICENSE",
+    "lawName": "进出口许可证件管理规定及当年目录",
+    "orderNo": "相关规定（以当年目录为准）",
+    "article": "先证后货",
+    "topic": "control",
+    "text": "【要旨·待核对原文】属于许可证件管理范围的货物，应在进出口时交验相应许可证件，做到\"先证后货、证货相符\"。",
+    "sourceUrl": "http://www.customs.gov.cn",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-F-DECLARE",
+    "lawName": "中华人民共和国海关行政处罚实施条例",
+    "orderNo": "国务院令",
+    "article": "申报不实相关条款",
+    "topic": "control",
+    "text": "【要旨·待核对原文】进出口货物申报不实影响海关监管秩序、税款征收或许可证管理的，依法予以行政处罚；单货相符、单单相符是基本义务。",
+    "sourceUrl": "https://flk.npc.gov.cn",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-G-CREDIT",
+    "lawName": "中华人民共和国海关注册登记和备案企业信用管理办法",
+    "orderNo": "海关总署令第282号（2026.4.1施行）",
+    "article": "信用分级相关条款",
+    "topic": "credit",
+    "text": "【要旨·待核对原文】海关按信用状况将企业分为高级认证企业、一般认证企业、一般信用企业和失信企业，实施差异化监管；失信企业适用较高查验率与严密监管。",
+    "sourceUrl": "http://www.customs.gov.cn/customs/302249/zfxxgk/hggzk/index.html",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-DISCLOSE-REG",
+    "lawName": "中华人民共和国海关稽查条例实施办法",
+    "orderNo": "海关总署令第230号",
+    "article": "第二十五条至第二十七条",
+    "topic": "disclosure",
+    "text": "【要旨·待核对原文】企业主动书面报告违规行为并接受处理的可认定为主动披露；主动披露的应从轻或减轻处罚，违法轻微并及时纠正、未造成危害后果的不予处罚；主动披露并补缴税款的可减免滞纳金。",
+    "sourceUrl": "http://www.customs.gov.cn/customs/2016-10/14/article_2025121221035684698.html",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  },
+  {
+    "regId": "R-DISCLOSE-194",
+    "lawName": "海关总署公告2025年第194号（关于处理主动披露违规行为有关事项的公告）",
+    "orderNo": "海关总署公告2025年第194号",
+    "article": "不予处罚情形",
+    "topic": "disclosure",
+    "text": "【要旨·待核对原文】公告列明了主动披露不予行政处罚的具体适用范围、时限与金额条件；涉税违规主动披露并及时改正的，可依法申请减免税款滞纳金。具体以公告原文为准。",
+    "sourceUrl": "http://www.customs.gov.cn/customs/2025-09/28/article_2025121223530318126.html",
+    "validStatus": "现行有效",
+    "checkedAt": "2026-09-07"
+  }
+]

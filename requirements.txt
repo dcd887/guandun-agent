@@ -1,0 +1,12 @@
+# 关盾 Agent 运行依赖（2026-10-14 整改：补上界，删除代码中未 import 的依赖）
+#
+# 说明：
+#  - gradio 6.x 的 Chatbot 事件签名与 4.x 不同，app.py 已按 6.x messages 格式编写
+#    （见 app.py::chat_fn 注释），故上界放到 <7。
+#  - fastapi / uvicorn 已从本文件移除：全仓库无任何 import（旧版遗留依赖）。
+#    若你的部署平台要求显式声明，请按平台模板另建 requirements-platform.txt 添加。
+gradio>=4.0.0,<7.0.0
+dashscope>=1.20.0,<2.0.0
+python-dotenv>=1.0.0,<2.0.0
+requests>=2.28.0,<3.0.0
+numpy>=1.24.0,<3.0.0

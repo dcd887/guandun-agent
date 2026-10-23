@@ -1,0 +1,74 @@
+{
+  "_note": "Dataset-4 fixtures: cache / degrade / confidence. 'mixes' drives the confidence table test; all 12 tool-log shapes are exercised by calling agent.orchestrator.compute_confidence for real.",
+  "no_evidence": {
+    "query": "工业用不锈钢反应釜的归类",
+    "expect": {"score": 0.20, "level": "低", "need_human": true}
+  },
+  "direct_new": {
+    "query": "导热凝胶",
+    "decision": {"decision_id": "R-2-5300-2026-0085", "year": 2026, "name": "导热凝胶"},
+    "expect": {"score": 0.92, "level": "高", "need_human": false}
+  },
+  "related_only": {
+    "query": "导热凝胶",
+    "decision": {"decision_id": "W2020-9", "year": 2020, "name": "其他商品名称"},
+    "expect": {"score": 0.62, "level": "中", "need_human": true}
+  },
+  "info_insufficient": {
+    "query": "成分和用途都不明确",
+    "decision": {"decision_id": "R-2-5300-2026-0085", "year": 2026, "name": "导热凝胶"},
+    "expect": {"max_score": 0.35, "level": "低", "need_human": true}
+  },
+  "mixes": [
+    {"key": "none", "decision": null, "boundary": false, "note": false, "hs_score": null,
+     "query": "工业用不锈钢反应釜的归类", "expect_score": 0.20},
+    {"key": "direct_new", "decision": {"decision_id": "W2025-1", "year": 2025, "name": "导热凝胶"},
+     "boundary": false, "note": false, "hs_score": null, "query": "导热凝胶", "expect_score": 0.92},
+    {"key": "direct_old", "decision": {"decision_id": "W2018-1", "year": 2018, "name": "导热凝胶"},
+     "boundary": false, "note": false, "hs_score": null, "query": "导热凝胶", "expect_score": 0.78},
+    {"key": "related_only", "decision": {"decision_id": "W2020-9", "year": 2020, "name": "其他商品名称"},
+     "boundary": false, "note": false, "hs_score": null, "query": "导热凝胶", "expect_score": 0.62},
+    {"key": "related_boundary_hs3",
+     "decision": {"decision_id": "W2020-9", "year": 2020, "name": "其他商品名称"},
+     "boundary": true, "note": false, "hs_score": 500.0, "query": "导热凝胶", "expect_score": 0.82},
+    {"key": "related_boundary",
+     "decision": {"decision_id": "W2020-9", "year": 2020, "name": "其他商品名称"},
+     "boundary": true, "note": false, "hs_score": null, "query": "导热凝胶", "expect_score": 0.68},
+    {"key": "chapter_note_hs", "decision": null, "boundary": false, "note": true, "hs_score": 60.0,
+     "query": "导热凝胶", "expect_score": 0.75},
+    {"key": "chapter_note_only", "decision": null, "boundary": false, "note": true, "hs_score": null,
+     "query": "导热凝胶", "expect_score": 0.70},
+    {"key": "boundary_hs3", "decision": null, "boundary": true, "note": false, "hs_score": 500.0,
+     "query": "导热凝胶", "expect_score": 0.82},
+    {"key": "boundary_only", "decision": null, "boundary": true, "note": false, "hs_score": null,
+     "query": "导热凝胶", "expect_score": 0.65},
+    {"key": "hs3_only", "decision": null, "boundary": false, "note": false, "hs_score": 500.0,
+     "query": "导热凝胶", "expect_score": 0.60},
+    {"key": "hs2_only", "decision": null, "boundary": false, "note": false, "hs_score": 60.0,
+     "query": "导热凝胶", "expect_score": 0.48}
+  ],
+  "ruling_only": {
+    "query": "导热凝胶",
+    "decision": {"decision_id": "R-2-0100-2026-0111", "year": 2026, "name": "导热凝胶"}
+  },
+  "ruling_mixed": {
+    "query": "导热凝胶",
+    "rulings": [
+      {"decision_id": "R-2-0100-2026-0111", "year": 2026, "name": "导热凝胶"},
+      {"decision_id": "W2025-1", "year": 2025, "name": "导热凝胶"}
+    ]
+  },
+  "cache": {
+    "exact_query": "智能手机",
+    "exact_reply": "EXACT-REPLY",
+    "fuzzy_store": "不锈钢保温杯",
+    "fuzzy_lookup": "不锈钢保温瓶",
+    "fuzzy_reply": "FUZZY-REPLY",
+    "miss_query": "量子芯片",
+    "processing_store": "冻鸡胗",
+    "processing_lookup": "卤鸡胗",
+    "chat_query": "工业用不锈钢反应釜的归类",
+    "privacy_query": "智能手机的归类",
+    "privacy_reply": "PRIVACY-REPLY"
+  }
+}

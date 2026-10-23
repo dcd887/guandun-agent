@@ -1,0 +1,740 @@
+[
+  {
+    "id": "QA1",
+    "dim": "price",
+    "mode": "both",
+    "text": "贵司进口货物的申报价格，与同期市场行情/相同类似货物相比？",
+    "options": [
+      {
+        "label": "明显偏低，且没有特殊合理原因",
+        "trigger": [
+          "A1"
+        ]
+      },
+      {
+        "label": "价格正常，或低价有合同/残次/促销等书面依据",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QA2",
+    "dim": "price",
+    "mode": "both",
+    "text": "买卖双方是否存在特殊关系（母子公司、参股、独家代理、亲属等）？",
+    "options": [
+      {
+        "label": "存在特殊关系，且未向海关说明",
+        "trigger": [
+          "A2"
+        ]
+      },
+      {
+        "label": "存在，但已如实申报并能证明未影响价格",
+        "trigger": []
+      },
+      {
+        "label": "不存在特殊关系",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QA3",
+    "dim": "price",
+    "mode": "both",
+    "text": "是否向境外支付商标、专利、专有技术等特许权使用费？",
+    "options": [
+      {
+        "label": "支付，且与进口货物有关",
+        "trigger": [
+          "A3"
+        ]
+      },
+      {
+        "label": "支付，但认为与进口货物无关（建议进一步核实）",
+        "trigger": [
+          "A3"
+        ]
+      },
+      {
+        "label": "不支付",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QA4",
+    "dim": "price",
+    "mode": "full",
+    "text": "货价之外，是否还另行支付佣金、容器费、包装费或提供原材料/模具等协助？",
+    "options": [
+      {
+        "label": "有，且这些费用未计入申报价格",
+        "trigger": [
+          "A4"
+        ]
+      },
+      {
+        "label": "没有，或已计入申报价格",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QA5",
+    "dim": "price",
+    "mode": "full",
+    "text": "境外卖方是否会从贵司进口后的转售、使用中获得收益分成？",
+    "options": [
+      {
+        "label": "有收益分成，且未申报计入",
+        "trigger": [
+          "A5"
+        ]
+      },
+      {
+        "label": "没有此类安排",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QA6",
+    "dim": "price",
+    "mode": "full",
+    "text": "进口运费、保险费如何申报？",
+    "options": [
+      {
+        "label": "经常漏报，或运费与航程/运输方式明显不符",
+        "trigger": [
+          "A6"
+        ]
+      },
+      {
+        "label": "按运保单据如实申报",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QA7",
+    "dim": "price",
+    "mode": "full",
+    "text": "申报价格是否长期固定不变或多为整数价，与市场波动脱节？",
+    "options": [
+      {
+        "label": "是，长期固定/整数报价",
+        "trigger": [
+          "A7"
+        ]
+      },
+      {
+        "label": "会随行情合理调整",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QB1",
+    "dim": "classify",
+    "mode": "both",
+    "text": "申报税号的税率，与货物按品名/功能/材质本应归入的税号相比？",
+    "options": [
+      {
+        "label": "申报税号税率明显更低",
+        "trigger": [
+          "B1"
+        ]
+      },
+      {
+        "label": "一致，或已仔细核实归类依据",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QB2",
+    "dim": "classify",
+    "mode": "full",
+    "text": "成分含量、工作原理、用途、材质等归类要素填报情况？",
+    "options": [
+      {
+        "label": "经常缺失或描述模糊",
+        "trigger": [
+          "B2"
+        ]
+      },
+      {
+        "label": "按规范申报目录完整填报",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QB3",
+    "dim": "classify",
+    "mode": "both",
+    "text": "是否存在把整套设备/整机拆散、按零部件分别申报的情况？",
+    "options": [
+      {
+        "label": "存在这种情况",
+        "trigger": [
+          "B3"
+        ]
+      },
+      {
+        "label": "不存在，按整机/基本特征归类",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QB4",
+    "dim": "classify",
+    "mode": "full",
+    "text": "同一种商品是否在短时间内频繁更换归类编码？",
+    "options": [
+      {
+        "label": "经常更换且无充分理由",
+        "trigger": [
+          "B4"
+        ]
+      },
+      {
+        "label": "归类口径稳定",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QB5",
+    "dim": "classify",
+    "mode": "full",
+    "text": "混合物/组合货物如何确定税号？",
+    "options": [
+      {
+        "label": "倾向选择税率较低的品目",
+        "trigger": [
+          "B5"
+        ]
+      },
+      {
+        "label": "按赋予基本特征的品目归类",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QB6",
+    "dim": "classify",
+    "mode": "full",
+    "text": "对归类有争议的商品，是否申请过海关预裁定？",
+    "options": [
+      {
+        "label": "争议较大但从未申请",
+        "trigger": [
+          "B6"
+        ]
+      },
+      {
+        "label": "申请过，或商品无归类争议",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QC1",
+    "dim": "origin",
+    "mode": "both",
+    "text": "申报享受自贸协定优惠税率时，是否持有有效原产地证书/声明？",
+    "options": [
+      {
+        "label": "没有，或证书不全/已过期",
+        "trigger": [
+          "C1"
+        ]
+      },
+      {
+        "label": "持有有效原产地凭证",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QC2",
+    "dim": "origin",
+    "mode": "both",
+    "text": "货物是否经第三方国家/地区中转、仓储或仅简单加工？",
+    "options": [
+      {
+        "label": "是，可能不满足实质性改变标准",
+        "trigger": [
+          "C2"
+        ]
+      },
+      {
+        "label": "否，直接运输或满足原产地标准",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QC3",
+    "dim": "origin",
+    "mode": "full",
+    "text": "区域价值成分(RVC)/税则改变(CTC)等原产地标准，是否有计算底稿？",
+    "options": [
+      {
+        "label": "没有计算，或数值处于临界值",
+        "trigger": [
+          "C3"
+        ]
+      },
+      {
+        "label": "有完整计算底稿且余量充分",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QC4",
+    "dim": "origin",
+    "mode": "full",
+    "text": "经第三方中转时，是否满足直接运输规则（全程处于海关监管、未再加工）？",
+    "options": [
+      {
+        "label": "不满足或无法提供证明",
+        "trigger": [
+          "C4"
+        ]
+      },
+      {
+        "label": "满足，或无中转",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QC5",
+    "dim": "origin",
+    "mode": "full",
+    "text": "中转涉及的背对背/流动原产地证明开具是否规范？",
+    "options": [
+      {
+        "label": "不规范或不清楚",
+        "trigger": [
+          "C5"
+        ]
+      },
+      {
+        "label": "规范，或不涉及中转",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QD1",
+    "dim": "processing",
+    "mode": "both",
+    "text": "加工贸易申报单耗，与国家单耗标准/历史单耗相比？",
+    "options": [
+      {
+        "label": "偏差较大且无合理解释",
+        "trigger": [
+          "D1"
+        ]
+      },
+      {
+        "label": "基本一致，有工艺/BOM依据",
+        "trigger": []
+      },
+      {
+        "label": "我司不涉及加工贸易",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QD2",
+    "dim": "processing",
+    "mode": "both",
+    "text": "保税料件/成品的实际库存，与手册账册是否对得上？",
+    "options": [
+      {
+        "label": "对不上，存在短少/溢出说不清",
+        "trigger": [
+          "D2"
+        ]
+      },
+      {
+        "label": "定期盘点、账实相符",
+        "trigger": []
+      },
+      {
+        "label": "不涉及加工贸易",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QD3",
+    "dim": "processing",
+    "mode": "both",
+    "text": "是否有过未经海关核准，将保税货物内销、转让、抵押或移作他用？",
+    "options": [
+      {
+        "label": "有过此类情况",
+        "trigger": [
+          "D3"
+        ]
+      },
+      {
+        "label": "没有，处置前都会先报批",
+        "trigger": []
+      },
+      {
+        "label": "不涉及加工贸易",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QD4",
+    "dim": "processing",
+    "mode": "full",
+    "text": "深加工结转、外发加工、余料结转手续是否齐全？",
+    "options": [
+      {
+        "label": "手续不全或未办理",
+        "trigger": [
+          "D4"
+        ]
+      },
+      {
+        "label": "按规定办理、单证齐全",
+        "trigger": []
+      },
+      {
+        "label": "不涉及",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QD5",
+    "dim": "processing",
+    "mode": "full",
+    "text": "边角料、残次品、副产品如何处理？",
+    "options": [
+      {
+        "label": "自行处理，未向海关申报补税",
+        "trigger": [
+          "D5"
+        ]
+      },
+      {
+        "label": "按规定申报并办理手续",
+        "trigger": []
+      },
+      {
+        "label": "不涉及",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QD6",
+    "dim": "processing",
+    "mode": "full",
+    "text": "加工贸易手册是否都在有效期内按期报核核销？",
+    "options": [
+      {
+        "label": "存在到期未核销的情况",
+        "trigger": [
+          "D6"
+        ]
+      },
+      {
+        "label": "均按期核销",
+        "trigger": []
+      },
+      {
+        "label": "不涉及",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QE1",
+    "dim": "exemption",
+    "mode": "both",
+    "text": "减免税进口货物在海关监管年限内，是否有转让、抵押、移址或移作他用？",
+    "options": [
+      {
+        "label": "有，且未经海关核准",
+        "trigger": [
+          "E1"
+        ]
+      },
+      {
+        "label": "没有，严格按批准用途使用",
+        "trigger": []
+      },
+      {
+        "label": "我司没有减免税货物",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QE2",
+    "dim": "exemption",
+    "mode": "full",
+    "text": "享受减免税的项目单位资质或货物用途是否发生过变更？",
+    "options": [
+      {
+        "label": "变更了但未向海关报告",
+        "trigger": [
+          "E2"
+        ]
+      },
+      {
+        "label": "未变更，或变更后已报告",
+        "trigger": []
+      },
+      {
+        "label": "不涉及",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QE3",
+    "dim": "exemption",
+    "mode": "full",
+    "text": "是否在监管年限未满时提前解除监管？",
+    "options": [
+      {
+        "label": "是，且未按规定补税",
+        "trigger": [
+          "E3"
+        ]
+      },
+      {
+        "label": "没有",
+        "trigger": []
+      },
+      {
+        "label": "不涉及",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QE4",
+    "dim": "exemption",
+    "mode": "full",
+    "text": "减免税货物是否全部自用？",
+    "options": [
+      {
+        "label": "存在用于经营/出租等非自用情形",
+        "trigger": [
+          "E4"
+        ]
+      },
+      {
+        "label": "全部自用",
+        "trigger": []
+      },
+      {
+        "label": "不涉及",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QF1",
+    "dim": "control",
+    "mode": "both",
+    "text": "申报前是否核实货物涉及许可证件（两用物项、自动进口许可、法检、濒危等）？",
+    "options": [
+      {
+        "label": "基本不核实，曾出现缺证情况",
+        "trigger": [
+          "F1"
+        ]
+      },
+      {
+        "label": "每票都对照目录核实、证货齐全",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QF2",
+    "dim": "control",
+    "mode": "full",
+    "text": "申报前是否做要素勾稽校验（净重≤毛重、单价×数量=总价等）？",
+    "options": [
+      {
+        "label": "基本不校验，直接申报",
+        "trigger": [
+          "F2"
+        ]
+      },
+      {
+        "label": "有复核校验流程",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QF3",
+    "dim": "control",
+    "mode": "both",
+    "text": "报关单证内容与实际货物是否一致？",
+    "options": [
+      {
+        "label": "出现过数量/规格/品牌/原产地不一致",
+        "trigger": [
+          "F3"
+        ]
+      },
+      {
+        "label": "严格做到单货相符、单单相符",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QF4",
+    "dim": "control",
+    "mode": "full",
+    "text": "是否筛查国家禁止/限制进出口目录？",
+    "options": [
+      {
+        "label": "不筛查",
+        "trigger": [
+          "F4"
+        ]
+      },
+      {
+        "label": "定期对照目录筛查",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QF5",
+    "dim": "control",
+    "mode": "full",
+    "text": "币制、法定计量单位、成交方式(FOB/CIF)是否经常填错？",
+    "options": [
+      {
+        "label": "经常出错",
+        "trigger": [
+          "F5"
+        ]
+      },
+      {
+        "label": "填写正确",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QG1",
+    "dim": "credit",
+    "mode": "both",
+    "text": "贵司当前的海关企业信用等级是？",
+    "options": [
+      {
+        "label": "失信企业，或不清楚自己的信用等级",
+        "trigger": [
+          "G1"
+        ]
+      },
+      {
+        "label": "一般信用/一般认证/高级认证企业",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QG2",
+    "dim": "credit",
+    "mode": "full",
+    "text": "历史上被海关查验查获、补税或行政处罚的情况？",
+    "options": [
+      {
+        "label": "次数较多",
+        "trigger": [
+          "G2"
+        ]
+      },
+      {
+        "label": "很少或没有",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QG3",
+    "dim": "credit",
+    "mode": "full",
+    "text": "同一法人/股东/地址的关联企业是否有失信或高风险记录？",
+    "options": [
+      {
+        "label": "有",
+        "trigger": [
+          "G3"
+        ]
+      },
+      {
+        "label": "没有",
+        "trigger": []
+      },
+      {
+        "label": "不清楚",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QG4",
+    "dim": "credit",
+    "mode": "full",
+    "text": "报关退单、改单的频率？",
+    "options": [
+      {
+        "label": "退改单率偏高",
+        "trigger": [
+          "G4"
+        ]
+      },
+      {
+        "label": "基本一次通过",
+        "trigger": []
+      }
+    ]
+  },
+  {
+    "id": "QG5",
+    "dim": "credit",
+    "mode": "both",
+    "text": "公司是否有专门关务人员或内部合规/单证内控制度？",
+    "options": [
+      {
+        "label": "没有专人、也没有内控制度",
+        "trigger": [
+          "G5"
+        ]
+      },
+      {
+        "label": "有专人负责且有内控制度",
+        "trigger": []
+      }
+    ]
+  }
+]
