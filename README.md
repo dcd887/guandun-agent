@@ -132,7 +132,7 @@ python tests/run_all_146.py      # → TOTAL: 146 checks, 146 passed, 0 failed
 真实使用（真跑模型）时才需要配置 Key：`cp .env.example .env` 并填入 `DASHSCOPE_API_KEY` / `SILICONFLOW_API_KEY` / `AGNES_API_KEY` 任一。
 **没有 Key 时程序拒绝给出归类结论**——这是"证据链不完整就不输出结论"的硬约束，不是缺陷。
 
-实测输出（2026-10-22，本地）：
+实测输出（2026-12-17，本地）：
 
 | 数据集 | 检查项 | 通过 | 失败 |
 |---|---:|---:|---:|
@@ -155,7 +155,8 @@ python tests/run_all_146.py      # → TOTAL: 146 checks, 146 passed, 0 failed
 | `pre_rulings_structured.json` | 1,420 | 预裁定结构化 |
 | `declaration_elements.json` | 8,961 | 申报要素 |
 | `export_tax_rates.json` | 11,113 | 出口税率 |
-| `boundary_rules.json` | 26 | 归类边界规则（本项目整理） |
+| `boundary_rules.json` | 35 | 归类边界规则（本项目整理） |
+| `invalid_decisions.json` | 8 | 失效/废止决定清单（检索时拦截） |
 | `rules.json` / `questions.json` | 38 / 38 | 稽查风险规则 |
 
 > 数据仅用于检索与展示，**以官方最新公布为准**；本项目不保证数据的时效性与完整性。
