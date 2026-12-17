@@ -37,18 +37,24 @@ _decision_ids = None
 
 
 def _get_api_key():
-    """从环境变量或.env文件获取API key"""
+    """从环境变量 / 用户目录密钥库 / 项目 .env 依次获取 API key"""
     key = os.environ.get("DASHSCOPE_API_KEY", "")
-    if not key:
-        env_path = os.path.join(os.path.dirname(__file__), "..", "..", ".env")
-        if os.path.exists(env_path):
-            with open(env_path, "r", encoding="utf-8") as f:
-                for line in f:
-                    if line.startswith("DASHSCOPE_API_KEY="):
-                        key = line.strip().split("=", 1)[1].strip().strip('"').strip("'")
-                        break
-    return key
-
+    if key:
+        return key
+    candidates = [
+        os.path.expanduser(r"C:\Users\kjds\.dsh\secrets\guandun.env"),
+        os.path.join(os.path.dirname(__file__), "..", "..", ".env"),
+    ]
+    for env_path in candidates:
+        if not os.path.exists(env_path):
+            continue
+        with open(env_path, "r", encoding="utf-8") as f:
+            for line in f:
+                if line.startswith("DASHSCOPE_API_KEY="):
+                    got = line.strip().split("=", 1)[1].strip().strip('"').strip("'")
+                    if got:
+                        return got
+    return ""
 
 def _embed_texts(texts: list[str]) -> np.ndarray:
     """调用通义embedding API生成向量"""

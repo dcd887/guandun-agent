@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-09-11",
+  "description": "海关稽查风险标记规则库 — Agent与数据清洗工具共用",
+  "risk_levels": {
+    "极高": {"min_score": 80, "color": "#dc2626"},
+    "高": {"min_score": 51, "max_score": 79, "color": "#ea580c"},
+    "中": {"min_score": 21, "max_score": 50, "color": "#ca8a04"},
+    "低": {"max_score": 20, "color": "#16a34a"}
+  },
+  "rules": [
+    {
+      "id": "PRICE_ANOMALY",
+      "name": "价格申报异常",
+      "enabled": true,
+      "score": 30,
+      "method": "z_score",
+      "params": {"threshold": 3.0, "group_by": "hs_code"},
+      "description": "同一HS编码下，单价偏离均值±3σ视为异常",
+      "legal_basis": "《海关稽查条例》第八条，申报价格真实性",
+      "applies_to": ["data_cleaner", "agent"]
+    },
+    {
+      "id": "WEIGHT_ANOMALY",
+      "name": "重量申报异常",
+      "enabled": true,
+      "score": 20,
+      "method": "z_score",
+      "params": {"threshold": 3.0, "group_by": "hs_code"},
+      "description": "同一HS编码下，重量价格比偏离均值±3σ视为异常",
+      "legal_basis": "《海关稽查条例》第八条，申报数量真实性",
+      "applies_to": ["data_cleaner", "agent"]
+    },
+    {
+      "id": "HIGH_RISK_HS",
+      "name": "高风险HS编码",
+      "enabled": false,
+      "score": 10,
+      "method": "list_match",
+      "params": {"hs_prefixes": []},
+      "description": "归入稽查高发HS编码前缀的商品标记风险",
+      "legal_basis": "海关总署稽查重点商品目录",
+      "note": "阈值待定，需根据历史稽查案例统计高发HS编码",
+      "applies_to": ["data_cleaner", "agent"]
+    },
+    {
+      "id": "SENSITIVE_COUNTRY",
+      "name": "敏感国别",
+      "enabled": false,
+      "score": 15,
+      "method": "list_match",
+      "params": {"countries": []},
+      "description": "原产国/起运国为风险高发国家标记风险",
+      "legal_basis": "海关总署贸易管制目录",
+      "note": "阈值待定，需确定敏感国别清单",
+      "applies_to": ["data_cleaner", "agent"]
+    },
+    {
+      "id": "RELATED_PARTY",
+      "name": "企业关联风险",
+      "enabled": false,
+      "score": 25,
+      "method": "cv_score",
+      "params": {"cv_threshold": 0.5},
+      "description": "同一企业价格波动系数(CV)>0.5标记关联交易风险",
+      "legal_basis": "《海关审定进出口货物完税价格办法》第八条，特殊关系",
+      "note": "阈值待定，需验证CV>0.5的合理性",
+      "applies_to": ["data_cleaner", "agent"]
+    }
+  ],
+  "consistency_checks": [
+    {
+      "id": "ZERO_WEIGHT_HAS_VALUE",
+      "name": "净重为0但有货值",
+      "enabled": true,
+      "score": 10,
+      "description": "净重为0但成交总价>0，疑似漏报重量"
+    },
+    {
+      "id": "ZERO_VALUE_HAS_WEIGHT",
+      "name": "货值为0但有重量",
+      "enabled": true,
+      "score": 10,
+      "description": "成交总价为0但净重>0，疑似漏报价格"
+    },
+    {
+      "id": "EXTREME_UNIT_PRICE",
+      "name": "单价极端值",
+      "enabled": true,
+      "score": 10,
+      "params": {"min": 0.01, "max": 100000},
+      "description": "单价<0.01或>10万，疑似申报错误"
+    }
+  ]
+}

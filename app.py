@@ -82,7 +82,9 @@ def format_reply(result: dict) -> str:
     parts.append(reply)
 
     # 置信度（结构化渲染，唯一一次）
-    if confidence:
+    # 2026-10-18 线上修复：orchestrator 的出口收口已经写过一份「**置信度：…**」，
+    # 这里若无条件再渲染一份，用户会看到两段重复（线上实测确实重复）。与免责声明同样加存在性判断。
+    if confidence and "**置信度：" not in reply:
         line = f"**置信度：{confidence.get('level', '')}（{float(confidence.get('score', 0)):.0%}）**"
         if confidence.get("basis"):
             line += f" — {confidence['basis']}"
@@ -133,6 +135,22 @@ def build_report(result: dict, message: str) -> Path:
         lines.append("本次未触发工具调用（直接作答/追问）。")
     lines.append("")
     lines.append("## 二、引用清单")
+    lines.append("")
+    citations = result.get("citations") or []
+    if citations:
+        for i, c in enumerate(citations, 1):
+            lines.append(f"{i}. 【{c.get('type', '')}】{c.get('ref', '')}")
+            if c.get("title"):
+                lines.append(f"   - 内容：{c['title']}")
+            if c.get("snippet"):
+                lines.append(f"   - 片段：{c['snippet']}")
+            if c.get("source"):
+                lines.append(f"   - 出处：{c['source']}")
+            lines.append("")
+    else:
+        lines.append("本次未检索到可逐条引用的条目（未命中归类决定 / 章注 / 税目条文）。")
+        lines.append("")
+    lines.append("### 模型回答正文")
     lines.append("")
     lines.append(result.get("reply", ""))
     lines.append("")

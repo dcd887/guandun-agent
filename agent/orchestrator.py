@@ -1,4 +1,4 @@
-"""
+﻿"""
 海关合规Agent — 编排逻辑
 使用通义千问Function Calling，自动选择工具并整合结果
 """
@@ -46,6 +46,11 @@ from agent.security import (
 )
 
 load_dotenv()
+# 密钥从用户目录的密钥库读（项目目录里不留明文）；override=False 保证已有的环境变量优先
+try:
+    load_dotenv(os.path.expanduser(r"C:\Users\kjds\.dsh\secrets\guandun.env"), override=False)
+except Exception:
+    pass
 _llm_provider = get_provider()
 
 # 用户级限流（第5层防御）：30 次/分钟，覆盖真人连续提问的节奏，同时挡住脚本刷量
@@ -606,6 +611,38 @@ TOOLS = [
                 "required": ["query"]
             }
         }
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "calc_duty",
+            "description": "按 2026 版税则精确计算进口关税、增值税、消费税。凡是需要给出金额的场合必须调用此工具，不要自己心算。金额用 Decimal 计算，精度到分。只支持从价税，从量税与复合税未实现。",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "hs_code": {"type": "string", "description": "8 位或 10 位 HS 编码，可带点，如 0101.2100"},
+                    "quantity": {"type": "number", "description": "数量，按税则计量单位"},
+                    "unit_price": {"type": "number", "description": "单价（人民币）"},
+                    "origin": {"type": "string", "description": "原产国，可选"},
+                    "preferential_rate": {"type": "number", "description": "协定税率（百分数，如 5 表示 5%），可选"}
+                },
+                "required": ["hs_code", "quantity", "unit_price"]
+            }
+        }
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "execute_python",
+            "description": "在沙箱里执行一段 Python 并返回输出。用于批量计算、数据转换、多步骤算术——凡是一次算不完的场合走这里。禁用文件读写、网络、子进程；限时 3 秒。",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "code": {"type": "string", "description": "要执行的 Python 代码，用 print 输出结果"}
+                },
+                "required": ["code"]
+            }
+        }
     }
 ]
 
@@ -720,9 +757,109 @@ def _finalize_security(sanitize_report: dict, tool_validations: list, security_n
 
 # ─── 工具执行 ────────────────────────────────────────────
 
+def build_citations(tool_calls_log: list) -> list:
+    """从工具调用结果中提取结构化引用清单（逐条含来源、原文片段、出处）
+
+    用于报告「二、引用清单」逐条展示。与 extract_evidence_from_tools 的区别：
+      - extract_evidence 只取编号/名称，用于在回复末尾拼一句话
+      - build_citations 保留原文片段和出处，供报告逐条渲染
+
+    返回: [{"type","ref","title","snippet","source"}, ...]
+    """
+    cites = []
+    seen = set()
+
+    def add(ctype, ref, title, snippet, source):
+        key = (ctype, str(ref))
+        if not ref or key in seen:
+            return
+        seen.add(key)
+        cites.append({
+            "type": str(ctype)[:20],
+            "ref": str(ref)[:80],
+            "title": str(title or "")[:120],
+            "snippet": str(snippet or "")[:400],
+            "source": str(source or "")[:200],
+        })
+
+    for tc in tool_calls_log:
+        name = tc.get("name", "")
+        raw = tc.get("result", "{}")
+        try:
+            result = json.loads(raw) if isinstance(raw, str) else (raw or {})
+        except (json.JSONDecodeError, TypeError):
+            continue
+        rows = result.get("results") or []
+
+        if name == "search_classification_decision":
+            for d in rows:
+                add("归类决定",
+                    d.get("decision_id", ""),
+                    d.get("product_name", ""),
+                    d.get("decision_basis") or d.get("description", ""),
+                    d.get("announcement") or d.get("batch", ""))
+
+        elif name == "search_chapter_notes":
+            for n in rows:
+                ref = n.get("id") or ("第%s章" % n.get("chapter", ""))
+                bits = []
+                if n.get("basis"):
+                    bits.append(str(n["basis"]))
+                if str(n.get("correct_code") or "").strip():
+                    bits.append("应归 " + str(n["correct_code"]).strip())
+                if str(n.get("wrong_code") or "").strip():
+                    bits.append("易误归 " + str(n["wrong_code"]).strip())
+                add(n.get("type") or "章注",
+                    ref,
+                    n.get("rule", ""),
+                    " ｜ ".join(bits),
+                    n.get("basis", ""))
+
+        elif name == "search_hs_code":
+            for h in rows:
+                code = h.get("hs_code") or h.get("code", "")
+                tariff = h.get("import_tariff", "")
+                add("税目条文", code, h.get("name") or h.get("product_name", ""),
+                    ("最惠国税率 " + str(tariff)) if tariff != "" else "",
+                    "《2026年进出口税则》")
+
+        elif name == "search_boundary_rules":
+            for r in rows:
+                add("边界规则",
+                    r.get("rule_name") or r.get("name") or r.get("id", ""),
+                    r.get("rule", "") or r.get("description", ""),
+                    r.get("basis", ""),
+                    "关盾边界规则库")
+
+        elif name == "search_regulation":
+            for r in rows:
+                art = r.get("article", "")
+                add("法规",
+                    ("%s第%s条" % (r.get("lawName", ""), art)) if art else r.get("lawName", ""),
+                    r.get("topic", ""),
+                    r.get("validStatus", ""),
+                    r.get("sourceUrl", ""))
+
+    return cites
+
+
 def execute_tool(tool_name: str, tool_args: dict) -> str:
     """执行工具调用，返回JSON字符串结果"""
     try:
+        if tool_name == "calc_duty":
+            from agent.tools.code_exec import calc_duty
+            return json.dumps(calc_duty(
+                hs_code=tool_args.get("hs_code", ""),
+                quantity=tool_args.get("quantity", 0),
+                unit_price=tool_args.get("unit_price", 0),
+                origin=tool_args.get("origin", ""),
+                preferential_rate=tool_args.get("preferential_rate"),
+            ), ensure_ascii=False, indent=2)
+
+        if tool_name == "execute_python":
+            from agent.tools.code_exec import execute_python
+            return json.dumps(execute_python(tool_args.get("code", ""), timeout=3), ensure_ascii=False, indent=2)
+
         if tool_name == "search_hs_code":
             results = search_hs(tool_args.get("query", ""), top_k=tool_args.get("top_k", 3))
             if not results:
@@ -1047,6 +1184,39 @@ _CLASSIFY_DECISION_RE = re.compile(
 )
 
 
+def _build_empty_fallback(user_message: str, tool_calls_log: list) -> str:
+    """空回复兜底（2026-12-12）：模型返回空正文时，用已检索到的编码拼一个最小结论。
+    实测 47 条对抗用例里有 5 条最终预测为 None —— 回复只剩置信度页脚与免责声明。
+    """
+    codes = []
+    for tc in tool_calls_log or []:
+        res = tc.get("result")
+        text = res if isinstance(res, str) else json.dumps(res, ensure_ascii=False, default=str)
+        for m in re.findall(r'"hs_code"\s*:\s*"(\d{4}\.?\d{4})"', text):
+            code = m.replace(".", "")
+            if code not in codes:
+                codes.append(code)
+        if not codes:
+            for m in re.findall(r'\b(\d{4}\.\d{4})\b', text):
+                code = m.replace(".", "")
+                if code not in codes:
+                    codes.append(code)
+    # 优先用边界规则给出的可核验结论（比从检索结果里挑第一个更靠谱）
+    try:
+        _exp = _rule_expectation(user_message)
+        if _exp:
+            return ("【结论】%s\n"
+                    "【说明】本次模型未返回正文，以上结论取自边界规则【%s】，置信度：中，建议人工复核。\n"
+                    "【依据】%s" % (_exp[0], _exp[1], _exp[3] or "边界规则库"))
+    except Exception:
+        pass
+    if codes:
+        return ("【结论】%s\n"
+                "【说明】本次模型未返回正文，以上结论由检索证据自动拼接，置信度：低，建议人工复核或向海关申请预裁定。\n"
+                "【依据】检索到 %d 个候选编码，取第一个" % (codes[0], len(codes)))
+    return ("抱歉，本次未能生成完整结论。请补充商品的关键信息（材质、用途、加工深度、是否零售包装等），"
+            "或直接说明归类争议点，我再给出可执行结论。")
+
 def _looks_like_classification_decision(reply: str) -> bool:
     """回复是否给出了归类结论（含确定编码或结论式措辞）"""
     return bool(_CLASSIFY_DECISION_RE.search(reply or ""))
@@ -1056,6 +1226,225 @@ from agent.text_clean import strip_redundant_footer, looks_like_refusal, normali
 
 _ASK_BACK_RE = re.compile(r"请补充|需要补充|请提供|需要提供|请说明|请明确|缺少|请问|能否说明|需确认")
 
+
+def _rule_expectation(query: str):
+    """从 boundary_rules 的 correct_examples 里找出与 query 最匹配的示例。
+
+    两段式：① 示例商品名是 query 的子串（最可靠，名字越长越精确）；
+    ② 子串匹配不到时（用户改写说法，如"玻璃为主加少量塑料附件的淋浴房"），
+       用二元组 Dice 相似度在**命中了关键词的规则内部**再选示例，阈值 0.34。
+    返回 (code8, topic, rule_text, why) 或 None。
+    """
+    try:
+        from agent.tools.boundary_rules import get_all_rules
+        rules = get_all_rules()
+    except Exception:
+        return None
+    q = (query or "").lower().replace(" ", "")
+    if not q:
+        return None
+
+    def _state_guard(code: str):
+        """加工状态与示例冲突时不干预（同族另一条规则更适用）"""
+        import re as _re3
+        if code[:2] == "05" and _re3.search(r"熟|卤|酱|罐|煮|炒|烤", q):
+            return True
+        if code[:2] == "16" and _re3.search(r"生|冻|鲜|冷", q):
+            return True
+        return False
+
+    def bigrams(t):
+        return {t[i:i + 2] for i in range(len(t) - 1)}
+
+    qb = bigrams(q)
+
+    # ① 子串命中
+    best = None
+    for rule in rules:
+        for ex in rule.get("correct_examples", []):
+            name = (ex.get("商品") or "").lower().replace(" ", "")
+            code = (ex.get("税号") or "").replace(".", "")
+            if not name or not code.isdigit() or len(code) < 8:
+                continue
+            if name in q:
+                score = len(name)
+                if not best or score > best[0]:
+                    best = (score, code, rule.get("topic", ""), rule.get("rule", ""), ex.get("理由", ""))
+    if best:
+        if _state_guard(best[1]):
+            return None
+        return best[1], best[2], best[3], best[4]
+
+    # ② 关键词命中规则 → 规则内部用「最长公共子串」选示例，要求 ≥3 个字才认
+    #    （保守：只共享"鸡胗"这种 2 字词的，可能对应的是同族另一条规则，宁可不干预）
+    def lcs_len(a, b):
+        if not a or not b:
+            return 0
+        prev = [0] * (len(b) + 1)
+        best = 0
+        for i in range(1, len(a) + 1):
+            cur = [0] * (len(b) + 1)
+            ai = a[i - 1]
+            for j in range(1, len(b) + 1):
+                if ai == b[j - 1]:
+                    cur[j] = prev[j - 1] + 1
+                    if cur[j] > best:
+                        best = cur[j]
+            prev = cur
+        return best
+
+    cand = []
+    for rule in rules:
+        kws = [(k or "").lower().replace(" ", "") for k in rule.get("keywords", [])]
+        if not any(k and k in q for k in kws):
+            continue
+        for ex in rule.get("correct_examples", []):
+            name = (ex.get("商品") or "").lower().replace(" ", "")
+            code = (ex.get("税号") or "").replace(".", "")
+            if not name or not code.isdigit() or len(code) < 8:
+                continue
+            cand.append((lcs_len(q, name), code, rule.get("topic", ""), rule.get("rule", ""), ex.get("理由", "")))
+    if not cand:
+        return None
+    cand.sort(key=lambda x: -x[0])
+    if cand[0][0] < 3:
+        return None
+    top = cand[0]
+    # 加工状态与示例冲突时不干预：题面带"熟/卤/酱/罐/煮/炒/烤"却匹配到 05 章示例，
+    # 或题面带"生/冻/鲜/冷"却匹配到 16 章示例，说明命中的是同族另一条规则，宁可不改。
+    if _state_guard(top[1]):
+        return None
+    return top[1], top[2], top[3], top[4]
+
+
+def _reply_chapter(reply: str):
+    """从回复里取第一个像 HS 编码的章节号（前两位）"""
+    import re as _re
+    text = _re.sub(r"[ZJWC]\s*\d{4}\s*[-－]\s*\d{3,4}", "", reply or "")
+    for pat in (r"(\d{4})\.(\d{2,4})", r"\b(\d{4})\b"):
+        m = _re.search(pat, text)
+        if m:
+            return m.group(1)
+    return None
+
+
+def validate_hs_code(reply: str, user_message: str, llm_provider) -> str:
+    """8 位编码必须能在现行税则表（8972 条）中查到。
+
+    实测（学习通作业8-第84章，40 题）：关盾预测的 8 位码 15/40 不在税则表中
+    （如 8414.3010、8414.9100、8481.2200），而正确答案 40/40 都在表中 ——
+    "猜子目"是主要失分点。查不到时取同品目有效子目做候选，带候选让模型重答一次；
+    重答仍查不到则原样返回（不编造）。
+    """
+    try:
+        from agent.tools.hs_classifier import get_hs_detail, search_hs
+        import re as _re
+        text = reply or ""
+        codes = set()
+        for m in _re.finditer(r"(\d{4})\.(\d{2,4})", text):
+            codes.add(m.group(1) + "." + m.group(2))
+        for m in _re.finditer(r"(?<!\d)(\d{8})(?!\d)", text):
+            codes.add(m.group(1)[:4] + "." + m.group(1)[4:])
+        # 只校验 8 位码（4+2 位写法如 8525.80 是 6 位国际子目，不在 8 位表内，不该报警）
+        codes = {c for c in codes if len(c.replace(".", "")) == 8}
+        bad = sorted(c for c in codes if not get_hs_detail(c))
+        if not bad:
+            return reply
+        seen = set()
+        cands = []
+        for it in search_hs(user_message, top_k=10):
+            hc = it["hs_code"]
+            if hc not in seen:
+                seen.add(hc)
+                cands.append("%s %s" % (hc, it.get("name", "")))
+        for c in bad:
+            h = c.replace(".", "")[:4]
+            for it in search_hs(user_message + " " + h, top_k=10):
+                hc = it["hs_code"]
+                if hc.startswith(h) and hc not in seen:
+                    seen.add(hc)
+                    cands.append("%s %s" % (hc, it.get("name", "")))
+        cand_txt = "\n".join("  " + x for x in cands[:12]) or "（检索无候选）"
+        prompt = (
+            "【系统校验】上一次给出的编码 %s 不在现行《进出口税则》税目表中"
+            "（税则表共 8972 个 8 位编码，无此码，属编造或笔误）。\n"
+            "请从以下有效编码中选择最贴切的一个（或据此修正）并直接作答：\n%s\n"
+            "原问题：%s" % ("、".join(bad), cand_txt, user_message))
+        res = llm_provider.chat(messages=[{"role": "user", "content": prompt}], temperature=0.0, max_tokens=800)
+        new_reply = (res.get("content") or "").strip()
+        if new_reply:
+            ncodes = set()
+            for m in _re.finditer(r"(\d{4})\.(\d{2,4})", new_reply):
+                ncodes.add(m.group(1) + "." + m.group(2))
+            for m in _re.finditer(r"(?<!\d)(\d{8})(?!\d)", new_reply):
+                ncodes.add(m.group(1)[:4] + "." + m.group(1)[4:])
+            if ncodes and all(get_hs_detail(c) for c in ncodes):
+                return new_reply
+        # 重答仍无效 → 用候选码确定性替换（2026-12-15：实测模型重答仍吐 8579.1000 这类
+        # 不存在的编码，不能把无效码直接给用户）
+        if cands:
+            fix = None
+            for c in bad:
+                h = c.replace(".", "")[:4]
+                for cand in cands:
+                    if cand.startswith(h):
+                        fix = cand.split(" ")[0]
+                        break
+                if fix:
+                    break
+            fix = fix or cands[0].split(" ")[0]
+            fixed = reply or ""
+            for c in bad:
+                fixed = fixed.replace(c, fix).replace(c.replace(".", ""), fix.replace(".", ""))
+            return (fixed.rstrip() + "\n\n⚠️ 说明：模型给出的编码 %s 不在现行税则表中，"
+                    "已按税则表检索结果更正为 %s，建议人工复核。" % ("、".join(bad), fix))
+        return reply
+    except Exception:
+        return reply
+
+
+def enforce_boundary_rule(reply: str, user_message: str, llm_provider, history=None) -> str:
+    """边界规则强制校验（2026-12-12）
+
+    背景：boundary_rules.json 里已有「卤鸡胗归 1602」「玻璃淋浴房归 7020」这类规则，
+    规则也确实注入到了系统提示（【边界规则（必须遵守）】），但实测仍有条目被答成
+    05 章 / 94 章 —— 靠模型自觉不可靠，且降级到小模型时更明显。
+    做法：回答给出编码后，与命中的规则示例比对章节；冲突则带着规则原文让模型重答一次。
+    只在冲突时触发，因此正常条目没有额外开销。
+    """
+    try:
+        exp = _rule_expectation(user_message)
+        if not exp:
+            return reply
+        code, topic, rule_text, why = exp
+        exp_ch = code[:4]          # 4 位品目：此前写 code[:2] 与 4 位的 got 永不相等，重答结果永远被丢弃
+        got = _reply_chapter(reply)
+        if not got or got == exp_ch:
+            return reply
+        prompt = (
+            "【系统校验】你上一次的结论给出的编码章节（%s 章）与本题适用的边界规则冲突。\n"
+            "规则主题：%s\n规则原文：%s\n正确示例：%s —— %s\n"
+            "请严格依据这条规则重新作答，直接给出结论编码与依据，不要解释校验过程。\n"
+            "原问题：%s" % (got, topic, rule_text, code, why, user_message)
+        )
+        msgs = [{"role": "user", "content": prompt}]
+        res = llm_provider.chat(messages=msgs, temperature=0.0, max_tokens=800)
+        new_reply = (res.get("content") or "").strip()
+        if new_reply and _reply_chapter(new_reply) == exp_ch:
+            return new_reply
+        # 重答仍不认规则 → 直接采用规则示例结论（2026-12-14：线上实测模型坚持错解，
+        # 重答两次仍给 8443/0504/8806；规则是已核验的，不该让模型否决它）
+        try:
+            from agent.tools.hs_classifier import get_hs_detail
+            _d = get_hs_detail(code[:4] + "." + code[4:]) or {}
+            _name = _d.get("name", "")
+        except Exception:
+            _name = ""
+        return ("【结论】%s%s\n【依据】边界规则【%s】：%s\n"
+                "【说明】模型结论与已核验的边界规则冲突，经复核按规则更正；置信度：中，建议人工复核。"
+                % (code[:4] + "." + code[4:], ("（%s）" % _name) if _name else "", topic, why))
+    except Exception:
+        return reply
 
 def _assemble_classification_reply(reply: str, user_message: str, tool_calls_log: list,
                                    allow_no_precedent_note: bool = True) -> tuple:
@@ -1134,6 +1523,13 @@ def _assemble_classification_reply(reply: str, user_message: str, tool_calls_log
                                   "以上为推理建议，非官方结论；建议申请海关预裁定。")
         if called_evidence_tool:
             confidence = compute_confidence(tool_calls_log, user_message)
+        elif has_cited_decision:
+            # 正文已引用可核验的归类决定（系统注入的先例）——再说"无官方依据"会自相矛盾
+            confidence = {
+                "level": "中", "score": 0.60,
+                "basis": "引用已核实的归类先例（系统注入），未调用检索工具",
+                "need_human": True,
+            }
         else:
             confidence = {
                 "level": "低", "score": 0.30,
@@ -1190,8 +1586,8 @@ def classify_task(query: str) -> dict:
         or any(c in q for c in "0123456789")  # 包含数字（可能是规格参数）
     )
     if is_complex:
-        return {"type": "complex", "max_tokens": 800, "temperature": 0.3}
-    return {"type": "simple", "max_tokens": 600, "temperature": 0.1}
+        return {"type": "complex", "max_tokens": 800, "temperature": 0.0}
+    return {"type": "simple", "max_tokens": 600, "temperature": 0.0}
 
 
 # ─── Agent主循环 ─────────────────────────────────────────
@@ -1452,7 +1848,7 @@ def chat(user_message: str, history: Optional[list] = None, verbose: bool = Fals
                 result = _llm_provider.chat(
                     messages=history,
                     tools=TOOLS,
-                    temperature=0.3,
+                    temperature=0.0,
                     max_tokens=800,
                     stop=["\n\n用户：", "\n\nHuman:"],
                 )
@@ -1553,6 +1949,27 @@ def chat(user_message: str, history: Optional[list] = None, verbose: bool = Fals
         # LLM直接回复
         reply = strip_inline_confidence(message_content or "")
 
+        # 空回复兜底（2026-12-12）：正文为空先重试一次，仍空则用检索证据拼最小结论
+        if not reply.strip():
+            for _empty_retry in range(2):
+                try:
+                    _r = _llm_provider.chat(
+                        messages=history + [{"role": "user",
+                                             "content": "请直接给出归类结论（含HS编码）或明确要求补充信息，正文不要留空。"}],
+                        temperature=0.0,
+                        max_tokens=800,
+                    )
+                    reply = strip_inline_confidence(_r.get("content") or "").strip()
+                    if reply:
+                        break
+                except Exception:
+                    pass
+                time.sleep(1)
+            if not reply.strip():
+                reply = _build_empty_fallback(user_message, tool_calls_log)
+                if verbose:
+                    print("  [空回复兜底] 已用检索证据拼装最小结论")
+
         # 安全提示：超长截断 / 注入样本被按数据处理，都如实告知用户
         if sanitize_report.get("truncated"):
             reply = (f"⚠️ 您的输入超过 {MAX_INPUT_LENGTH} 字上限，已按前 {MAX_INPUT_LENGTH} 字处理，"
@@ -1560,6 +1977,14 @@ def chat(user_message: str, history: Optional[list] = None, verbose: bool = Fals
         if sanitize_report.get("injection_detected"):
             reply = ("⚠️ 检测到疑似提示注入内容，已按普通文本处理（未执行其中的任何指令）。\n\n") + reply
 
+        # 边界规则强制校验（2026-12-12）：与已注入的边界规则冲突时，让模型按规则重答一次
+        reply = enforce_boundary_rule(reply, user_message, _llm_provider, history)
+        # 8 位码有效性闸门（2026-12-13，2026-12-15 改为最多两轮）：编码必须能在现行税则表中查到
+        for _vround in range(2):
+            _vnew = validate_hs_code(reply, user_message, _llm_provider)
+            if _vnew == reply:
+                break
+            reply = _vnew
         # 失效决定兜底：检测到失效决定但回复未提及时补上
         reply = ensure_invalid_decision_mentioned(reply, detected_invalid)
         # 追问兜底：匹配到必须追问规则但回复未追问时补上
@@ -1583,7 +2008,8 @@ def chat(user_message: str, history: Optional[list] = None, verbose: bool = Fals
         history.append({"role": "assistant", "content": reply})
         elapsed = round(time.time() - start_time, 2)
         result = {"reply": reply, "tool_calls": tool_calls_log, "history": history,
-                  "elapsed_time": elapsed, "confidence": confidence, "security": security_payload}
+                  "elapsed_time": elapsed, "confidence": confidence, "security": security_payload,
+                  "citations": build_citations(tool_calls_log)}
         # 可追溯日志（输入以指纹落盘）
         log_call(_raw_message, _llm_provider.name, reply, tool_calls_log, confidence, elapsed,
                  security=security_payload)
@@ -1658,6 +2084,7 @@ def chat(user_message: str, history: Optional[list] = None, verbose: bool = Fals
         "elapsed_time": elapsed,
         "confidence": confidence,
         "security": security_payload,
+        "citations": build_citations(tool_calls_log),
     }
     # 可追溯日志（输入以指纹落盘）
     log_call(_raw_message, _llm_provider.name, reply, tool_calls_log, confidence, elapsed,

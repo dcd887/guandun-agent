@@ -2,7 +2,7 @@
 模型抽象层 — 多模型降级链 + RPM限制
 
 【2026-10-14 口径修正】实际 `get_provider(LLM_PROVIDER=multimodel)` 的尝试顺序（以源码为准）：
-  1. agnes-2.5-flash                              （AGNES_API_KEY，境内，RPM 限 15）
+  1. agnes-2.5-flash                              （AGNES_API_KEY，境内，RPM 限 10（2026-09-23 起官方免费档从 20 下调至 10））
   2. THUDM/GLM-Z1-9B-0414                         （SILICONFLOW_API_KEY，境内，超时 120s）
   3. qwen-turbo                                   （DASHSCOPE_API_KEY，境内）
   4. glm-4.7-flash                                （GLM_API_KEY，境内）
@@ -11,10 +11,46 @@
 （旧 docstring 写的备选链 qwen3.8-27b → … → qwen3.8-flash 与实际代码不一致，已按代码更正。）
 """
 import os
+import re
 import json
 import time
 import threading
 from typing import Optional
+
+
+
+# ===== 文本式函数调用的兜底解析（2026-10-30 补）=====
+# 部分模型在 OpenAI 兼容模式下不支持原生 tool_calls，会把调用写成标签文本：
+#   <tool_call> <function=search_hs_code> <parameter=query> 塑料制手套 </parameter> </function> </tool_call>
+# 若不适配，这段标签会原样漏进用户看到的回复里。
+_TEXT_TC_RE = re.compile(r"<tool_call>\s*<function=([^<>\n]+)>(.*?)</function>\s*</tool_call>", re.S)
+_TEXT_PARAM_RE = re.compile(r"<parameter=([^<>\n]+)>(.*?)</parameter>", re.S)
+
+
+def absorb_text_tool_calls(content, tool_calls):
+    """把正文里的文本式函数调用解析成结构化 tool_calls，并从正文中剥掉。
+
+    只在正文确实含有该标签时生效；解析出的调用追加在原生调用之后。
+    返回 (清洗后的正文, 合并后的 tool_calls)。
+    """
+    text = content or ""
+    if "<tool_call>" not in text:
+        return text, tool_calls
+    found = _TEXT_TC_RE.findall(text)
+    if not found:
+        return text, tool_calls
+    merged = list(tool_calls)
+    for name, body in found:
+        args = {}
+        for m in _TEXT_PARAM_RE.finditer(body):
+            args[m.group(1).strip()] = m.group(2).strip()
+        merged.append({
+            "id": "",
+            "type": "function",
+            "function": {"name": name.strip(), "arguments": json.dumps(args, ensure_ascii=False)},
+        })
+    cleaned = _TEXT_TC_RE.sub("", text).strip()
+    return cleaned, merged
 
 
 class LLMProvider:
@@ -86,8 +122,9 @@ class OpenAICompatibleProvider(LLMProvider):
                 },
             })
 
+        content, tool_calls = absorb_text_tool_calls(message.get("content", ""), tool_calls)
         return {
-            "content": message.get("content", ""),
+            "content": content,
             "tool_calls": tool_calls,
         }
 
@@ -278,7 +315,8 @@ class OllamaProvider(LLMProvider):
                 },
             })
 
-        return {"content": message.get("content", ""), "tool_calls": tool_calls}
+        content, tool_calls = absorb_text_tool_calls(message.get("content", ""), tool_calls)
+        return {"content": content, "tool_calls": tool_calls}
 
     @property
     def name(self) -> str:
@@ -286,18 +324,24 @@ class OllamaProvider(LLMProvider):
 
 
 def _read_env_key(key_name: str) -> str:
-    """从环境变量或.env文件读取key"""
+    """从环境变量 / 用户目录密钥库 / 项目 .env 依次读取 key"""
     val = os.environ.get(key_name, "")
     if val:
         return val
-    env_path = os.path.join(os.path.dirname(__file__), "..", ".env")
-    if os.path.exists(env_path):
+    candidates = [
+        os.path.expanduser(r"C:\Users\kjds\.dsh\secrets\guandun.env"),
+        os.path.join(os.path.dirname(__file__), "..", ".env"),
+    ]
+    for env_path in candidates:
+        if not os.path.exists(env_path):
+            continue
         with open(env_path, "r", encoding="utf-8") as f:
             for line in f:
                 if line.startswith(f"{key_name}="):
-                    return line.strip().split("=", 1)[1].strip().strip('"').strip("'")
+                    got = line.strip().split("=", 1)[1].strip().strip('"').strip("'")
+                    if got:
+                        return got
     return ""
-
 
 def get_international_provider() -> LLMProvider:
     """
@@ -315,10 +359,10 @@ def get_international_provider() -> LLMProvider:
     if agnes_key:
         providers.append(OpenAICompatibleProvider(
             api_key=agnes_key,
-            model="agnes-2.5-flash",
+            model="agnes-3.0-flash",
             base_url="https://apihub.agnes-ai.com/v1",  # 国际站
             timeout=45,
-            label="agnes-2.5-flash",
+            label="agnes-3.0-flash",
         ))
 
     # 2. 备选1: Groq Llama 3.1 70B (美国, 免费额度大, 速度快)
@@ -347,8 +391,8 @@ def get_international_provider() -> LLMProvider:
             "AGNES_API_KEY, GROQ_API_KEY, OPENROUTER_API_KEY"
         )
 
-    # agnes的RPM限制: 15 RPM
-    rate_limiter = RateLimiter(rpm=15) if agnes_key else None
+    # agnes的RPM限制: 10 RPM（官方免费档，2026-09-23 起）
+    rate_limiter = RateLimiter(rpm=10) if agnes_key else None
 
     return MultiModelProvider(providers, rate_limiter=rate_limiter)
 
@@ -391,10 +435,10 @@ def get_provider() -> LLMProvider:
     if agnes_key:
         providers.append(OpenAICompatibleProvider(
             api_key=agnes_key,
-            model="agnes-2.5-flash",
+            model="agnes-3.0-flash",
             base_url="https://apihub.agnes-ai.cn/v1",
             timeout=45,
-            label="agnes-2.5-flash",
+            label="agnes-3.0-flash",
         ))
 
     # 2. 硅基流动免费推理模型 GLM-Z1-9B-0414
@@ -415,14 +459,15 @@ def get_provider() -> LLMProvider:
     if dashscope_key:
         providers.append(OpenAICompatibleProvider(
             api_key=dashscope_key,
-            model="qwen-turbo",
+            model="qwen-flash",
             base_url="https://dashscope.aliyuncs.com/compatible-mode/v1",
             timeout=60,
-            label="qwen-turbo",
+            label="qwen-flash",
         ))
 
-    # 4. 第四备选: glm-4.7-flash (智谱AI, 响应快)
-    if glm_key:
+    # 4. 智谱 glm-4.7-flash 已于 2026-12 下架；账号内 glm-5.x 属推理模型，
+    #    小 max_tokens 下只吐 reasoning 不吐 content（实测 200 但空回复），默认不启用。
+    if glm_key and os.environ.get("USE_GLM") == "1":
         providers.append(OpenAICompatibleProvider(
             api_key=glm_key,
             model="glm-4.7-flash",
@@ -433,10 +478,12 @@ def get_provider() -> LLMProvider:
 
     # 5. 后续备选模型链 (阿里云百炼) —— 2026-09-29 实测可用性排序
     if dashscope_key:
+        # 2026-12-12 实测：kimi-k3 / deepseek-v4-flash-0731 免费额度已耗尽（403），
+        # 换成下面三个仍在免费额度内的模型
         fallback_models = [
-            "kimi-k3",
-            "deepseek-v4-flash-0731",
-            "qwen-flash",  # 实测可用但较慢(约21s)，放最后兜底
+            "deepseek-v4.1-flash",
+            "qwen-plus",
+            "qwen4-max",
         ]
         for m in fallback_models:
             providers.append(OpenAICompatibleProvider(
@@ -456,8 +503,8 @@ def get_provider() -> LLMProvider:
             "SILICONFLOW_API_KEY / GLM_API_KEY 之一（可复制 .env.example 为 .env）"
         )
 
-    # 主模型agnes有RPM限制15
-    rate_limiter = RateLimiter(rpm=15)
+    # 主模型agnes有RPM限制10
+    rate_limiter = RateLimiter(rpm=10)
 
     return MultiModelProvider(providers, rate_limiter=rate_limiter)
 

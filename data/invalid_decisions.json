@@ -1,56 +1,63 @@
 {
-  "description": "失效/废止的商品归类决定",
-  "last_updated": "2026-09-10",
-  "total": 7,
-  "decisions": [
-    {
-      "decision_id": "Z2006－1045",
-      "product_name": "含铜宫内节育器",
-      "action": "废止",
-      "note": "随海关总署公告2018年第183号公布废止",
-      "source_announcement": "海关总署公告2018年第183号"
-    },
-    {
-      "decision_id": "Z2006－1148",
-      "product_name": "耳鼻喉检查台",
-      "action": "废止",
-      "note": "随海关总署公告2018年第183号公布废止",
-      "source_announcement": "海关总署公告2018年第183号"
-    },
-    {
-      "decision_id": "J2006－0023",
-      "product_name": "合成橡胶",
-      "action": "废止",
-      "note": "随海关总署公告2018年第183号公布废止",
-      "source_announcement": "海关总署公告2018年第183号"
-    },
-    {
-      "decision_id": "Z2006-0174",
-      "product_name": "卸妆凝露、柔和深层洗颜液",
-      "action": "废止",
-      "note": "随2020年公告公布废止",
-      "source_announcement": "海关总署公告2020年第108号"
-    },
-    {
-      "decision_id": "Z2006-0706",
-      "product_name": "油压阀",
-      "action": "废止",
-      "note": "随2020年公告公布废止",
-      "source_announcement": "海关总署公告2020年第108号"
-    },
-    {
-      "decision_id": "J2011-0017",
-      "product_name": "苹果IPAD用护套（塑料制）",
-      "action": "废止",
-      "note": "随2020年公告公布废止",
-      "source_announcement": "海关总署公告2020年第108号"
-    },
-    {
-      "decision_id": "Z2014-0007",
-      "product_name": "血糖测试电极片",
-      "action": "失效",
-      "note": "制发归类决定J2025-0002。",
-      "source_announcement": "海关总署公告2025年第259号"
-    }
-  ]
+ "description": "失效/废止的商品归类决定",
+ "last_updated": "2026-09-10",
+ "total": 8,
+ "decisions": [
+  {
+   "decision_id": "Z2006－1045",
+   "product_name": "含铜宫内节育器",
+   "action": "废止",
+   "note": "随海关总署公告2018年第183号公布废止",
+   "source_announcement": "海关总署公告2018年第183号"
+  },
+  {
+   "decision_id": "Z2006－1148",
+   "product_name": "耳鼻喉检查台",
+   "action": "废止",
+   "note": "随海关总署公告2018年第183号公布废止",
+   "source_announcement": "海关总署公告2018年第183号"
+  },
+  {
+   "decision_id": "J2006－0023",
+   "product_name": "合成橡胶",
+   "action": "废止",
+   "note": "随海关总署公告2018年第183号公布废止",
+   "source_announcement": "海关总署公告2018年第183号"
+  },
+  {
+   "decision_id": "Z2006-0174",
+   "product_name": "卸妆凝露、柔和深层洗颜液",
+   "action": "废止",
+   "note": "随2020年公告公布废止",
+   "source_announcement": "海关总署公告2020年第108号"
+  },
+  {
+   "decision_id": "Z2006-0706",
+   "product_name": "油压阀",
+   "action": "废止",
+   "note": "随2020年公告公布废止",
+   "source_announcement": "海关总署公告2020年第108号"
+  },
+  {
+   "decision_id": "J2011-0017",
+   "product_name": "苹果IPAD用护套（塑料制）",
+   "action": "废止",
+   "note": "随2020年公告公布废止",
+   "source_announcement": "海关总署公告2020年第108号"
+  },
+  {
+   "decision_id": "Z2014-0007",
+   "product_name": "血糖测试电极片",
+   "action": "失效",
+   "note": "制发归类决定J2025-0002。",
+   "source_announcement": "海关总署公告2025年第259号"
+  },
+  {
+   "decision_id": "W2020-65",
+   "product_name": "集成在四旋翼遥控无人机上的数码相机",
+   "action": "失效",
+   "note": "2022 版税则调整后，航拍无人机整机改按 8806.22（航拍无人机）归类；2025 年预裁定 R-2-5100-2025-0063/0064/0065（Y20、Y20-Pro、H18）与 R-2-2200-2024-0359（大疆 Mavic 3）均归 8806.2210。原 8525.80 口径不再适用，不能作为现行申报依据。",
+   "source_announcement": "2026 年进出口税则 8806.22；海关总署预裁定 R-2-5100-2025-0063/0065、R-2-2200-2024-0359"
+  }
+ ]
 }

@@ -2,7 +2,7 @@
 """Dataset 3 / 35 checks: audit + rule-engine cases (>= 35 by design).
 
 Covers, by really calling the code:
-  * data/boundary_rules.json (26 rules) via agent.tools.boundary_rules
+  * data/boundary_rules.json (35 rules) via agent.tools.boundary_rules
   * data/chapter_notes.json (22 notes) via agent.tools.chapter_notes
   * the legal-effect wording split between formal classification decisions
     (J/Z/W -> customs announcement number) and advance rulings (R- -> ruling

@@ -1,23 +1,61 @@
 {
   "_note": "Dataset-3 fixtures: audit / rule-engine cases. Rule indices refer to data/boundary_rules.json order (26 rules).",
-  "boundary_selfhit_idx": [0, 2, 4, 5, 6, 7, 9, 11, 12, 13, 14, 15],
-  "boundary_negative": ["xyzzy", "量子芯片"],
+  "boundary_selfhit_idx": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "boundary_negative": [
+    "xyzzy",
+    "量子芯片"
+  ],
   "chapter_top1": [
-    ["鸡胗", "NOTE-008"],
-    ["医用口罩", "NOTE-016"],
-    ["光伏焊带", "NOTE-015"],
-    ["电子保温杯", "NOTE-010"]
+    [
+      "鸡胗",
+      "NOTE-008"
+    ],
+    [
+      "医用口罩",
+      "NOTE-016"
+    ],
+    [
+      "光伏焊带",
+      "NOTE-015"
+    ],
+    [
+      "电子保温杯",
+      "NOTE-010"
+    ]
   ],
   "formal_hit_query": "冻煮蚕蛹",
   "pre_hit_query": "导热凝胶",
   "expected_formal_count": 536,
   "expected_pre_count": 1420,
-  "expected_boundary_count": 26,
+  "expected_boundary_count": 35,
   "expected_chapter_note_count": 22,
-  "expected_invalid_count": 7,
-  "example_keys": ["商品", "税号", "理由"],
-  "formal_announcement_markers": ["公告", "号"],
+  "expected_invalid_count": 8,
+  "example_keys": [
+    "商品",
+    "税号",
+    "理由"
+  ],
+  "formal_announcement_markers": [
+    "公告",
+    "号"
+  ],
   "pre_announcement_prefix": "海关总署预裁定决定书",
-  "invalid_actions": ["废止", "失效"],
-  "warning_marker": "\u26a0"
+  "invalid_actions": [
+    "废止",
+    "失效"
+  ],
+  "warning_marker": "⚠"
 }

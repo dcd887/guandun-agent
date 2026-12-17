@@ -3,7 +3,7 @@
 常见商品直接命中预置表 → 确定性结论，不经过LLM推理（弱模型下保证准确率与速度）
 数据源: data/preset_codes.json（由税则通 backend/main.py 的 PRESET_CODES 导出，单源同步）
 """
-import json, io
+import json, io, re
 from pathlib import Path
 
 _PRESET_PATH = Path(__file__).resolve().parent.parent.parent / "data" / "preset_codes.json"
@@ -53,7 +53,10 @@ _CLARIFY_KEYS_FALLBACK = (
 # 复合/多件/套装信号：一份描述里出现多件商品或"套装/组合"时，
 # 单独给其中一件的税号属于答非所问。
 _COMPOSITE_SIGNALS = (
-    "套装", "成套", "组合装", "配套", "礼盒", "和", "与", "及", "还有", "以及",
+    "套装", "成套", "组合装", "配套", "礼盒",
+    # 注意：不要把「和/与/及/还有/以及」当套装信号。
+    # 「以硫化镉和少量硫酸钡混合」「化学和机械方法联合制」都是单件商品，
+    # 裸连词会造成大面积误拦（2026-10-30 实测：这两类描述全被退回大模型）。
 )
 
 # 过宽关键词（只做整串相等判断，避免"运动鞋/塑料拖鞋"被单个"鞋"字牵连）：
@@ -102,6 +105,23 @@ def clarifiable_keys() -> tuple:
     return _CLARIFY_KEYS_CACHE
 
 
+
+_QUESTION_TAIL_RE = re.compile(
+    r"[，,、]?\s*(请问|麻烦|想确认|应|应该|应当|该)?\s*"
+    r"(归入|归到|归|适用|属于|对应|按哪个|是哪个)\s*[^，,。]*[？?]?\s*$"
+)
+
+
+def _strip_question_tail(text: str) -> str:
+    """去掉描述末尾的问句成分，返回纯商品描述。"""
+    s = (text or "").strip()
+    prev = None
+    while s and s != prev:
+        prev = s
+        s = _QUESTION_TAIL_RE.sub("", s).strip(" ，,。;；")
+    return s or (text or "").strip()
+
+
 def preset_needs_adjudication(description: str, key: str) -> str:
     """判断预置命中是否应先交回正常流程（需要追问/章注/无先例判断）。
 
@@ -118,6 +138,19 @@ def preset_needs_adjudication(description: str, key: str) -> str:
     k = (key or "").lower().strip()
     if not desc or not k:
         return ""
+    # 剥掉问句尾巴：用户常写「柚木地板，910×122×18mm，端部边部槽榫，归入哪个税则号列？」
+    # 不剥的话，命中键永远落在句中，会被下面的 key_embedded_mid 一律拦下。
+    desc = _strip_question_tail(desc)
+    # 属性型预置（靠属性命中的规则条目）允许出现在句中
+    try:
+        entry = _load_preset().get(k) or {}
+        if entry.get("allow_embedded"):
+            # 仍然拦套装，但不再拦 key_embedded
+            if any(sig in desc for sig in _COMPOSITE_SIGNALS):
+                return "composite"
+            return ""
+    except Exception:
+        pass
     for ck in clarifiable_keys():
         if not ck:
             continue
@@ -452,10 +485,13 @@ def prepend_user_correction(reply: str, user_message: str) -> str:
     codes = _re.findall(r"\b(\d{4})(?:\.\d{2,4})?\b", reply)
     if user_code not in codes:
         return reply
-    mine = [c for c in codes if c != user_code]
-    if not mine:
+    # 2026-12-15：原逻辑取"第一个不等于用户码的编码"当结论，导致回复里把用户的码
+    # 当正确结论、只把别的码当对比提及时（"应归1602，而非0504"）也被判成用户错。
+    # 改为：回复的主结论 = 第一个出现的 4 位码；与用户断言一致就不纠正。
+    primary = codes[0]
+    if primary == user_code:
         return reply
-    head = f"⚠️ 您的说法不正确：应归{mine[0]}，而非您提到的{user_code}。原因见下方依据。\n"
+    head = f"⚠️ 您的说法不正确：应归{primary}，而非您提到的{user_code}。原因见下方依据。\n"
     if reply.lstrip().startswith("【结论】"):
         return head + reply
     return head + "\n" + reply

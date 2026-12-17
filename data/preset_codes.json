@@ -1,3562 +1,4045 @@
 {
-  "笔记本电脑": {
-    "hs_code": "8471.3090",
-    "name": "其他便携式自动数据处理设备",
-    "confidence": 0.95,
-    "reason": "便携式自动数据处理设备，重量≤10kg，带键盘和显示器",
-    "basis": "依据：8471.30条文——便携式自动数据处理设备（重量≤10kg，至少有键盘和显示器）",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "手提电脑": {
-    "hs_code": "8471.3090",
-    "name": "其他便携式自动数据处理设备",
-    "confidence": 0.95,
-    "reason": "便携式自动数据处理设备，重量≤10kg，带键盘和显示器",
-    "basis": "依据：8471.30条文——便携式自动数据处理设备（重量≤10kg，至少有键盘和显示器）",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "平板电脑": {
-    "hs_code": "8471.3010",
-    "name": "平板电脑",
-    "confidence": 0.92,
-    "reason": "便携式自动数据处理设备，无物理键盘，以触摸屏为主要输入",
-    "basis": "依据：8471.30条文——便携式自动数据处理设备，子目3010为平板电脑",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "平板": {
-    "hs_code": "8471.3010",
-    "name": "平板电脑",
-    "confidence": 0.85,
-    "reason": "通常指平板电脑，便携式自动数据处理设备",
-    "basis": "依据：8471.30条文——便携式自动数据处理设备，子目3010为平板电脑",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "手机": {
-    "hs_code": "8517.1300",
-    "name": "移动电话",
-    "confidence": 0.95,
-    "reason": "蜂窝网络或其他无线网络的移动电话",
-    "basis": "依据：8517.13条文——移动电话，包括智能手机",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "智能手机": {
-    "hs_code": "8517.1300",
-    "name": "移动电话",
-    "confidence": 0.95,
-    "reason": "蜂窝网络或其他无线网络的移动电话，具备智能操作系统",
-    "basis": "依据：8517.13条文——移动电话，包括智能手机",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "保温杯": {
-    "hs_code": "9617.0090",
-    "name": "其他真空保温容器",
-    "confidence": 0.9,
-    "reason": "不锈钢真空保温容器，用于盛装饮品",
-    "basis": "依据：9617.00条文——真空保温容器及零件，子目0090为其他",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "不锈钢保温杯": {
-    "hs_code": "9617.0090",
-    "name": "其他真空保温容器",
-    "confidence": 0.92,
-    "reason": "不锈钢材质真空保温容器",
-    "basis": "依据：9617.00条文——真空保温容器及零件，子目0090为其他",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "口红": {
-    "hs_code": "3304.1000",
-    "name": "唇用化妆品 5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "唇膏": {
-    "hs_code": "3304.1000",
-    "name": "唇用化妆品",
-    "confidence": 0.95,
-    "reason": "唇用化妆品",
-    "basis": "依据：3304.10条文——唇用化妆品",
-    "import_tariff": 5,
-    "vat_rate": 13,
-    "consumption_tax": 15
-  },
-  "蓝牙耳机": {
-    "hs_code": "8518.3000",
-    "name": "耳机耳塞机",
-    "confidence": 0.9,
-    "reason": "蓝牙无线耳机，属于耳机耳塞机",
-    "basis": "依据：8518.30条文——耳机、耳塞机，不论是否装有传声器",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "耳机": {
-    "hs_code": "8518.3000",
-    "name": "耳机耳塞机",
-    "confidence": 0.88,
-    "reason": "耳机、耳塞机，不论有线无线",
-    "basis": "依据：8518.30条文——耳机、耳塞机，不论是否装有传声器",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "充电宝": {
-    "hs_code": "8507.6000",
-    "name": "锂离子蓄电池",
-    "confidence": 0.9,
-    "reason": "移动电源，核心为锂离子蓄电池",
-    "basis": "依据：8507.60条文——锂离子蓄电池",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "移动电源": {
-    "hs_code": "8507.6000",
-    "name": "锂离子蓄电池",
-    "confidence": 0.9,
-    "reason": "移动电源，核心为锂离子蓄电池",
-    "basis": "依据：8507.60条文——锂离子蓄电池",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "咖啡": {
-    "hs_code": "0901.2100",
-    "name": "已焙炒咖啡，未浸除咖啡碱",
-    "confidence": 0.85,
-    "reason": "通常指已焙炒咖啡，未脱咖啡因",
-    "basis": "依据：0901.21条文——已焙炒咖啡，未浸除咖啡碱",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "咖啡豆": {
-    "hs_code": "0901.2100",
-    "name": "已焙炒咖啡，未浸除咖啡碱",
-    "confidence": 0.88,
-    "reason": "已焙炒咖啡豆，未脱咖啡因",
-    "basis": "依据：0901.21条文——已焙炒咖啡，未浸除咖啡碱",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "速溶咖啡": {
-    "hs_code": "2101.1100",
-    "name": "咖啡浓缩精汁及以其为基本成分的制品",
-    "confidence": 0.92,
-    "reason": "速溶咖啡属于咖啡精汁及制品",
-    "basis": "依据：2101.11条文——咖啡浓缩精汁及以其为基本成分的制品",
-    "import_tariff": 12,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "红酒": {
-    "hs_code": "2204.2100",
-    "name": "葡萄汽酒以外的鲜葡萄酿造的酒，装入2升及以下容器",
-    "confidence": 0.9,
-    "reason": "鲜葡萄酿造的酒，通常装入2升及以下容器",
-    "basis": "依据：2204.21条文——鲜葡萄酿造的酒（葡萄汽酒除外），装入2升及以下容器",
-    "import_tariff": 14,
-    "vat_rate": 13,
-    "consumption_tax": 10
-  },
-  "葡萄酒": {
-    "hs_code": "2204.2100",
-    "name": "葡萄汽酒以外的鲜葡萄酿造的酒，装入2升及以下容器",
-    "confidence": 0.9,
-    "reason": "鲜葡萄酿造的酒，通常装入2升及以下容器",
-    "basis": "依据：2204.21条文——鲜葡萄酿造的酒（葡萄汽酒除外），装入2升及以下容器",
-    "import_tariff": 14,
-    "vat_rate": 13,
-    "consumption_tax": 10
-  },
-  "啤酒": {
-    "hs_code": "2203.0000",
-    "name": "麦芽酿造的啤酒",
-    "confidence": 0.95,
-    "reason": "麦芽酿造的啤酒",
-    "basis": "依据：2203.00条文——麦芽酿造的啤酒",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "t恤": {
-    "hs_code": "6109.1000",
-    "name": "棉制T恤衫、汗衫及其他背心",
-    "confidence": 0.88,
-    "reason": "针织T恤衫，通常为棉制",
-    "basis": "依据：6109.10条文——棉制T恤衫、汗衫及其他背心",
-    "import_tariff": 14,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "运动鞋": {
-    "hs_code": "6404.1100",
-    "name": "运动鞋靴； 网球鞋、 篮球鞋、 体",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "雨伞": {
-    "hs_code": "6601.9100",
-    "name": "折叠伞",
-    "confidence": 0.88,
-    "reason": "通常指折叠雨伞",
-    "basis": "依据：6601.91条文——折叠伞",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "眼镜": {
-    "hs_code": "9004.9090",
-    "name": "其他眼镜",
-    "confidence": 0.8,
-    "reason": "眼镜，未明确是否太阳镜，按其他眼镜归类",
-    "basis": "依据：9004.90条文——其他眼镜",
-    "import_tariff": 6,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "太阳镜": {
-    "hs_code": "9004.1000",
-    "name": "太阳镜",
-    "confidence": 0.92,
-    "reason": "太阳镜，变色镜除外",
-    "basis": "依据：9004.10条文——太阳镜",
-    "import_tariff": 6,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "奶粉": {
-    "hs_code": "0402.2100",
-    "name": "脂肪含量≤1.5%的固状乳及奶油",
-    "confidence": 0.85,
-    "reason": "奶粉通常为脱脂或低脂固状乳",
-    "basis": "依据：0402.21条文——脂肪含量≤1.5%的固状乳及奶油",
-    "import_tariff": 5,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "不锈钢锅": {
-    "hs_code": "7323.9300",
-    "name": "不锈钢制厨房器具",
-    "confidence": 0.9,
-    "reason": "不锈钢制厨房用锅具",
-    "basis": "依据：7323.93条文——不锈钢制厨房器具",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "乌龙茶": {
-    "hs_code": "0902.3010",
-    "name": "乌龙茶（内包装≤3kg）",
-    "confidence": 0.95,
-    "reason": "乌龙茶为半发酵茶，内包装≤3kg归0902.3010",
-    "basis": "依据：0902.30条文——红茶及半发酵茶，内包装≤3kg；子目3010乌龙茶",
-    "import_tariff": 15,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "熏罗非鱼": {
-    "hs_code": "0305.4400",
-    "name": "熏罗非鱼（熏制前或熏制中烹煮仍归此）",
-    "confidence": 0.9,
-    "reason": "罗非鱼熏鱼，不论熏制前或熏制过程中是否烹煮，均归0305.4400",
-    "basis": "依据：0305.44条文——熏鱼，罗非鱼；品目0305注释",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "乳清粉": {
-    "hs_code": "0404.1000",
-    "name": "乳清及改性乳清",
-    "confidence": 0.95,
-    "reason": "乳清粉为乳清及改性乳清制品",
-    "basis": "依据：0404.10条文——乳清及改性乳清，不论是否浓缩",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "冻鹅肝": {
-    "hs_code": "0207.5500",
-    "name": "其他（鹅、鸭食用杂碎），冻的 20",
-    "confidence": 0.92,
-    "reason": "冻鹅肝为鹅/鸭食用杂碎（冻），归0207.5500",
-    "basis": "依据：第02章品目0207.5500条文——鹅/鸭的食用杂碎，冻的",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "鲸鱼油": {
-    "hs_code": "1504.3000",
-    "name": "海生哺乳动物的油、脂",
-    "confidence": 0.92,
-    "reason": "鲸鱼油为海生哺乳动物油脂，未化学改性归1504.3000",
-    "basis": "依据：1504.30条文——海生哺乳动物的油、脂及其分离品",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "馄饨": {
-    "hs_code": "1902.2000",
-    "name": "包馅面食（馄饨）",
-    "confidence": 0.95,
-    "reason": "肉馅馄饨为包馅面食，不论是否烹煮归1902.2000；馅料占比不影响品目",
-    "basis": "依据：1902.20条文——包馅面食，不论是否烹煮或经其他方法加工",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "蜂胶": {
-    "hs_code": "2106.9090",
-    "name": "保健食品（蜂胶胶囊）",
-    "confidence": 0.75,
-    "reason": "蜂胶胶囊按保健食品归2106.9090（未按药品注册）；若以药品形式销售归3004，需复核",
-    "basis": "依据：2106.90条文——其他品目未列名的食品",
-    "import_tariff": 12,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "菊花": {
-    "hs_code": "1211.9015",
-    "name": "菊花（药用）",
-    "confidence": 0.9,
-    "reason": "晒干的菊花可泡茶入药，归1211.9015药料用植物",
-    "basis": "依据：1211.90条文——主要用于药料的植物；子目9015菊花",
-    "import_tariff": 6,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "牛油果": {
-    "hs_code": "0804.4000",
-    "name": "鳄梨（牛油果）",
-    "confidence": 0.95,
-    "reason": "鲜牛油果即鳄梨，归0804.4000",
-    "basis": "依据：0804.40条文——鳄梨，鲜或干",
-    "import_tariff": 25,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "鸡肝": {
-    "hs_code": "1602.2000",
-    "name": "动物肝（制作或保藏）",
-    "confidence": 0.92,
-    "reason": "鸡肝罐头为制作或保藏的动物肝，归1602.2000（优先于鸡杂碎1602.32）",
-    "basis": "依据：1602.20条文——动物肝，制作或保藏",
-    "import_tariff": 5,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "金枪鱼罐头": {
-    "hs_code": "1604.1400",
-    "name": "金枪鱼制作或保藏",
-    "confidence": 0.95,
-    "reason": "块状金枪鱼罐头为制作或保藏的金枪鱼",
-    "basis": "依据：1604.14条文——金枪鱼、鲣及狐鲣制作或保藏",
-    "import_tariff": 5,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "块状金枪鱼制作的罐头": {
-    "hs_code": "1604.1400",
-    "name": "金枪鱼制作或保藏（罐头）",
-    "confidence": 0.95,
-    "reason": "块状金枪鱼制作的罐头为制作或保藏的金枪鱼，归1604.1400",
-    "basis": "依据：1604.14条文——金枪鱼、鲣及狐鲣制作或保藏",
-    "import_tariff": 5,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "冰淇淋": {
-    "hs_code": "2105.0000",
-    "name": "冰淇淋",
-    "confidence": 0.95,
-    "reason": "巧克力冰淇淋仍属冰淇淋，不论是否含可可均归2105.0000",
-    "basis": "依据：2105.00条文——冰淇淋及其他冰制食品，不论是否含可可",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "棒棒糖": {
-    "hs_code": "1704.9000",
-    "name": "其他含糖糖果（棒棒糖）",
-    "confidence": 0.92,
-    "reason": "棒棒糖为含糖糖果（硬糖），归1704.9000",
-    "basis": "依据：1704.90条文——其他不含可可的糖食",
-    "import_tariff": 10,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "黑巧克力": {
-    "hs_code": "1806.3200",
-    "name": "其他不夹心巧克力（含黑巧克力）",
-    "confidence": 0.9,
-    "reason": "黑巧克力为不夹心块状巧克力，归1806.3200（1806.3100为夹心）",
-    "basis": "依据：1806.32条文——其他不夹心的块状或条状巧克力",
-    "import_tariff": 10,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "锂电池": {
-    "hs_code": "8507.6000",
-    "name": "锂离子蓄电池",
-    "confidence": 0.92,
-    "reason": "锂电池为锂离子蓄电池，归8507.6000（2805.30的'电池级'指锂金属原料，非电池产品）",
-    "basis": "依据：8507.60条文——锂离子蓄电池",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "手表": {
-    "hs_code": "9102.1900",
-    "name": "其他手表（非贵金属表壳）",
-    "confidence": 0.8,
-    "reason": "手表通用词按普通金属表归9102（9101为贵金属表壳）；子目按机芯类型确认，1900为电子表'其他'",
-    "basis": "依据：品目9102条文——手表、怀表及其他表（税目91.01货品除外）",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "活鸡，种用": {
-    "hs_code": "0105.9410",
-    "name": "改良种用鸡（重量>185g）",
-    "confidence": 0.9,
-    "reason": "2.5kg活鸡种用为改良种用鸡（>185g），归0105.9410",
-    "basis": "依据：0105.94条文——鸡，重量超过185克；子目9410改良种用",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "活鸡,种用": {
-    "hs_code": "0105.9410",
-    "name": "改良种用鸡（重量>185g）",
-    "confidence": 0.9,
-    "reason": "2.5kg活鸡种用为改良种用鸡（>185g），归0105.9410",
-    "basis": "依据：0105.94条文——鸡，重量超过185克；子目9410改良种用",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "种用活鸡": {
-    "hs_code": "0105.9410",
-    "name": "改良种用鸡（重量>185g）",
-    "confidence": 0.9,
-    "reason": "2.5kg活鸡种用为改良种用鸡（>185g），归0105.9410",
-    "basis": "依据：0105.94条文——鸡，重量超过185克；子目9410改良种用",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "改良种用鸡": {
-    "hs_code": "0105.9410",
-    "name": "改良种用鸡（重量>185g）",
-    "confidence": 0.9,
-    "reason": "2.5kg活鸡种用为改良种用鸡（>185g），归0105.9410",
-    "basis": "依据：0105.94条文——鸡，重量超过185克；子目9410改良种用",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "蛋糕": {
-    "hs_code": "1905.9000",
-    "name": "其他糕饼点心（蛋糕）",
-    "confidence": 0.92,
-    "reason": "生日蛋糕为糕饼点心，归1905.9000",
-    "basis": "依据：1905.90条文——面包、糕点、饼干及其他烘焙糕饼",
-    "import_tariff": 10,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "炒熟的松子": {
-    "hs_code": "2008.1999",
-    "name": "制作或保藏的坚果（炒松子）",
-    "confidence": 0.9,
-    "reason": "炒熟的松子属制作或保藏的坚果，归2008.1999（超出0802鲜干范围）",
-    "basis": "依据：2008.19条文——其他制作或保藏的坚果",
-    "import_tariff": 5,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "果汁": {
-    "hs_code": "2009.9010",
-    "name": "混合果汁",
-    "confidence": 0.88,
-    "reason": "梨60%苹果40%为混合果汁，归2009.9010（混合果汁子目）",
-    "basis": "依据：2009.90条文——混合果汁",
-    "import_tariff": 5,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "扁豆": {
-    "hs_code": "0708.2000",
-    "name": "豇豆及菜豆（扁豆）",
-    "confidence": 0.9,
-    "reason": "新鲜扁豆即豇豆及菜豆，归0708.2000",
-    "basis": "依据：0708.20条文——豇豆及菜豆，鲜或冷藏",
-    "import_tariff": 13,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "汾酒": {
-    "hs_code": "2208.9020",
-    "name": "白酒（汾酒）",
-    "confidence": 0.95,
-    "reason": "汾酒55%为白酒（谷物蒸馏酒），归2208.9020",
-    "basis": "依据：2208.90条文——其他蒸馏酒；子目9020白酒",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "粽子": {
-    "hs_code": "1904.9000",
-    "name": "其他谷物制品（粽子）",
-    "confidence": 0.8,
-    "reason": "粽子为糯米蒸制谷物制品，归1904.9000（与1905.9000糕饼存在边界争议，建议复核）",
-    "basis": "依据：1904.90条文——预煮或经其他方法加工的谷物（玉米除外）",
-    "import_tariff": 10,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "可乐": {
-    "hs_code": "2202.1000",
-    "name": "加味加糖水（可乐）",
-    "confidence": 0.95,
-    "reason": "可乐为加味加糖的碳酸饮料水",
-    "basis": "依据：2202.10条文——加味、加糖或其他甜物质的水，包括矿泉水及汽水",
-    "import_tariff": 5,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "绿茶": {
-    "hs_code": "0902.1090",
-    "name": "绿茶（内包装≤3kg）",
-    "confidence": 0.95,
-    "reason": "绿茶内包装≤3kg归0902.1010",
-    "basis": "依据：0902.10条文——绿茶，内包装≤3kg；子目1010",
-    "import_tariff": 15,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "小麦粉": {
-    "hs_code": "1101.0000",
-    "name": "小麦或混合麦细粉",
-    "confidence": 0.95,
-    "reason": "小麦粉为小麦细粉",
-    "basis": "依据：1101.00条文——小麦或混合麦的细粉",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "花生油": {
-    "hs_code": "1508.9000",
-    "name": "花生油及其分离品（精制）",
-    "confidence": 0.8,
-    "reason": "市售精制花生油归1508.9000；若为初榨归1508.1000，需确认工艺",
-    "basis": "依据：1508.90条文——花生油及其分离品（初榨除外）",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "豆腐": {
-    "hs_code": "2106.9090",
-    "name": "其他品目未列名食品（豆腐）",
-    "confidence": 0.6,
-    "reason": "豆腐按未列名食品归2106.9090（部分观点归2008.9990，有争议建议复核）",
-    "basis": "依据：2106.90条文——其他品目未列名的食品",
-    "import_tariff": 12,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "番茄酱": {
-    "hs_code": "2002.9090",
-    "name": "其他 5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "方便面": {
-    "hs_code": "1902.3020",
-    "name": "即食或速烹面条（方便面）",
-    "confidence": 0.92,
-    "reason": "方便面为经预煮的即食面，归1902.3020",
-    "basis": "依据：1902.30条文——面食（非包馅）；子目3020即食或速烹",
-    "import_tariff": 10,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "薯片": {
-    "hs_code": "2005.2000",
-    "name": "马铃薯制作或保藏（薯片）",
-    "confidence": 0.92,
-    "reason": "薯片为制作或保藏的马铃薯薄片",
-    "basis": "依据：2005.20条文——马铃薯制作或保藏",
-    "import_tariff": 5,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "牛肉干": {
-    "hs_code": "1602.5090",
-    "name": "牛肉制作或保藏（牛肉干）",
-    "confidence": 0.92,
-    "reason": "牛肉干为制作或保藏的牛肉",
-    "basis": "依据：1602.50条文——牛肉制作或保藏；子目5090其他",
-    "import_tariff": 12,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "西装": {
-    "hs_code": "6203.1100",
-    "name": "男式西服套装",
-    "confidence": 0.6,
-    "reason": "西装通常指男式西服套装6203.11（羊毛制）；女式西服归6204，需确认性别材质",
-    "basis": "依据：6203.11条文——羊毛或动物细毛制男式西服套装",
-    "import_tariff": 10,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "羊毛衫": {
-    "hs_code": "6110.1100",
-    "name": "羊毛制针织套头衫",
-    "confidence": 0.92,
-    "reason": "羊毛衫为羊毛制针织套头衫",
-    "basis": "依据：6110.11条文——羊毛制针织或钩编套头衫",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "皮鞋": {
-    "hs_code": "6403.9900",
-    "name": "皮革面其他鞋靴",
-    "confidence": 0.7,
-    "reason": "皮鞋为皮革面鞋靴，6403.99为其他（需确认是否运动鞋6403.91等）",
-    "basis": "依据：6403.99条文——其他皮革面鞋靴",
-    "import_tariff": 10,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "皮衣": {
-    "hs_code": "4203.1000",
-    "name": "皮革或再生皮革制衣服",
-    "confidence": 0.92,
-    "reason": "皮衣为皮革制衣服",
-    "basis": "依据：4203.10条文——皮革或再生皮革制衣服",
-    "import_tariff": 10,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "塑料杯": {
-    "hs_code": "3924.1000",
-    "name": "塑料制餐具及厨房用具（杯）",
-    "confidence": 0.92,
-    "reason": "塑料杯为塑料制餐具",
-    "basis": "依据：3924.10条文——塑料制餐具及厨房用具",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "玻璃杯": {
-    "hs_code": "7013.3700",
-    "name": "玻璃杯（非保温）",
-    "confidence": 0.7,
-    "reason": "普通玻璃杯归7013.3700（玻璃器皿）；带把手等特殊形状子目不同",
-    "basis": "依据：7013.37条文——其他玻璃杯",
-    "import_tariff": 10,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "陶瓷碗": {
-    "hs_code": "6912.0010",
-    "name": "陶瓷制餐具",
-    "confidence": 0.92,
-    "reason": "陶瓷碗为陶瓷制餐具（瓷或陶）",
-    "basis": "依据：6912.00条文——陶瓷制餐具、厨房器具",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "纸箱": {
-    "hs_code": "4819.1000",
-    "name": "纸板箱",
-    "confidence": 0.92,
-    "reason": "纸箱为纸或纸板制箱",
-    "basis": "依据：4819.10条文——瓦楞纸或纸板制的箱、盒",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "羽毛球拍": {
-    "hs_code": "9506.5900",
-    "name": "其他球拍（羽毛球拍）",
-    "confidence": 0.85,
-    "reason": "羽毛球拍为体育用球拍",
-    "basis": "依据：9506.59条文——其他球拍（含羽毛球拍）",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "自行车": {
-    "hs_code": "8712.0090",
-    "name": "其他自行车",
-    "confidence": 0.92,
-    "reason": "普通自行车归8712.0090",
-    "basis": "依据：8712.00条文——自行车及其他非机动脚踏车",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "空调": {
-    "hs_code": "8415.1021",
-    "name": "窗式或壁式空调",
-    "confidence": 0.6,
-    "reason": "空调常见为窗式/壁式8415.10或分体式8415.20，需确认类型",
-    "basis": "依据：8415.10条文——窗式或壁式空调器",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "冰箱": {
-    "hs_code": "8418.1030",
-    "name": "冷藏冷冻组合机（冰箱）",
-    "confidence": 0.92,
-    "reason": "家用冰箱为冷藏冷冻组合机",
-    "basis": "依据：8418.10条文——冷藏冷冻组合机，各自装有单独外门",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "手机壳": {
-    "hs_code": "3926.9090",
-    "name": "塑料制手机保护壳",
-    "confidence": 0.6,
-    "reason": "塑料手机壳常见归3926.9090；按手机专用零件观点可归8517.7990，有争议建议复核",
-    "basis": "依据：3926.90条文——其他塑料制品",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "枕头": {
-    "hs_code": "9404.9030",
-    "name": "枕头及寝具",
-    "confidence": 0.92,
-    "reason": "枕头为填充寝具",
-    "basis": "依据：9404.90条文——枕头、靠垫等寝具；子目9030",
-    "import_tariff": 8,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "黄酒": {
-    "hs_code": "2206.0010",
-    "name": "其他发酵饮料（黄酒）",
-    "confidence": 0.92,
-    "reason": "黄酒为谷物发酵饮料，归2206.0000",
-    "basis": "依据：2206.00条文——其他发酵饮料（如黄酒）",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "食盐": {
-    "hs_code": "2501.0011",
-    "name": "食用盐",
-    "confidence": 0.92,
-    "reason": "食用盐归2501.0011",
-    "basis": "依据：2501.00条文——盐；子目0011食用盐",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "驴": {
-    "hs_code": "0101.3090",
-    "name": "其他 10",
-    "confidence": 0.85,
-    "reason": "驴按主体词与状态词归类，锁01章命中0101.3090",
-    "basis": "依据：第01章品目0101.3090条文——其他 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "驴肉": {
-    "hs_code": "0205.0000",
-    "name": "鲜、冷、冻马、驴、骡肉 20",
-    "confidence": 0.85,
-    "reason": "驴肉按主体词与状态词归类，锁02章命中0205.0000",
-    "basis": "依据：第02章品目0205.0000条文——鲜、冷、冻马、驴、骡肉 20",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "冻全鸡": {
-    "hs_code": "0207.1200",
-    "name": "整只，冻的 20",
-    "confidence": 0.85,
-    "reason": "冻全鸡按主体词与状态词归类，锁02章命中0207.1200",
-    "basis": "依据：第02章品目0207.1200条文——整只，冻的 20",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "全鸡": {
-    "hs_code": "0207.1100",
-    "name": "整只，鲜或冷的 20",
-    "confidence": 0.85,
-    "reason": "全鸡按主体词与状态词归类，锁02章命中0207.1100",
-    "basis": "依据：第02章品目0207.1100条文——整只，鲜或冷的 20",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "冻的鹅肝": {
-    "hs_code": "0207.5500",
-    "name": "其他（鹅、鸭食用杂碎），冻的 20",
-    "confidence": 0.92,
-    "reason": "冻鹅肝为鹅/鸭食用杂碎（冻），归0207.5500（税目01.05所列家禽的鲜、冷、冻肉及食用杂碎，鹅/鸭项下'其他，冻的'）",
-    "basis": "依据：第02章品目0207.5500条文——鹅/鸭的食用杂碎，冻的",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "鹅肝": {
-    "hs_code": "0207.5300",
-    "name": "肥肝（鹅肝、鸭肝），鲜或冷的 20",
-    "confidence": 0.85,
-    "reason": "鹅肝为鹅/鸭肥肝（鲜或冷），归0207.5300；若为冻态则归0207.5500",
-    "basis": "依据：第02章品目0207.5300条文——肥肝，鲜或冷的",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "冻的鸭肝": {
-    "hs_code": "0207.5500",
-    "name": "其他（鹅、鸭食用杂碎），冻的 20",
-    "confidence": 0.92,
-    "reason": "冻鸭肝为鹅/鸭食用杂碎（冻），归0207.5500",
-    "basis": "依据：第02章品目0207.5500条文——鹅/鸭的食用杂碎，冻的",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "冻鸭肝": {
-    "hs_code": "0207.5500",
-    "name": "其他（鹅、鸭食用杂碎），冻的 20",
-    "confidence": 0.92,
-    "reason": "冻鸭肝为鹅/鸭食用杂碎（冻），归0207.5500",
-    "basis": "依据：第02章品目0207.5500条文——鹅/鸭的食用杂碎，冻的",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "鸭肝": {
-    "hs_code": "0207.5300",
-    "name": "肥肝（鹅肝、鸭肝），鲜或冷的 20",
-    "confidence": 0.85,
-    "reason": "鸭肝为鹅/鸭肥肝（鲜或冷），归0207.5300；若为冻态则归0207.5500",
-    "basis": "依据：第02章品目0207.5300条文——肥肝，鲜或冷的",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "冻鸡肝": {
-    "hs_code": "0207.4500",
-    "name": "其他（鸡的食用杂碎），冻的 20",
-    "confidence": 0.92,
-    "reason": "冻鸡肝为鸡的食用杂碎（冻），归0207.4500（0207.4300为鲜/冷的肥肝）",
-    "basis": "依据：第02章品目0207.4500条文——鸡的食用杂碎，其他，冻的",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "冻的鸡肝": {
-    "hs_code": "0207.4500",
-    "name": "其他（鸡的食用杂碎），冻的 20",
-    "confidence": 0.92,
-    "reason": "冻鸡肝为鸡的食用杂碎（冻），归0207.4500（0207.4300为鲜/冷的肥肝）",
-    "basis": "依据：第02章品目0207.4500条文——鸡的食用杂碎，其他，冻的",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "鲜牛奶": {
-    "hs_code": "0401.2000",
-    "name": "按重量计脂肪含量超过1％，但",
-    "confidence": 0.85,
-    "reason": "鲜牛奶按主体词与状态词归类，锁04章命中0401.2000",
-    "basis": "依据：第04章品目0401.2000条文——按重量计脂肪含量超过1％，但",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "奶粉（婴儿）": {
-    "hs_code": "1901.1010",
-    "name": "配方奶粉 15",
-    "confidence": 0.85,
-    "reason": "奶粉（婴儿）按主体词与状态词归类，锁19章命中1901.1010",
-    "basis": "依据：第19章品目1901.1010条文——配方奶粉 15",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "牛毛": {
-    "hs_code": "0502.9020",
-    "name": "废料 20",
-    "confidence": 0.85,
-    "reason": "牛毛按主体词与状态词归类，锁05章命中0502.9020",
-    "basis": "依据：第05章品目0502.9020条文——废料 20",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "海象牙": {
-    "hs_code": "0507.1000",
-    "name": "兽牙；兽牙粉末及废料 10",
-    "confidence": 0.85,
-    "reason": "海象牙按主体词与状态词归类，锁05章命中0507.1000",
-    "basis": "依据：第05章品目0507.1000条文——兽牙；兽牙粉末及废料 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "青椒": {
-    "hs_code": "0709.6000",
-    "name": "辣椒属及多香果属的果实 13",
-    "confidence": 0.85,
-    "reason": "青椒按主体词与状态词归类，锁07章命中0709.6000",
-    "basis": "依据：第07章品目0709.6000条文——辣椒属及多香果属的果实 13",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "青椒（鲜）": {
-    "hs_code": "0709.6000",
-    "name": "辣椒属及多香果属的果实 13",
-    "confidence": 0.85,
-    "reason": "青椒（鲜）按主体词与状态词归类，锁07章命中0709.6000",
-    "basis": "依据：第07章品目0709.6000条文——辣椒属及多香果属的果实 13",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "椰子（干）": {
-    "hs_code": "0801.1100",
-    "name": "干的 12∆7",
-    "confidence": 0.85,
-    "reason": "椰子（干）按主体词与状态词归类，锁08章命中0801.1100",
-    "basis": "依据：第08章品目0801.1100条文——干的 12∆7",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "核桃（去壳）": {
-    "hs_code": "0802.1200",
-    "name": "去壳 10",
-    "confidence": 0.85,
-    "reason": "核桃（去壳）按主体词与状态词归类，锁08章命中0802.1200",
-    "basis": "依据：第08章品目0802.1200条文——去壳 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "杏仁（鲜）": {
-    "hs_code": "0802.1100",
-    "name": "未去壳 24∆10",
-    "confidence": 0.85,
-    "reason": "杏仁（鲜）按主体词与状态词归类，锁08章命中0802.1100",
-    "basis": "依据：第08章品目0802.1100条文——未去壳 24∆10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "橙子（鲜）": {
-    "hs_code": "0805.1000",
-    "name": "橙 11",
-    "confidence": 0.85,
-    "reason": "橙子（鲜）按主体词与状态词归类，锁08章命中0805.1000",
-    "basis": "依据：第08章品目0805.1000条文——橙 11",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "木瓜（鲜）": {
-    "hs_code": "0807.2000",
-    "name": "番木瓜 25",
-    "confidence": 0.85,
-    "reason": "木瓜（鲜）按主体词与状态词归类，锁08章命中0807.2000",
-    "basis": "依据：第08章品目0807.2000条文——番木瓜 25",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "胡椒（磨碎）": {
-    "hs_code": "0904.1200",
-    "name": "已磨 20",
-    "confidence": 0.85,
-    "reason": "胡椒（磨碎）按主体词与状态词归类，锁09章命中0904.1200",
-    "basis": "依据：第09章品目0904.1200条文——已磨 20",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "肉豆蔻": {
-    "hs_code": "0908.1100",
-    "name": "未磨 8",
-    "confidence": 0.85,
-    "reason": "肉豆蔻按主体词与状态词归类，锁09章命中0908.1100",
-    "basis": "依据：第09章品目0908.1100条文——未磨 8",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "藏红花": {
-    "hs_code": "0910.2000",
-    "name": "番红花 2",
-    "confidence": 0.85,
-    "reason": "藏红花按主体词与状态词归类，锁09章命中0910.2000",
-    "basis": "依据：第09章品目0910.2000条文——番红花 2",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "大麦": {
-    "hs_code": "1003.9000",
-    "name": "其他 3",
-    "confidence": 0.85,
-    "reason": "大麦按主体词与状态词归类，锁10章命中1003.9000",
-    "basis": "依据：第10章品目1003.9000条文——其他 3",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "麦芽": {
-    "hs_code": "1107.1000",
-    "name": "未焙制 10",
-    "confidence": 0.85,
-    "reason": "麦芽按主体词与状态词归类，锁11章命中1107.1000",
-    "basis": "依据：第11章品目1107.1000条文——未焙制 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "麦芽糖": {
-    "hs_code": "1702.9011",
-    "name": "甘蔗糖或甜菜糖水溶液 30",
-    "confidence": 0.85,
-    "reason": "麦芽糖按主体词与状态词归类，锁17章命中1702.9011",
-    "basis": "依据：第17章品目1702.9011条文——甘蔗糖或甜菜糖水溶液 30",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "甜菜籽": {
-    "hs_code": "1209.1000",
-    "name": "糖甜菜子 0",
-    "confidence": 0.85,
-    "reason": "甜菜籽按主体词与状态词归类，锁12章命中1209.1000",
-    "basis": "依据：第12章品目1209.1000条文——糖甜菜子 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "甜菜": {
-    "hs_code": "0706.1000",
-    "name": "胡萝卜及芜菁 13",
-    "confidence": 0.85,
-    "reason": "甜菜按主体词与状态词归类，锁07章命中0706.1000",
-    "basis": "依据：第07章品目0706.1000条文——胡萝卜及芜菁 13",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "火腿": {
-    "hs_code": "1602.4990",
-    "name": "其他 5",
-    "confidence": 0.85,
-    "reason": "火腿按主体词与状态词归类，锁16章命中1602.4990",
-    "basis": "依据：第16章品目1602.4990条文——其他 5",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "鱼罐头（沙丁鱼）": {
-    "hs_code": "1604.1300",
-    "name": "沙丁鱼、 小沙丁鱼属、 黍鲱或西",
-    "confidence": 0.85,
-    "reason": "鱼罐头（沙丁鱼）按主体词与状态词归类，锁16章命中1604.1300",
-    "basis": "依据：第16章品目1604.1300条文——沙丁鱼、 小沙丁鱼属、 黍鲱或西",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "可可粉": {
-    "hs_code": "1805.0000",
-    "name": "未加糖或其他甜物质的可可粉 15",
-    "confidence": 0.85,
-    "reason": "可可粉按主体词与状态词归类，锁18章命中1805.0000",
-    "basis": "依据：第18章品目1805.0000条文——未加糖或其他甜物质的可可粉 15",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "意大利面": {
-    "hs_code": "1902.1900",
-    "name": "其他 10",
-    "confidence": 0.85,
-    "reason": "意大利面按主体词与状态词归类，锁19章命中1902.1900",
-    "basis": "依据：第19章品目1902.1900条文——其他 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "麦片": {
-    "hs_code": "1904.1000",
-    "name": "谷物或谷物产品经膨化或烘炒",
-    "confidence": 0.85,
-    "reason": "麦片按主体词与状态词归类，锁19章命中1904.1000",
-    "basis": "依据：第19章品目1904.1000条文——谷物或谷物产品经膨化或烘炒",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "芥末酱": {
-    "hs_code": "2103.3000",
-    "name": "芥子粉及其调制品 12",
-    "confidence": 0.85,
-    "reason": "芥末酱按主体词与状态词归类，锁21章命中2103.3000",
-    "basis": "依据：第21章品目2103.3000条文——芥子粉及其调制品 12",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "芥末": {
-    "hs_code": "2103.3000",
-    "name": "芥子粉及其调制品 12",
-    "confidence": 0.85,
-    "reason": "芥末按主体词与状态词归类，锁21章命中2103.3000",
-    "basis": "依据：第21章品目2103.3000条文——芥子粉及其调制品 12",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "能量饮料": {
-    "hs_code": "2202.1000",
-    "name": "加味、加糖或其他甜物质的水，",
-    "confidence": 0.85,
-    "reason": "能量饮料按主体词与状态词归类，锁22章命中2202.1000",
-    "basis": "依据：第22章品目2202.1000条文——加味、加糖或其他甜物质的水，",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "乙醇（未变性）": {
-    "hs_code": "2207.1000",
-    "name": "未改性乙醇， 按容量计酒精浓度",
-    "confidence": 0.85,
-    "reason": "乙醇（未变性）按主体词与状态词归类，锁22章命中2207.1000",
-    "basis": "依据：第22章品目2207.1000条文——未改性乙醇， 按容量计酒精浓度",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "乙醇": {
-    "hs_code": "2207.1000",
-    "name": "未改性乙醇， 按容量计酒精浓度",
-    "confidence": 0.85,
-    "reason": "乙醇按主体词与状态词归类，锁22章命中2207.1000",
-    "basis": "依据：第22章品目2207.1000条文——未改性乙醇， 按容量计酒精浓度",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "变性乙醇": {
-    "hs_code": "2207.2000",
-    "name": "任何浓度的改性乙醇及其他酒",
-    "confidence": 0.85,
-    "reason": "变性乙醇按主体词与状态词归类，锁22章命中2207.2000",
-    "basis": "依据：第22章品目2207.2000条文——任何浓度的改性乙醇及其他酒",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "烟草（未加工）": {
-    "hs_code": "2401.1090",
-    "name": "其他 10",
-    "confidence": 0.85,
-    "reason": "烟草（未加工）按主体词与状态词归类，锁24章命中2401.1090",
-    "basis": "依据：第24章品目2401.1090条文——其他 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "烟草": {
-    "hs_code": "2401.1090",
-    "name": "其他 10",
-    "confidence": 0.85,
-    "reason": "烟草按主体词与状态词归类，锁24章命中2401.1090",
-    "basis": "依据：第24章品目2401.1090条文——其他 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "石墨": {
-    "hs_code": "2504.1099",
-    "name": "其他 3",
-    "confidence": 0.85,
-    "reason": "石墨按主体词与状态词归类，锁25章命中2504.1099",
-    "basis": "依据：第25章品目2504.1099条文——其他 3",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "石墨电极": {
-    "hs_code": "8545.1100",
-    "name": "炉用 8",
-    "confidence": 0.85,
-    "reason": "石墨电极按主体词与状态词归类，锁85章命中8545.1100",
-    "basis": "依据：第85章品目8545.1100条文——炉用 8",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "铁矿石": {
-    "hs_code": "2601.1190",
-    "name": "其他 0",
-    "confidence": 0.85,
-    "reason": "铁矿石按主体词与状态词归类，锁26章命中2601.1190",
-    "basis": "依据：第26章品目2601.1190条文——其他 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "铝土矿": {
-    "hs_code": "2606.0000",
-    "name": "铝矿砂及其精矿 0",
-    "confidence": 0.85,
-    "reason": "铝土矿按主体词与状态词归类，锁26章命中2606.0000",
-    "basis": "依据：第26章品目2606.0000条文——铝矿砂及其精矿 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "油漆": {
-    "hs_code": "3208.9090",
-    "name": "其他 10",
-    "confidence": 0.85,
-    "reason": "油漆按主体词与状态词归类，锁32章命中3208.9090",
-    "basis": "依据：第32章品目3208.9090条文——其他 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "油漆刷": {
-    "hs_code": "9603.3010",
-    "name": "画笔 8",
-    "confidence": 0.85,
-    "reason": "油漆刷按主体词与状态词归类，锁96章命中9603.3010",
-    "basis": "依据：第96章品目9603.3010条文——画笔 8",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "胶卷": {
-    "hs_code": "3702.3190",
-    "name": "其他 ①",
-    "confidence": 0.85,
-    "reason": "胶卷按主体词与状态词归类，锁37章命中3702.3190",
-    "basis": "依据：第37章品目3702.3190条文——其他 ①",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "X光胶卷": {
-    "hs_code": "3702.1000",
-    "name": "X光用 10",
-    "confidence": 0.85,
-    "reason": "X光胶卷按主体词与状态词归类，锁37章命中3702.1000",
-    "basis": "依据：第37章品目3702.1000条文——X光用 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "X光片": {
-    "hs_code": "3701.1000",
-    "name": "X光用 20∆15",
-    "confidence": 0.85,
-    "reason": "X光片按主体词与状态词归类，锁37章命中3701.1000",
-    "basis": "依据：第37章品目3701.1000条文——X光用 20∆15",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "显影剂": {
-    "hs_code": "3707.9010",
-    "name": "冲洗照相胶卷及相片用 0",
-    "confidence": 0.85,
-    "reason": "显影剂按主体词与状态词归类，锁37章命中3707.9010",
-    "basis": "依据：第37章品目3707.9010条文——冲洗照相胶卷及相片用 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "丁烷": {
-    "hs_code": "2711.1390",
-    "name": "其他 5∆1",
-    "confidence": 0.85,
-    "reason": "丁烷按主体词与状态词归类，锁27章命中2711.1390",
-    "basis": "依据：第27章品目2711.1390条文——其他 5∆1",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "丁烷打火机": {
-    "hs_code": "9613.1000",
-    "name": "袖珍气体打火机，一次性的 10",
-    "confidence": 0.85,
-    "reason": "丁烷打火机按主体词与状态词归类，锁96章命中9613.1000",
-    "basis": "依据：第96章品目9613.1000条文——袖珍气体打火机，一次性的 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "乙烯": {
-    "hs_code": "2901.2100",
-    "name": "乙烯 2",
-    "confidence": 0.85,
-    "reason": "乙烯按主体词与状态词归类，锁29章命中2901.2100",
-    "basis": "依据：第29章品目2901.2100条文——乙烯 2",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "塑料颗粒（PE）": {
-    "hs_code": "3901.1000",
-    "name": "聚乙烯，比重小于0.94 6.5",
-    "confidence": 0.85,
-    "reason": "塑料颗粒（PE）按主体词与状态词归类，锁39章命中3901.1000",
-    "basis": "依据：第39章品目3901.1000条文——聚乙烯，比重小于0.94 6.5",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "聚乙烯": {
-    "hs_code": "3901.1000",
-    "name": "聚乙烯，比重小于0.94 6.5",
-    "confidence": 0.85,
-    "reason": "聚乙烯按主体词与状态词归类，锁39章命中3901.1000",
-    "basis": "依据：第39章品目3901.1000条文——聚乙烯，比重小于0.94 6.5",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "聚乙烯醇": {
-    "hs_code": "3905.1200",
-    "name": "水分散体 10",
-    "confidence": 0.85,
-    "reason": "聚乙烯醇按主体词与状态词归类，锁39章命中3905.1200",
-    "basis": "依据：第39章品目3905.1200条文——水分散体 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "PVC管": {
-    "hs_code": "3917.2300",
-    "name": "氯乙烯聚合物制 10",
-    "confidence": 0.85,
-    "reason": "PVC管按主体词与状态词归类，锁39章命中3917.2300",
-    "basis": "依据：第39章品目3917.2300条文——氯乙烯聚合物制 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "PVC": {
-    "hs_code": "3904.1010",
-    "name": "糊树脂 6.5",
-    "confidence": 0.85,
-    "reason": "PVC按主体词与状态词归类，锁39章命中3904.1010",
-    "basis": "依据：第39章品目3904.1010条文——糊树脂 6.5",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "塑料薄膜": {
-    "hs_code": "3920.1090",
-    "name": "其他 6.5",
-    "confidence": 0.85,
-    "reason": "塑料薄膜按主体词与状态词归类，锁39章命中3920.1090",
-    "basis": "依据：第39章品目3920.1090条文——其他 6.5",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "塑料袋": {
-    "hs_code": "3923.2100",
-    "name": "乙烯聚合物制 10",
-    "confidence": 0.85,
-    "reason": "塑料袋按主体词与状态词归类，锁39章命中3923.2100",
-    "basis": "依据：第39章品目3923.2100条文——乙烯聚合物制 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "乳胶": {
-    "hs_code": "4001.1000",
-    "name": "天然胶乳，不论是否预硫化 20∆①",
-    "confidence": 0.85,
-    "reason": "乳胶按主体词与状态词归类，锁40章命中4001.1000",
-    "basis": "依据：第40章品目4001.1000条文——天然胶乳，不论是否预硫化 20∆①",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "乳胶漆": {
-    "hs_code": "3209.1000",
-    "name": "以丙烯酸聚合物或乙烯基聚合",
-    "confidence": 0.85,
-    "reason": "乳胶漆按主体词与状态词归类，锁32章命中3209.1000",
-    "basis": "依据：第32章品目3209.1000条文——以丙烯酸聚合物或乙烯基聚合",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "裘皮大衣": {
-    "hs_code": "4303.1010",
-    "name": "毛皮衣服 10",
-    "confidence": 0.85,
-    "reason": "裘皮大衣按主体词与状态词归类，锁43章命中4303.1010",
-    "basis": "依据：第43章品目4303.1010条文——毛皮衣服 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "裘皮": {
-    "hs_code": "4303.1010",
-    "name": "毛皮衣服 10",
-    "confidence": 0.85,
-    "reason": "裘皮按主体词与状态词归类，锁43章命中4303.1010",
-    "basis": "依据：第43章品目4303.1010条文——毛皮衣服 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "棕榈叶制品": {
-    "hs_code": "4602.1990",
-    "name": "其他 7∆0",
-    "confidence": 0.85,
-    "reason": "棕榈叶制品按主体词与状态词归类，锁46章命中4602.1990",
-    "basis": "依据：第46章品目4602.1990条文——其他 7∆0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "书本": {
-    "hs_code": "4901.9900",
-    "name": "其他 0",
-    "confidence": 0.85,
-    "reason": "书本按主体词与状态词归类，锁49章命中4901.9900",
-    "basis": "依据：第49章品目4901.9900条文——其他 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "棉布": {
-    "hs_code": "5208.1900",
-    "name": "其他机织物 8",
-    "confidence": 0.85,
-    "reason": "棉布按主体词与状态词归类，锁52章命中5208.1900",
-    "basis": "依据：第52章品目5208.1900条文——其他机织物 8",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "亚麻布": {
-    "hs_code": "5309.1900",
-    "name": "其他 8",
-    "confidence": 0.85,
-    "reason": "亚麻布按主体词与状态词归类，锁53章命中5309.1900",
-    "basis": "依据：第53章品目5309.1900条文——其他 8",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "牛仔裤": {
-    "hs_code": "6204.6200",
-    "name": "棉制 6",
-    "confidence": 0.85,
-    "reason": "牛仔裤按主体词与状态词归类，锁62章命中6204.6200",
-    "basis": "依据：第62章品目6204.6200条文——棉制 6",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "衬衫（棉制）": {
-    "hs_code": "6205.2000",
-    "name": "棉制 6",
-    "confidence": 0.85,
-    "reason": "衬衫（棉制）按主体词与状态词归类，锁62章命中6205.2000",
-    "basis": "依据：第62章品目6205.2000条文——棉制 6",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "领带": {
-    "hs_code": "6215.9000",
-    "name": "其他纺织材料制 6",
-    "confidence": 0.85,
-    "reason": "领带按主体词与状态词归类，锁62章命中6215.9000",
-    "basis": "依据：第62章品目6215.9000条文——其他纺织材料制 6",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "雨衣": {
-    "hs_code": "6201.3090",
-    "name": "其他 6",
-    "confidence": 0.85,
-    "reason": "雨衣按主体词与状态词归类，锁62章命中6201.3090",
-    "basis": "依据：第62章品目6201.3090条文——其他 6",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "袜（棉制）": {
-    "hs_code": "6115.2910",
-    "name": "棉制 6",
-    "confidence": 0.85,
-    "reason": "袜（棉制）按主体词与状态词归类，锁61章命中6115.2910",
-    "basis": "依据：第61章品目6115.2910条文——棉制 6",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "棉袜": {
-    "hs_code": "6115.2910",
-    "name": "棉制 6",
-    "confidence": 0.85,
-    "reason": "棉袜按主体词与状态词归类，锁61章命中6115.2910",
-    "basis": "依据：第61章品目6115.2910条文——棉制 6",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "袜子": {
-    "hs_code": "6115.2990",
-    "name": "其他 6",
-    "confidence": 0.85,
-    "reason": "袜子按主体词与状态词归类，锁61章命中6115.2990",
-    "basis": "依据：第61章品目6115.2990条文——其他 6",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "帽子（毡制）": {
-    "hs_code": "6501.0000",
-    "name": "毡呢制的帽坯、帽身及帽兜，未",
-    "confidence": 0.85,
-    "reason": "帽子（毡制）按主体词与状态词归类，锁65章命中6501.0000",
-    "basis": "依据：第65章品目6501.0000条文——毡呢制的帽坯、帽身及帽兜，未",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "陶瓷砖": {
-    "hs_code": "6907.2110",
-    "name": "不论是否矩形，其最大表面积",
-    "confidence": 0.85,
-    "reason": "陶瓷砖按主体词与状态词归类，锁69章命中6907.2110",
-    "basis": "依据：第69章品目6907.2110条文——不论是否矩形，其最大表面积",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "金条": {
-    "hs_code": "7108.1200",
-    "name": "其他未锻造形状 0",
-    "confidence": 0.85,
-    "reason": "金条按主体词与状态词归类，锁71章命中7108.1200",
-    "basis": "依据：第71章品目7108.1200条文——其他未锻造形状 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "钢丝": {
-    "hs_code": "7217.1000",
-    "name": "未经镀或涂层，不论是否抛光 8",
-    "confidence": 0.85,
-    "reason": "钢丝按主体词与状态词归类，锁72章命中7217.1000",
-    "basis": "依据：第72章品目7217.1000条文——未经镀或涂层，不论是否抛光 8",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "钢丝绳": {
-    "hs_code": "7312.1000",
-    "name": "绞股线、绳、缆 4",
-    "confidence": 0.85,
-    "reason": "钢丝绳按主体词与状态词归类，锁73章命中7312.1000",
-    "basis": "依据：第73章品目7312.1000条文——绞股线、绳、缆 4",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "铜管": {
-    "hs_code": "7411.1019",
-    "name": "其他 4",
-    "confidence": 0.85,
-    "reason": "铜管按主体词与状态词归类，锁74章命中7411.1019",
-    "basis": "依据：第74章品目7411.1019条文——其他 4",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "镍": {
-    "hs_code": "7502.1090",
-    "name": "其他 3∆1",
-    "confidence": 0.85,
-    "reason": "镍按主体词与状态词归类，锁75章命中7502.1090",
-    "basis": "依据：第75章品目7502.1090条文——其他 3∆1",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "镍矿": {
-    "hs_code": "2604.0000",
-    "name": "镍矿砂及其精矿 0",
-    "confidence": 0.85,
-    "reason": "镍矿按主体词与状态词归类，锁26章命中2604.0000",
-    "basis": "依据：第26章品目2604.0000条文——镍矿砂及其精矿 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "铝锭": {
-    "hs_code": "7601.1090",
-    "name": "其他 5∆0",
-    "confidence": 0.85,
-    "reason": "铝锭按主体词与状态词归类，锁76章命中7601.1090",
-    "basis": "依据：第76章品目7601.1090条文——其他 5∆0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "铝矿": {
-    "hs_code": "2606.0000",
-    "name": "铝矿砂及其精矿 0",
-    "confidence": 0.85,
-    "reason": "铝矿按主体词与状态词归类，锁26章命中2606.0000",
-    "basis": "依据：第26章品目2606.0000条文——铝矿砂及其精矿 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "铅锭": {
-    "hs_code": "7801.1000",
-    "name": "精炼铅 3",
-    "confidence": 0.85,
-    "reason": "铅锭按主体词与状态词归类，锁78章命中7801.1000",
-    "basis": "依据：第78章品目7801.1000条文——精炼铅 3",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "铅矿": {
-    "hs_code": "2607.0000",
-    "name": "铅矿砂及其精矿 0",
-    "confidence": 0.85,
-    "reason": "铅矿按主体词与状态词归类，锁26章命中2607.0000",
-    "basis": "依据：第26章品目2607.0000条文——铅矿砂及其精矿 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "锌锭": {
-    "hs_code": "7901.1190",
-    "name": "其他 3∆1",
-    "confidence": 0.85,
-    "reason": "锌锭按主体词与状态词归类，锁79章命中7901.1190",
-    "basis": "依据：第79章品目7901.1190条文——其他 3∆1",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "锌矿": {
-    "hs_code": "2608.0000",
-    "name": "锌矿砂及其精矿 0",
-    "confidence": 0.85,
-    "reason": "锌矿按主体词与状态词归类，锁26章命中2608.0000",
-    "basis": "依据：第26章品目2608.0000条文——锌矿砂及其精矿 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "锡锭": {
-    "hs_code": "8001.1000",
-    "name": "非合金锡 3",
-    "confidence": 0.85,
-    "reason": "锡锭按主体词与状态词归类，锁80章命中8001.1000",
-    "basis": "依据：第80章品目8001.1000条文——非合金锡 3",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "锡矿": {
-    "hs_code": "2609.0000",
-    "name": "锡矿砂及其精矿 0",
-    "confidence": 0.85,
-    "reason": "锡矿按主体词与状态词归类，锁26章命中2609.0000",
-    "basis": "依据：第26章品目2609.0000条文——锡矿砂及其精矿 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "钨": {
-    "hs_code": "8101.9400",
-    "name": "未锻轧钨， 包括简单烧结而成的",
-    "confidence": 0.85,
-    "reason": "钨按主体词与状态词归类，锁81章命中8101.9400",
-    "basis": "依据：第81章品目8101.9400条文——未锻轧钨， 包括简单烧结而成的",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "钨矿": {
-    "hs_code": "2611.0000",
-    "name": "钨矿砂及其精矿 0",
-    "confidence": 0.85,
-    "reason": "钨矿按主体词与状态词归类，锁26章命中2611.0000",
-    "basis": "依据：第26章品目2611.0000条文——钨矿砂及其精矿 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "钼": {
-    "hs_code": "8102.9400",
-    "name": "未锻轧钼， 包括简单烧结而成的",
-    "confidence": 0.85,
-    "reason": "钼按主体词与状态词归类，锁81章命中8102.9400",
-    "basis": "依据：第81章品目8102.9400条文——未锻轧钼， 包括简单烧结而成的",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "钼矿": {
-    "hs_code": "2613.1000",
-    "name": "已焙烧 0",
-    "confidence": 0.85,
-    "reason": "钼矿按主体词与状态词归类，锁26章命中2613.1000",
-    "basis": "依据：第26章品目2613.1000条文——已焙烧 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "锅炉": {
-    "hs_code": "8402.1900",
-    "name": "其他蒸汽锅炉， 包括混合式锅炉",
-    "confidence": 0.85,
-    "reason": "锅炉按主体词与状态词归类，锁84章命中8402.1900",
-    "basis": "依据：第84章品目8402.1900条文——其他蒸汽锅炉， 包括混合式锅炉",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "光纤缆": {
-    "hs_code": "8544.7000",
-    "name": "光缆 0",
-    "confidence": 0.85,
-    "reason": "光纤缆按主体词与状态词归类，锁85章命中8544.7000",
-    "basis": "依据：第85章品目8544.7000条文——光缆 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "光纤": {
-    "hs_code": "9001.1000",
-    "name": "光导纤维、光导纤维束及光缆 5",
-    "confidence": 0.85,
-    "reason": "光纤按主体词与状态词归类，锁90章命中9001.1000",
-    "basis": "依据：第90章品目9001.1000条文——光导纤维、光导纤维束及光缆 5",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "半导体芯片": {
-    "hs_code": "8542.3190",
-    "name": "其他 0",
-    "confidence": 0.85,
-    "reason": "半导体芯片按主体词与状态词归类，锁85章命中8542.3190",
-    "basis": "依据：第85章品目8542.3190条文——其他 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "芯片": {
-    "hs_code": "8542.3190",
-    "name": "其他 0",
-    "confidence": 0.85,
-    "reason": "芯片按主体词与状态词归类，锁85章命中8542.3190",
-    "basis": "依据：第85章品目8542.3190条文——其他 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "卡车": {
-    "hs_code": "8704.2100",
-    "name": "车辆总重量不超过5吨 15",
-    "confidence": 0.85,
-    "reason": "卡车按主体词与状态词归类，锁87章命中8704.2100",
-    "basis": "依据：第87章品目8704.2100条文——车辆总重量不超过5吨 15",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "卡车轮胎": {
-    "hs_code": "4011.2000",
-    "name": "客运机动车辆或货运机动车辆",
-    "confidence": 0.85,
-    "reason": "卡车轮胎按主体词与状态词归类，锁40章命中4011.2000",
-    "basis": "依据：第40章品目4011.2000条文——客运机动车辆或货运机动车辆",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "摩托车": {
-    "hs_code": "8711.2020",
-    "name": "气缸容量超过100毫升， 但不超",
-    "confidence": 0.85,
-    "reason": "摩托车按主体词与状态词归类，锁87章命中8711.2020",
-    "basis": "依据：第87章品目8711.2020条文——气缸容量超过100毫升， 但不超",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "摩托车轮胎": {
-    "hs_code": "4011.4000",
-    "name": "摩托车用 15",
-    "confidence": 0.85,
-    "reason": "摩托车轮胎按主体词与状态词归类，锁40章命中4011.4000",
-    "basis": "依据：第40章品目4011.4000条文——摩托车用 15",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "婴儿车": {
-    "hs_code": "8715.0000",
-    "name": "婴孩车及其零件 6",
-    "confidence": 0.85,
-    "reason": "婴儿车按主体词与状态词归类，锁87章命中8715.0000",
-    "basis": "依据：第87章品目8715.0000条文——婴孩车及其零件 6",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "拖车": {
-    "hs_code": "8716.4000",
-    "name": "其他挂车及半挂车 10",
-    "confidence": 0.85,
-    "reason": "拖车按主体词与状态词归类，锁87章命中8716.4000",
-    "basis": "依据：第87章品目8716.4000条文——其他挂车及半挂车 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "飞机": {
-    "hs_code": "8802.2000",
-    "name": "飞机及其他航空器， 空载重量不",
-    "confidence": 0.85,
-    "reason": "飞机按主体词与状态词归类，锁88章命中8802.2000",
-    "basis": "依据：第88章品目8802.2000条文——飞机及其他航空器， 空载重量不",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "游艇": {
-    "hs_code": "8903.1900",
-    "name": "其他 10",
-    "confidence": 0.85,
-    "reason": "游艇按主体词与状态词归类，锁89章命中8903.1900",
-    "basis": "依据：第89章品目8903.1900条文——其他 10",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "集装箱": {
-    "hs_code": "8609.0029",
-    "name": "其他 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "船舶（货轮）": {
-    "hs_code": "8901.2011",
-    "name": "载重量不超过10万吨 9",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "时钟": {
-    "hs_code": "9105.1100",
-    "name": "电力驱动的 15",
-    "confidence": 0.85,
-    "reason": "时钟按主体词与状态词归类，锁91章命中9105.1100",
-    "basis": "依据：第91章品目9105.1100条文——电力驱动的 15",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "电子琴": {
-    "hs_code": "9207.1000",
-    "name": "键盘乐器，但手风琴除外 12",
-    "confidence": 0.85,
-    "reason": "电子琴按主体词与状态词归类，锁92章命中9207.1000",
-    "basis": "依据：第92章品目9207.1000条文——键盘乐器，但手风琴除外 12",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "沙发": {
-    "hs_code": "9401.4190",
-    "name": "其他 0",
-    "confidence": 0.85,
-    "reason": "沙发按主体词与状态词归类，锁94章命中9401.4190",
-    "basis": "依据：第94章品目9401.4190条文——其他 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "预制房屋": {
-    "hs_code": "9406.9000",
-    "name": "其他 8",
-    "confidence": 0.85,
-    "reason": "预制房屋按主体词与状态词归类，锁94章命中9406.9000",
-    "basis": "依据：第94章品目9406.9000条文——其他 8",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "玩具（电动）": {
-    "hs_code": "9503.0089",
-    "name": "其他 0",
-    "confidence": 0.85,
-    "reason": "玩具（电动）按主体词与状态词归类，锁95章命中9503.0089",
-    "basis": "依据：第95章品目9503.0089条文——其他 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "玩具": {
-    "hs_code": "9503.0090",
-    "name": "零件、附件 0",
-    "confidence": 0.85,
-    "reason": "玩具按主体词与状态词归类，锁95章命中9503.0090",
-    "basis": "依据：第95章品目9503.0090条文——零件、附件 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "风筝": {
-    "hs_code": "9503.0090",
-    "name": "零件、附件 0",
-    "confidence": 0.85,
-    "reason": "风筝按主体词与状态词归类，锁95章命中9503.0090",
-    "basis": "依据：第95章品目9503.0090条文——零件、附件 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "印章": {
-    "hs_code": "9611.0000",
-    "name": "手用日期戳、封缄戳、编号戳及",
-    "confidence": 0.85,
-    "reason": "印章按主体词与状态词归类，锁96章命中9611.0000",
-    "basis": "依据：第96章品目9611.0000条文——手用日期戳、封缄戳、编号戳及",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "扫帚": {
-    "hs_code": "9603.1000",
-    "name": "用枝条或其他植物材料捆扎而",
-    "confidence": 0.85,
-    "reason": "扫帚按主体词与状态词归类，锁96章命中9603.1000",
-    "basis": "依据：第96章品目9603.1000条文——用枝条或其他植物材料捆扎而",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "纽扣": {
-    "hs_code": "9606.2100",
-    "name": "塑料制，未用纺织材料包裹 6",
-    "confidence": 0.85,
-    "reason": "纽扣按主体词与状态词归类，锁96章命中9606.2100",
-    "basis": "依据：第96章品目9606.2100条文——塑料制，未用纺织材料包裹 6",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "雕花木制品": {
-    "hs_code": "4420.1990",
-    "name": "其他 0",
-    "confidence": 0.85,
-    "reason": "雕花木制品按主体词与状态词归类，锁44章命中4420.1990",
-    "basis": "依据：第44章品目4420.1990条文——其他 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "邮票（已用）": {
-    "hs_code": "9704.0010",
-    "name": "邮票 4",
-    "confidence": 0.85,
-    "reason": "邮票（已用）按主体词与状态词归类，锁97章命中9704.0010",
-    "basis": "依据：第97章品目9704.0010条文——邮票 4",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "古董": {
-    "hs_code": "9706.9000",
-    "name": "其他 0",
-    "confidence": 0.85,
-    "reason": "古董按主体词与状态词归类，锁97章命中9706.9000",
-    "basis": "依据：第97章品目9706.9000条文——其他 0",
-    "import_tariff": 0.0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "种马": {
-    "hs_code": "0101.2100",
-    "name": "改良种用 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "纯种繁殖用母猪": {
-    "hs_code": "0103.1000",
-    "name": "改良种用 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "冷冻鱿鱼": {
-    "hs_code": "0307.4310",
-    "name": "墨鱼 （乌贼属、 巨粒僧头乌贼、",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "盐渍海蜇": {
-    "hs_code": "0308.1900",
-    "name": "其他 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "酸奶": {
-    "hs_code": "0403.2010",
-    "name": "不论是否浓缩，除允许添加的",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "人发": {
-    "hs_code": "0501.0000",
-    "name": "未经加工的人发， 不论是否洗涤；",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "鲜葡萄": {
-    "hs_code": "0806.1000",
-    "name": "鲜的 13",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "玉米": {
-    "hs_code": "1005.9000",
-    "name": "其他 65③",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "小麦面粉": {
-    "hs_code": "1101.0000",
-    "name": "小麦或混合麦的细粉 65①",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "大豆": {
-    "hs_code": "1201.9090",
-    "name": "其他 3",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "紫胶": {
-    "hs_code": "1301.9090",
-    "name": "其他 15",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "猪肉香肠": {
-    "hs_code": "1601.0010",
-    "name": "用天然肠衣做外包装的香肠及",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "虾仁罐头": {
-    "hs_code": "1605.4011",
-    "name": "虾仁 5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "糖水黄桃罐头": {
-    "hs_code": "2008.7090",
-    "name": "其他 5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "茅台酒": {
-    "hs_code": "2208.9090",
-    "name": "其他 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "狗粮": {
-    "hs_code": "2309.1090",
-    "name": "其他 15∆10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "天然硫磺": {
-    "hs_code": "2503.0000",
-    "name": "各种硫磺，但升华硫磺、沉淀硫",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "汽油": {
-    "hs_code": "2710.1210",
-    "name": "车用汽油及航空汽油 5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "阿司匹林": {
-    "hs_code": "2918.2210",
-    "name": "邻乙酰水杨酸（阿司匹林） 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "复合肥": {
-    "hs_code": "3105.2000",
-    "name": "含氮、磷、钾三种肥效元素的矿",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "香皂": {
-    "hs_code": "3401.1100",
-    "name": "盥洗用（包括含有药物的产品） 6.5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "洗衣粉": {
-    "hs_code": "3402.5010",
-    "name": "合成洗涤粉 6.5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "干酪素": {
-    "hs_code": "3501.1000",
-    "name": "酪蛋白 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "安全火柴": {
-    "hs_code": "3605.0000",
-    "name": "火柴，但税目36.04的烟火制品除",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "清洁剂": {
-    "hs_code": "3402.9000",
-    "name": "其他 6.5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "汽车轮胎": {
-    "hs_code": "4011.1000",
-    "name": "机动小客车 （包括旅行小客车及",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "牛皮革": {
-    "hs_code": "4104.1119",
-    "name": "其他 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "羊皮革": {
-    "hs_code": "4105.1090",
-    "name": "其他 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "皮包": {
-    "hs_code": "4202.1190",
-    "name": "其他 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "皮带": {
-    "hs_code": "4203.3010",
-    "name": "腰带 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "貂皮大衣": {
-    "hs_code": "4303.1010",
-    "name": "毛皮衣服 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "木板": {
-    "hs_code": "4407.1110",
-    "name": "红松和樟子松 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "胶合板": {
-    "hs_code": "4412.1019",
-    "name": "其他 4∆0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "软木塞": {
-    "hs_code": "4503.1000",
-    "name": "塞子 8∆0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "藤编家具": {
-    "hs_code": "9403.8300",
-    "name": "藤制的 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "木浆": {
-    "hs_code": "4703.1100",
-    "name": "针叶木的 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "复印纸": {
-    "hs_code": "4802.5600",
-    "name": "每平方米重量在40克及以上， 但",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "图书": {
-    "hs_code": "4901.9900",
-    "name": "其他 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "丝织品": {
-    "hs_code": "5007.1090",
-    "name": "其他 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "羊毛": {
-    "hs_code": "5101.1100",
-    "name": "剪羊毛 38①",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "羊绒": {
-    "hs_code": "5102.1920",
-    "name": "其他山羊绒 9",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "棉纱": {
-    "hs_code": "5205.1100",
-    "name": "细度在714.29分特及以上 （不超",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "涤纶长丝": {
-    "hs_code": "5402.3390",
-    "name": "其他 5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "腈纶短纤": {
-    "hs_code": "5503.3000",
-    "name": "聚丙烯腈或变性聚丙烯腈制 5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "地毯": {
-    "hs_code": "5703.1000",
-    "name": "羊毛或动物细毛制 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "涂层布": {
-    "hs_code": "5903.1090",
-    "name": "其他 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "针织面料": {
-    "hs_code": "6001.1000",
-    "name": "“长毛绒”织物 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "旧衣服": {
-    "hs_code": "6309.0000",
-    "name": "旧衣物 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "N95口罩": {
-    "hs_code": "6307.9010",
-    "name": "口罩 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "口罩": {
-    "hs_code": "6307.9010",
-    "name": "口罩 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "棒球帽": {
-    "hs_code": "6505.0099",
-    "name": "其他 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "羽绒": {
-    "hs_code": "0505.1000",
-    "name": "填充用羽毛；羽绒 10∆2",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "大理石": {
-    "hs_code": "6802.1010",
-    "name": "大理石 15",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "瓷砖": {
-    "hs_code": "6907.2190",
-    "name": "其他 7",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "汽车挡风玻璃": {
-    "hs_code": "7007.1190",
-    "name": "其他 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "金项链": {
-    "hs_code": "7113.1190",
-    "name": "其他 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "钻石": {
-    "hs_code": "7102.3900",
-    "name": "其他 4",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "螺纹钢": {
-    "hs_code": "7214.2000",
-    "name": "带有轧制过程中产生的凹痕、 凸",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "不锈钢板": {
-    "hs_code": "7219.1100",
-    "name": "厚度超过10毫米 4",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "铁锅": {
-    "hs_code": "7323.9100",
-    "name": "铸铁制，未搪瓷 7",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "铜线": {
-    "hs_code": "7408.1100",
-    "name": "最大截面尺寸超过6毫米 4",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "镍板": {
-    "hs_code": "7506.1000",
-    "name": "非合金镍制 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "锌板": {
-    "hs_code": "7905.0000",
-    "name": "锌板、片、带、箔 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "发动机": {
-    "hs_code": "8407.9090",
-    "name": "其他 18",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "火车车厢": {
-    "hs_code": "8606.9900",
-    "name": "其他 5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "电动车": {
-    "hs_code": "8703.4019",
-    "name": "其他 15",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "客机": {
-    "hs_code": "8802.4010",
-    "name": "空载重量超过15000千克， 但不",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "显微镜": {
-    "hs_code": "9011.8000",
-    "name": "其他显微镜 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "钢琴": {
-    "hs_code": "9201.1000",
-    "name": "竖式钢琴 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "猎枪": {
-    "hs_code": "9303.2000",
-    "name": "其他运动、狩猎或打靶用猎枪，",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "办公桌": {
-    "hs_code": "9403.3000",
-    "name": "办公室用木家具 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "邮票": {
-    "hs_code": "4907.0010",
-    "name": "邮票 6∆0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "一次性塑料餐具": {
-    "hs_code": "3924.1000",
-    "name": "餐具及厨房用具 6.5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "筋膜枪": {
-    "hs_code": "9019.1010",
-    "name": "按摩器具 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "扫地机器人": {
-    "hs_code": "8508.1110",
-    "name": "清洁机器人 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "空气炸锅": {
-    "hs_code": "8516.6090",
-    "name": "其他 7",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "隐形眼镜": {
-    "hs_code": "9001.3000",
-    "name": "隐形眼镜片 7∆6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "电子烟": {
-    "hs_code": "8543.4000",
-    "name": "电子烟及类似的个人电子雾化",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "管制刀具": {
-    "hs_code": "8211.9300",
-    "name": "刃面不固定的刀 7",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "阿片": {
-    "hs_code": "1302.1100",
-    "name": "鸦片 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "毒鼠强": {
-    "hs_code": "3808.6900",
-    "name": "其他 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "象牙": {
-    "hs_code": "0507.1000",
-    "name": "兽牙；兽牙粉末及废料 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "穿山甲鳞片": {
-    "hs_code": "0507.9090",
-    "name": "其他 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "犀牛角": {
-    "hs_code": "0507.1000",
-    "name": "兽牙；兽牙粉末及废料 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "钛": {
-    "hs_code": "8108.2021",
-    "name": "海绵钛 3",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "锆": {
-    "hs_code": "8109.2900",
-    "name": "其他 3",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "硅": {
-    "hs_code": "2804.6900",
-    "name": "其他 4",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "多晶硅": {
-    "hs_code": "2804.6190",
-    "name": "其他 4",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "太阳能电池板": {
-    "hs_code": "8541.4300",
-    "name": "已装在组件内或组装成块的光",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "碳纤维": {
-    "hs_code": "6815.1100",
-    "name": "碳纤维 17",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "假发": {
-    "hs_code": "6704.1100",
-    "name": "整头假发 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "隐形眼镜护理液": {
-    "hs_code": "3307.9000",
-    "name": "其他 3",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "漱口水": {
-    "hs_code": "3306.9010",
-    "name": "漱口剂 3",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "防晒霜": {
-    "hs_code": "3304.9900",
-    "name": "其他 1",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "胰岛素": {
-    "hs_code": "3004.3110",
-    "name": "含有重组人胰岛素的 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "疫苗": {
-    "hs_code": "3002.4100",
-    "name": "人用疫苗 3∆0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "无人机": {
-    "hs_code": "8806.2110",
-    "name": "航拍无人机 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "铅板": {
-    "hs_code": "7804.1100",
-    "name": "片、 带及厚度 （衬背除外） 不超",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "锡条": {
-    "hs_code": "8003.0000",
-    "name": "锡条、杆、型材及异型材或丝 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "钨丝": {
-    "hs_code": "8101.9600",
-    "name": "丝 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "人发制假发": {
-    "hs_code": "6704.2000",
-    "name": "人发制 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "玉米淀粉": {
-    "hs_code": "1108.1200",
-    "name": "玉米淀粉",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "玉米细粉": {
-    "hs_code": "1102.2000",
-    "name": "玉米细粉 40③",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "甜玉米": {
-    "hs_code": "0710.4000",
-    "name": "甜玉米 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "升华硫磺": {
-    "hs_code": "2802.0000",
-    "name": "升华硫磺、沉淀硫磺；胶态硫磺 5∆1",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "含铅汽油": {
-    "hs_code": "2620.2100",
-    "name": "含铅汽油的淤渣及含铅抗震化",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "洗衣皂": {
-    "hs_code": "3401.1910",
-    "name": "洗衣皂 6.5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "羊毛脂": {
-    "hs_code": "1505.0000",
-    "name": "羊毛脂及从羊毛脂制得的脂肪物",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "山羊毛": {
-    "hs_code": "0502.9011",
-    "name": "山羊毛 20",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "羊绒纱": {
-    "hs_code": "5108.1011",
-    "name": "山羊绒的 5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "废棉纱线": {
-    "hs_code": "5202.1000",
-    "name": "废棉纱线（包括废棉线） 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "地毯织机": {
-    "hs_code": "8446.2110",
-    "name": "地毯织机 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "羽绒服": {
-    "hs_code": "6201.3010",
-    "name": "羽绒服 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "大理石碎": {
-    "hs_code": "2517.4100",
-    "name": "大理石的 3",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "人造钻石": {
-    "hs_code": "7104.2100",
-    "name": "钻石 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "舷外发动机": {
-    "hs_code": "8407.2100",
-    "name": "舷外发动机 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "船舶发动机": {
-    "hs_code": "8408.1000",
-    "name": "船舶发动机 5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "机车发动机": {
-    "hs_code": "8408.9010",
-    "name": "机车发动机 6",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "飞机发动机": {
-    "hs_code": "8407.1010",
-    "name": "输出功率不超过298千瓦 2",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "电动玩具": {
-    "hs_code": "9503.0090",
-    "name": "零件、附件 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "吸尘器": {
-    "hs_code": "8508.1190",
-    "name": "其他 8",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "钛矿砂": {
-    "hs_code": "2614.0000",
-    "name": "钛矿砂及其精矿 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "钛白粉": {
-    "hs_code": "3206.1119",
-    "name": "其他 6.5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "锆矿砂": {
-    "hs_code": "2615.1000",
-    "name": "锆矿砂及其精矿 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "氧化锆": {
-    "hs_code": "2825.6000",
-    "name": "锗的氧化物及二氧化锆 5",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "硅砂": {
-    "hs_code": "2505.1000",
-    "name": "硅砂及石英砂 3∆1",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "硅藻土": {
-    "hs_code": "2512.0010",
-    "name": "硅藻土 3",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "硅灰石": {
-    "hs_code": "2530.9091",
-    "name": "硅灰石 3",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "硅铁": {
-    "hs_code": "7202.2100",
-    "name": "按重量计含硅量55％以上 2",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "重组人胰岛素": {
-    "hs_code": "2937.1210",
-    "name": "重组人胰岛素及其盐 4∆0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "集装箱叉车": {
-    "hs_code": "8427.2010",
-    "name": "集装箱叉车 9",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "集装箱装卸桥": {
-    "hs_code": "8426.1942",
-    "name": "集装箱装卸桥 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "电子显微镜": {
-    "hs_code": "9012.1000",
-    "name": "显微镜，但光学显微镜除外；衍",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "钢琴零件": {
-    "hs_code": "9209.9100",
-    "name": "钢琴的零件、附件 10",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "猎枪子弹": {
-    "hs_code": "9306.2100",
-    "name": "猎枪子弹 13",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "猎枪零件": {
-    "hs_code": "9305.2000",
-    "name": "税目93.03的猎枪或步枪用 13",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "翻新轮胎": {
-    "hs_code": "4012.2010",
-    "name": "汽车用 25",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "电子皮带秤": {
-    "hs_code": "8423.2010",
-    "name": "电子皮带秤 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "木浆残余碱液": {
-    "hs_code": "3804.0000",
-    "name": "木浆残余碱液，不论是否浓缩、",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "复印机": {
-    "hs_code": "8443.3911",
-    "name": "将原件直接复印的（直接法） 0",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "火柴": {
-    "hs_code": "3605.0000",
-    "name": "火柴，但税目36.04的烟火制品除",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "轮船": {
-    "hs_code": "8901.1010",
-    "name": "机动船舶",
-    "confidence": 0.6,
-    "reason": "PRESET修复：主体词锁章+章内子目核验",
-    "basis": "2026进出口税则库核验",
-    "import_tariff": null,
-    "vat_rate": null,
-    "consumption_tax": null
-  },
-  "新鲜带毛整张牛皮": {
-    "hs_code": "4101.2019",
-    "name": "鲜、湿（包括盐渍）整张生牛皮",
-    "confidence": 0.9,
-    "reason": "15kg新鲜带毛整张牛皮为未鞣制的生牛皮（整张、单位面积≤2平米），归4101.2019；鞣制后才归4104皮革",
-    "basis": "依据：41.01生牛皮；子目4101.20整张面积≤2平米、其他2019",
-    "import_tariff": 0,
-    "vat_rate": 9,
-    "consumption_tax": 0
-  },
-  "带毛整张牛皮": {
-    "hs_code": "4101.2019",
-    "name": "鲜、湿（包括盐渍）整张生牛皮",
-    "confidence": 0.9,
-    "reason": "带毛整张牛皮为未鞣制生牛皮，归4101.2019（鞣制后归4104）",
-    "basis": "依据：41.01生牛皮；子目4101.20整张、其他2019",
-    "import_tariff": 0,
-    "vat_rate": 9,
-    "consumption_tax": 0
-  },
-  "罐装灭蚊剂": {
-    "hs_code": "3808.9119",
-    "name": "零售包装杀虫剂（其他）",
-    "confidence": 0.92,
-    "reason": "罐装灭蚊剂为零售包装气雾剂杀虫剂，归3808.9119（非蚊香/非消毒杀菌）",
-    "basis": "依据：38.08驱蚊杀虫剂；子目3808.91零售包装、其他119",
-    "import_tariff": 9,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "灭蚊剂": {
-    "hs_code": "3808.9119",
-    "name": "零售包装杀虫剂（其他）",
-    "confidence": 0.9,
-    "reason": "灭蚊剂为杀虫剂，零售装归3808.9119",
-    "basis": "依据：38.08杀虫剂；子目3808.91零售包装、其他119",
-    "import_tariff": 9,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "非洲鹅": {
-    "hs_code": "0105.9910",
-    "name": "改良种用其他家禽（鹅）",
-    "confidence": 0.9,
-    "reason": "非洲鹅为家禽（鹅），改良种用、2kg，归0105.9910家禽而非第1章马牛羊",
-    "basis": "依据：01.05家禽（鸡、鸭、鹅、火鸡）；子目0105.99其他、改良种用910",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "紧身胸衣": {
-    "hs_code": "6212.9090",
-    "name": "其他女式紧身胸衣/束腰服装",
-    "confidence": 0.9,
-    "reason": "针织棉制女式紧身胸衣为束腰/束身衣，非胸罩，归6212.9090（胸罩归6212.10）",
-    "basis": "依据：62.12胸罩、束腰带、紧身胸衣；子目6212.90其他、9090",
-    "import_tariff": 14,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "牛肚": {
-    "hs_code": "0504.0029",
-    "name": "鲜或冷的牛胃（牛肚）",
-    "confidence": 0.92,
-    "reason": "牛肚即牛的胃，属动物胃（肠膀胱胃），鲜冷归0504.0029，不归0206鲜冷冻肉杂碎",
-    "basis": "依据：05.04动物的肠、膀胱、胃；子目0504.00牛胃、鲜冷29",
-    "import_tariff": 5,
-    "vat_rate": 9,
-    "consumption_tax": 0
-  },
-  "肥皂盒": {
-    "hs_code": "3401.1910",
-    "name": "肥皂（零售成套：盒内装肥皂，按基本特征归类）",
-    "confidence": 0.9,
-    "reason": "塑料肥皂盒内装一块肥皂为零售成套货品，按基本特征肥皂归类，归3401.1910，不按塑料盒归3924",
-    "basis": "依据：归类总规则三(二)基本特征归类；34.01肥皂子目1910",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  },
-  "表芯散件": {
-    "hs_code": "9110.1100",
-    "name": "未组装自动上弦钟表机芯（散件）",
-    "confidence": 0.9,
-    "reason": "自动上弦式表芯散件为未组装钟表机芯，归9110.1100；已组装完整表芯才归9108",
-    "basis": "依据：91.10未组装钟表机芯（散件）；子目9110.11自动上弦",
-    "import_tariff": 0,
-    "vat_rate": 13,
-    "consumption_tax": 0
-  }
+ "笔记本电脑": {
+  "hs_code": "8471.3090",
+  "name": "其他便携式自动数据处理设备",
+  "confidence": 0.95,
+  "reason": "便携式自动数据处理设备，重量≤10kg，带键盘和显示器",
+  "basis": "依据：8471.30条文——便携式自动数据处理设备（重量≤10kg，至少有键盘和显示器）",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "手提电脑": {
+  "hs_code": "8471.3090",
+  "name": "其他便携式自动数据处理设备",
+  "confidence": 0.95,
+  "reason": "便携式自动数据处理设备，重量≤10kg，带键盘和显示器",
+  "basis": "依据：8471.30条文——便携式自动数据处理设备（重量≤10kg，至少有键盘和显示器）",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "平板电脑": {
+  "hs_code": "8471.3010",
+  "name": "平板电脑",
+  "confidence": 0.92,
+  "reason": "便携式自动数据处理设备，无物理键盘，以触摸屏为主要输入",
+  "basis": "依据：8471.30条文——便携式自动数据处理设备，子目3010为平板电脑",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "平板": {
+  "hs_code": "8471.3010",
+  "name": "平板电脑",
+  "confidence": 0.85,
+  "reason": "通常指平板电脑，便携式自动数据处理设备",
+  "basis": "依据：8471.30条文——便携式自动数据处理设备，子目3010为平板电脑",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "手机": {
+  "hs_code": "8517.1300",
+  "name": "移动电话",
+  "confidence": 0.95,
+  "reason": "蜂窝网络或其他无线网络的移动电话",
+  "basis": "依据：8517.13条文——移动电话，包括智能手机",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "智能手机": {
+  "hs_code": "8517.1300",
+  "name": "移动电话",
+  "confidence": 0.95,
+  "reason": "蜂窝网络或其他无线网络的移动电话，具备智能操作系统",
+  "basis": "依据：8517.13条文——移动电话，包括智能手机",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "保温杯": {
+  "hs_code": "9617.0090",
+  "name": "其他真空保温容器",
+  "confidence": 0.9,
+  "reason": "不锈钢真空保温容器，用于盛装饮品",
+  "basis": "依据：9617.00条文——真空保温容器及零件，子目0090为其他",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "不锈钢保温杯": {
+  "hs_code": "9617.0090",
+  "name": "其他真空保温容器",
+  "confidence": 0.92,
+  "reason": "不锈钢材质真空保温容器",
+  "basis": "依据：9617.00条文——真空保温容器及零件，子目0090为其他",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "口红": {
+  "hs_code": "3304.1000",
+  "name": "唇用化妆品 5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "唇膏": {
+  "hs_code": "3304.1000",
+  "name": "唇用化妆品",
+  "confidence": 0.95,
+  "reason": "唇用化妆品",
+  "basis": "依据：3304.10条文——唇用化妆品",
+  "import_tariff": 5,
+  "vat_rate": 13,
+  "consumption_tax": 15
+ },
+ "蓝牙耳机": {
+  "hs_code": "8518.3000",
+  "name": "耳机耳塞机",
+  "confidence": 0.9,
+  "reason": "蓝牙无线耳机，属于耳机耳塞机",
+  "basis": "依据：8518.30条文——耳机、耳塞机，不论是否装有传声器",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "耳机": {
+  "hs_code": "8518.3000",
+  "name": "耳机耳塞机",
+  "confidence": 0.88,
+  "reason": "耳机、耳塞机，不论有线无线",
+  "basis": "依据：8518.30条文——耳机、耳塞机，不论是否装有传声器",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "充电宝": {
+  "hs_code": "8507.6000",
+  "name": "锂离子蓄电池",
+  "confidence": 0.9,
+  "reason": "移动电源，核心为锂离子蓄电池",
+  "basis": "依据：8507.60条文——锂离子蓄电池",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "移动电源": {
+  "hs_code": "8507.6000",
+  "name": "锂离子蓄电池",
+  "confidence": 0.9,
+  "reason": "移动电源，核心为锂离子蓄电池",
+  "basis": "依据：8507.60条文——锂离子蓄电池",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "咖啡": {
+  "hs_code": "0901.2100",
+  "name": "已焙炒咖啡，未浸除咖啡碱",
+  "confidence": 0.85,
+  "reason": "通常指已焙炒咖啡，未脱咖啡因",
+  "basis": "依据：0901.21条文——已焙炒咖啡，未浸除咖啡碱",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "咖啡豆": {
+  "hs_code": "0901.2100",
+  "name": "已焙炒咖啡，未浸除咖啡碱",
+  "confidence": 0.88,
+  "reason": "已焙炒咖啡豆，未脱咖啡因",
+  "basis": "依据：0901.21条文——已焙炒咖啡，未浸除咖啡碱",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "速溶咖啡": {
+  "hs_code": "2101.1100",
+  "name": "咖啡浓缩精汁及以其为基本成分的制品",
+  "confidence": 0.92,
+  "reason": "速溶咖啡属于咖啡精汁及制品",
+  "basis": "依据：2101.11条文——咖啡浓缩精汁及以其为基本成分的制品",
+  "import_tariff": 12,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "红酒": {
+  "hs_code": "2204.2100",
+  "name": "葡萄汽酒以外的鲜葡萄酿造的酒，装入2升及以下容器",
+  "confidence": 0.9,
+  "reason": "鲜葡萄酿造的酒，通常装入2升及以下容器",
+  "basis": "依据：2204.21条文——鲜葡萄酿造的酒（葡萄汽酒除外），装入2升及以下容器",
+  "import_tariff": 14,
+  "vat_rate": 13,
+  "consumption_tax": 10
+ },
+ "葡萄酒": {
+  "hs_code": "2204.2100",
+  "name": "葡萄汽酒以外的鲜葡萄酿造的酒，装入2升及以下容器",
+  "confidence": 0.9,
+  "reason": "鲜葡萄酿造的酒，通常装入2升及以下容器",
+  "basis": "依据：2204.21条文——鲜葡萄酿造的酒（葡萄汽酒除外），装入2升及以下容器",
+  "import_tariff": 14,
+  "vat_rate": 13,
+  "consumption_tax": 10
+ },
+ "啤酒": {
+  "hs_code": "2203.0000",
+  "name": "麦芽酿造的啤酒",
+  "confidence": 0.95,
+  "reason": "麦芽酿造的啤酒",
+  "basis": "依据：2203.00条文——麦芽酿造的啤酒",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "t恤": {
+  "hs_code": "6109.1000",
+  "name": "棉制T恤衫、汗衫及其他背心",
+  "confidence": 0.88,
+  "reason": "针织T恤衫，通常为棉制",
+  "basis": "依据：6109.10条文——棉制T恤衫、汗衫及其他背心",
+  "import_tariff": 14,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "运动鞋": {
+  "hs_code": "6404.1100",
+  "name": "运动鞋靴； 网球鞋、 篮球鞋、 体",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "雨伞": {
+  "hs_code": "6601.9100",
+  "name": "折叠伞",
+  "confidence": 0.88,
+  "reason": "通常指折叠雨伞",
+  "basis": "依据：6601.91条文——折叠伞",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "眼镜": {
+  "hs_code": "9004.9090",
+  "name": "其他眼镜",
+  "confidence": 0.8,
+  "reason": "眼镜，未明确是否太阳镜，按其他眼镜归类",
+  "basis": "依据：9004.90条文——其他眼镜",
+  "import_tariff": 6,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "太阳镜": {
+  "hs_code": "9004.1000",
+  "name": "太阳镜",
+  "confidence": 0.92,
+  "reason": "太阳镜，变色镜除外",
+  "basis": "依据：9004.10条文——太阳镜",
+  "import_tariff": 6,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "奶粉": {
+  "hs_code": "0402.2100",
+  "name": "脂肪含量≤1.5%的固状乳及奶油",
+  "confidence": 0.85,
+  "reason": "奶粉通常为脱脂或低脂固状乳",
+  "basis": "依据：0402.21条文——脂肪含量≤1.5%的固状乳及奶油",
+  "import_tariff": 5,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "不锈钢锅": {
+  "hs_code": "7323.9300",
+  "name": "不锈钢制厨房器具",
+  "confidence": 0.9,
+  "reason": "不锈钢制厨房用锅具",
+  "basis": "依据：7323.93条文——不锈钢制厨房器具",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "乌龙茶": {
+  "hs_code": "0902.3010",
+  "name": "乌龙茶（内包装≤3kg）",
+  "confidence": 0.95,
+  "reason": "乌龙茶为半发酵茶，内包装≤3kg归0902.3010",
+  "basis": "依据：0902.30条文——红茶及半发酵茶，内包装≤3kg；子目3010乌龙茶",
+  "import_tariff": 15,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "熏罗非鱼": {
+  "hs_code": "0305.4400",
+  "name": "熏罗非鱼（熏制前或熏制中烹煮仍归此）",
+  "confidence": 0.9,
+  "reason": "罗非鱼熏鱼，不论熏制前或熏制过程中是否烹煮，均归0305.4400",
+  "basis": "依据：0305.44条文——熏鱼，罗非鱼；品目0305注释",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "乳清粉": {
+  "hs_code": "0404.1000",
+  "name": "乳清及改性乳清",
+  "confidence": 0.95,
+  "reason": "乳清粉为乳清及改性乳清制品",
+  "basis": "依据：0404.10条文——乳清及改性乳清，不论是否浓缩",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "冻鹅肝": {
+  "hs_code": "0207.5500",
+  "name": "其他（鹅、鸭食用杂碎），冻的 20",
+  "confidence": 0.92,
+  "reason": "冻鹅肝为鹅/鸭食用杂碎（冻），归0207.5500",
+  "basis": "依据：第02章品目0207.5500条文——鹅/鸭的食用杂碎，冻的",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "鲸鱼油": {
+  "hs_code": "1504.3000",
+  "name": "海生哺乳动物的油、脂",
+  "confidence": 0.92,
+  "reason": "鲸鱼油为海生哺乳动物油脂，未化学改性归1504.3000",
+  "basis": "依据：1504.30条文——海生哺乳动物的油、脂及其分离品",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "馄饨": {
+  "hs_code": "1902.2000",
+  "name": "包馅面食（馄饨）",
+  "confidence": 0.95,
+  "reason": "肉馅馄饨为包馅面食，不论是否烹煮归1902.2000；馅料占比不影响品目",
+  "basis": "依据：1902.20条文——包馅面食，不论是否烹煮或经其他方法加工",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "蜂胶": {
+  "hs_code": "2106.9090",
+  "name": "保健食品（蜂胶胶囊）",
+  "confidence": 0.75,
+  "reason": "蜂胶胶囊按保健食品归2106.9090（未按药品注册）；若以药品形式销售归3004，需复核",
+  "basis": "依据：2106.90条文——其他品目未列名的食品",
+  "import_tariff": 12,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "菊花": {
+  "hs_code": "1211.9015",
+  "name": "菊花（药用）",
+  "confidence": 0.9,
+  "reason": "晒干的菊花可泡茶入药，归1211.9015药料用植物",
+  "basis": "依据：1211.90条文——主要用于药料的植物；子目9015菊花",
+  "import_tariff": 6,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "牛油果": {
+  "hs_code": "0804.4000",
+  "name": "鳄梨（牛油果）",
+  "confidence": 0.95,
+  "reason": "鲜牛油果即鳄梨，归0804.4000",
+  "basis": "依据：0804.40条文——鳄梨，鲜或干",
+  "import_tariff": 25,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "鸡肝": {
+  "hs_code": "1602.2000",
+  "name": "动物肝（制作或保藏）",
+  "confidence": 0.92,
+  "reason": "鸡肝罐头为制作或保藏的动物肝，归1602.2000（优先于鸡杂碎1602.32）",
+  "basis": "依据：1602.20条文——动物肝，制作或保藏",
+  "import_tariff": 5,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "金枪鱼罐头": {
+  "hs_code": "1604.1400",
+  "name": "金枪鱼制作或保藏",
+  "confidence": 0.95,
+  "reason": "块状金枪鱼罐头为制作或保藏的金枪鱼",
+  "basis": "依据：1604.14条文——金枪鱼、鲣及狐鲣制作或保藏",
+  "import_tariff": 5,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "块状金枪鱼制作的罐头": {
+  "hs_code": "1604.1400",
+  "name": "金枪鱼制作或保藏（罐头）",
+  "confidence": 0.95,
+  "reason": "块状金枪鱼制作的罐头为制作或保藏的金枪鱼，归1604.1400",
+  "basis": "依据：1604.14条文——金枪鱼、鲣及狐鲣制作或保藏",
+  "import_tariff": 5,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "冰淇淋": {
+  "hs_code": "2105.0000",
+  "name": "冰淇淋",
+  "confidence": 0.95,
+  "reason": "巧克力冰淇淋仍属冰淇淋，不论是否含可可均归2105.0000",
+  "basis": "依据：2105.00条文——冰淇淋及其他冰制食品，不论是否含可可",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "棒棒糖": {
+  "hs_code": "1704.9000",
+  "name": "其他含糖糖果（棒棒糖）",
+  "confidence": 0.92,
+  "reason": "棒棒糖为含糖糖果（硬糖），归1704.9000",
+  "basis": "依据：1704.90条文——其他不含可可的糖食",
+  "import_tariff": 10,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "黑巧克力": {
+  "hs_code": "1806.3200",
+  "name": "其他不夹心巧克力（含黑巧克力）",
+  "confidence": 0.9,
+  "reason": "黑巧克力为不夹心块状巧克力，归1806.3200（1806.3100为夹心）",
+  "basis": "依据：1806.32条文——其他不夹心的块状或条状巧克力",
+  "import_tariff": 10,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "锂电池": {
+  "hs_code": "8507.6000",
+  "name": "锂离子蓄电池",
+  "confidence": 0.92,
+  "reason": "锂电池为锂离子蓄电池，归8507.6000（2805.30的'电池级'指锂金属原料，非电池产品）",
+  "basis": "依据：8507.60条文——锂离子蓄电池",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "手表": {
+  "hs_code": "9102.1900",
+  "name": "其他手表（非贵金属表壳）",
+  "confidence": 0.8,
+  "reason": "手表通用词按普通金属表归9102（9101为贵金属表壳）；子目按机芯类型确认，1900为电子表'其他'",
+  "basis": "依据：品目9102条文——手表、怀表及其他表（税目91.01货品除外）",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "活鸡，种用": {
+  "hs_code": "0105.9410",
+  "name": "改良种用鸡（重量>185g）",
+  "confidence": 0.9,
+  "reason": "2.5kg活鸡种用为改良种用鸡（>185g），归0105.9410",
+  "basis": "依据：0105.94条文——鸡，重量超过185克；子目9410改良种用",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "活鸡,种用": {
+  "hs_code": "0105.9410",
+  "name": "改良种用鸡（重量>185g）",
+  "confidence": 0.9,
+  "reason": "2.5kg活鸡种用为改良种用鸡（>185g），归0105.9410",
+  "basis": "依据：0105.94条文——鸡，重量超过185克；子目9410改良种用",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "种用活鸡": {
+  "hs_code": "0105.9410",
+  "name": "改良种用鸡（重量>185g）",
+  "confidence": 0.9,
+  "reason": "2.5kg活鸡种用为改良种用鸡（>185g），归0105.9410",
+  "basis": "依据：0105.94条文——鸡，重量超过185克；子目9410改良种用",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "改良种用鸡": {
+  "hs_code": "0105.9410",
+  "name": "改良种用鸡（重量>185g）",
+  "confidence": 0.9,
+  "reason": "2.5kg活鸡种用为改良种用鸡（>185g），归0105.9410",
+  "basis": "依据：0105.94条文——鸡，重量超过185克；子目9410改良种用",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "蛋糕": {
+  "hs_code": "1905.9000",
+  "name": "其他糕饼点心（蛋糕）",
+  "confidence": 0.92,
+  "reason": "生日蛋糕为糕饼点心，归1905.9000",
+  "basis": "依据：1905.90条文——面包、糕点、饼干及其他烘焙糕饼",
+  "import_tariff": 10,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "炒熟的松子": {
+  "hs_code": "2008.1999",
+  "name": "制作或保藏的坚果（炒松子）",
+  "confidence": 0.9,
+  "reason": "炒熟的松子属制作或保藏的坚果，归2008.1999（超出0802鲜干范围）",
+  "basis": "依据：2008.19条文——其他制作或保藏的坚果",
+  "import_tariff": 5,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "果汁": {
+  "hs_code": "2009.9010",
+  "name": "混合果汁",
+  "confidence": 0.88,
+  "reason": "梨60%苹果40%为混合果汁，归2009.9010（混合果汁子目）",
+  "basis": "依据：2009.90条文——混合果汁",
+  "import_tariff": 5,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "扁豆": {
+  "hs_code": "0708.2000",
+  "name": "豇豆及菜豆（扁豆）",
+  "confidence": 0.9,
+  "reason": "新鲜扁豆即豇豆及菜豆，归0708.2000",
+  "basis": "依据：0708.20条文——豇豆及菜豆，鲜或冷藏",
+  "import_tariff": 13,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "汾酒": {
+  "hs_code": "2208.9020",
+  "name": "白酒（汾酒）",
+  "confidence": 0.95,
+  "reason": "汾酒55%为白酒（谷物蒸馏酒），归2208.9020",
+  "basis": "依据：2208.90条文——其他蒸馏酒；子目9020白酒",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "粽子": {
+  "hs_code": "1904.9000",
+  "name": "其他谷物制品（粽子）",
+  "confidence": 0.8,
+  "reason": "粽子为糯米蒸制谷物制品，归1904.9000（与1905.9000糕饼存在边界争议，建议复核）",
+  "basis": "依据：1904.90条文——预煮或经其他方法加工的谷物（玉米除外）",
+  "import_tariff": 10,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "可乐": {
+  "hs_code": "2202.1000",
+  "name": "加味加糖水（可乐）",
+  "confidence": 0.95,
+  "reason": "可乐为加味加糖的碳酸饮料水",
+  "basis": "依据：2202.10条文——加味、加糖或其他甜物质的水，包括矿泉水及汽水",
+  "import_tariff": 5,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "绿茶": {
+  "hs_code": "0902.1090",
+  "name": "绿茶（内包装≤3kg）",
+  "confidence": 0.95,
+  "reason": "绿茶内包装≤3kg归0902.1010",
+  "basis": "依据：0902.10条文——绿茶，内包装≤3kg；子目1010",
+  "import_tariff": 15,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "小麦粉": {
+  "hs_code": "1101.0000",
+  "name": "小麦或混合麦细粉",
+  "confidence": 0.95,
+  "reason": "小麦粉为小麦细粉",
+  "basis": "依据：1101.00条文——小麦或混合麦的细粉",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "花生油": {
+  "hs_code": "1508.9000",
+  "name": "花生油及其分离品（精制）",
+  "confidence": 0.8,
+  "reason": "市售精制花生油归1508.9000；若为初榨归1508.1000，需确认工艺",
+  "basis": "依据：1508.90条文——花生油及其分离品（初榨除外）",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "豆腐": {
+  "hs_code": "2106.9090",
+  "name": "其他品目未列名食品（豆腐）",
+  "confidence": 0.6,
+  "reason": "豆腐按未列名食品归2106.9090（部分观点归2008.9990，有争议建议复核）",
+  "basis": "依据：2106.90条文——其他品目未列名的食品",
+  "import_tariff": 12,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "番茄酱": {
+  "hs_code": "2002.9090",
+  "name": "其他 5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "方便面": {
+  "hs_code": "1902.3020",
+  "name": "即食或速烹面条（方便面）",
+  "confidence": 0.92,
+  "reason": "方便面为经预煮的即食面，归1902.3020",
+  "basis": "依据：1902.30条文——面食（非包馅）；子目3020即食或速烹",
+  "import_tariff": 10,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "薯片": {
+  "hs_code": "2005.2000",
+  "name": "马铃薯制作或保藏（薯片）",
+  "confidence": 0.92,
+  "reason": "薯片为制作或保藏的马铃薯薄片",
+  "basis": "依据：2005.20条文——马铃薯制作或保藏",
+  "import_tariff": 5,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "牛肉干": {
+  "hs_code": "1602.5090",
+  "name": "牛肉制作或保藏（牛肉干）",
+  "confidence": 0.92,
+  "reason": "牛肉干为制作或保藏的牛肉",
+  "basis": "依据：1602.50条文——牛肉制作或保藏；子目5090其他",
+  "import_tariff": 12,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "西装": {
+  "hs_code": "6203.1100",
+  "name": "男式西服套装",
+  "confidence": 0.6,
+  "reason": "西装通常指男式西服套装6203.11（羊毛制）；女式西服归6204，需确认性别材质",
+  "basis": "依据：6203.11条文——羊毛或动物细毛制男式西服套装",
+  "import_tariff": 10,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "羊毛衫": {
+  "hs_code": "6110.1100",
+  "name": "羊毛制针织套头衫",
+  "confidence": 0.92,
+  "reason": "羊毛衫为羊毛制针织套头衫",
+  "basis": "依据：6110.11条文——羊毛制针织或钩编套头衫",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "皮鞋": {
+  "hs_code": "6403.9900",
+  "name": "皮革面其他鞋靴",
+  "confidence": 0.7,
+  "reason": "皮鞋为皮革面鞋靴，6403.99为其他（需确认是否运动鞋6403.91等）",
+  "basis": "依据：6403.99条文——其他皮革面鞋靴",
+  "import_tariff": 10,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "皮衣": {
+  "hs_code": "4203.1000",
+  "name": "皮革或再生皮革制衣服",
+  "confidence": 0.92,
+  "reason": "皮衣为皮革制衣服",
+  "basis": "依据：4203.10条文——皮革或再生皮革制衣服",
+  "import_tariff": 10,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "塑料杯": {
+  "hs_code": "3924.1000",
+  "name": "塑料制餐具及厨房用具（杯）",
+  "confidence": 0.92,
+  "reason": "塑料杯为塑料制餐具",
+  "basis": "依据：3924.10条文——塑料制餐具及厨房用具",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "玻璃杯": {
+  "hs_code": "7013.3700",
+  "name": "玻璃杯（非保温）",
+  "confidence": 0.7,
+  "reason": "普通玻璃杯归7013.3700（玻璃器皿）；带把手等特殊形状子目不同",
+  "basis": "依据：7013.37条文——其他玻璃杯",
+  "import_tariff": 10,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "陶瓷碗": {
+  "hs_code": "6912.0010",
+  "name": "陶瓷制餐具",
+  "confidence": 0.92,
+  "reason": "陶瓷碗为陶瓷制餐具（瓷或陶）",
+  "basis": "依据：6912.00条文——陶瓷制餐具、厨房器具",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "纸箱": {
+  "hs_code": "4819.1000",
+  "name": "纸板箱",
+  "confidence": 0.92,
+  "reason": "纸箱为纸或纸板制箱",
+  "basis": "依据：4819.10条文——瓦楞纸或纸板制的箱、盒",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "羽毛球拍": {
+  "hs_code": "9506.5900",
+  "name": "其他球拍（羽毛球拍）",
+  "confidence": 0.85,
+  "reason": "羽毛球拍为体育用球拍",
+  "basis": "依据：9506.59条文——其他球拍（含羽毛球拍）",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "自行车": {
+  "hs_code": "8712.0090",
+  "name": "其他自行车",
+  "confidence": 0.92,
+  "reason": "普通自行车归8712.0090",
+  "basis": "依据：8712.00条文——自行车及其他非机动脚踏车",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "空调": {
+  "hs_code": "8415.1021",
+  "name": "窗式或壁式空调",
+  "confidence": 0.6,
+  "reason": "空调常见为窗式/壁式8415.10或分体式8415.20，需确认类型",
+  "basis": "依据：8415.10条文——窗式或壁式空调器",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "冰箱": {
+  "hs_code": "8418.1030",
+  "name": "冷藏冷冻组合机（冰箱）",
+  "confidence": 0.92,
+  "reason": "家用冰箱为冷藏冷冻组合机",
+  "basis": "依据：8418.10条文——冷藏冷冻组合机，各自装有单独外门",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "手机壳": {
+  "hs_code": "3926.9090",
+  "name": "塑料制手机保护壳",
+  "confidence": 0.6,
+  "reason": "塑料手机壳常见归3926.9090；按手机专用零件观点可归8517.7990，有争议建议复核",
+  "basis": "依据：3926.90条文——其他塑料制品",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "枕头": {
+  "hs_code": "9404.9030",
+  "name": "枕头及寝具",
+  "confidence": 0.92,
+  "reason": "枕头为填充寝具",
+  "basis": "依据：9404.90条文——枕头、靠垫等寝具；子目9030",
+  "import_tariff": 8,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "黄酒": {
+  "hs_code": "2206.0010",
+  "name": "其他发酵饮料（黄酒）",
+  "confidence": 0.92,
+  "reason": "黄酒为谷物发酵饮料，归2206.0000",
+  "basis": "依据：2206.00条文——其他发酵饮料（如黄酒）",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "食盐": {
+  "hs_code": "2501.0011",
+  "name": "食用盐",
+  "confidence": 0.92,
+  "reason": "食用盐归2501.0011",
+  "basis": "依据：2501.00条文——盐；子目0011食用盐",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "驴": {
+  "hs_code": "0101.3090",
+  "name": "其他 10",
+  "confidence": 0.85,
+  "reason": "驴按主体词与状态词归类，锁01章命中0101.3090",
+  "basis": "依据：第01章品目0101.3090条文——其他 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "驴肉": {
+  "hs_code": "0205.0000",
+  "name": "鲜、冷、冻马、驴、骡肉 20",
+  "confidence": 0.85,
+  "reason": "驴肉按主体词与状态词归类，锁02章命中0205.0000",
+  "basis": "依据：第02章品目0205.0000条文——鲜、冷、冻马、驴、骡肉 20",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "冻全鸡": {
+  "hs_code": "0207.1200",
+  "name": "整只，冻的 20",
+  "confidence": 0.85,
+  "reason": "冻全鸡按主体词与状态词归类，锁02章命中0207.1200",
+  "basis": "依据：第02章品目0207.1200条文——整只，冻的 20",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "全鸡": {
+  "hs_code": "0207.1100",
+  "name": "整只，鲜或冷的 20",
+  "confidence": 0.85,
+  "reason": "全鸡按主体词与状态词归类，锁02章命中0207.1100",
+  "basis": "依据：第02章品目0207.1100条文——整只，鲜或冷的 20",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "冻的鹅肝": {
+  "hs_code": "0207.5500",
+  "name": "其他（鹅、鸭食用杂碎），冻的 20",
+  "confidence": 0.92,
+  "reason": "冻鹅肝为鹅/鸭食用杂碎（冻），归0207.5500（税目01.05所列家禽的鲜、冷、冻肉及食用杂碎，鹅/鸭项下'其他，冻的'）",
+  "basis": "依据：第02章品目0207.5500条文——鹅/鸭的食用杂碎，冻的",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "鹅肝": {
+  "hs_code": "0207.5300",
+  "name": "肥肝（鹅肝、鸭肝），鲜或冷的 20",
+  "confidence": 0.85,
+  "reason": "鹅肝为鹅/鸭肥肝（鲜或冷），归0207.5300；若为冻态则归0207.5500",
+  "basis": "依据：第02章品目0207.5300条文——肥肝，鲜或冷的",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "冻的鸭肝": {
+  "hs_code": "0207.5500",
+  "name": "其他（鹅、鸭食用杂碎），冻的 20",
+  "confidence": 0.92,
+  "reason": "冻鸭肝为鹅/鸭食用杂碎（冻），归0207.5500",
+  "basis": "依据：第02章品目0207.5500条文——鹅/鸭的食用杂碎，冻的",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "冻鸭肝": {
+  "hs_code": "0207.5500",
+  "name": "其他（鹅、鸭食用杂碎），冻的 20",
+  "confidence": 0.92,
+  "reason": "冻鸭肝为鹅/鸭食用杂碎（冻），归0207.5500",
+  "basis": "依据：第02章品目0207.5500条文——鹅/鸭的食用杂碎，冻的",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "鸭肝": {
+  "hs_code": "0207.5300",
+  "name": "肥肝（鹅肝、鸭肝），鲜或冷的 20",
+  "confidence": 0.85,
+  "reason": "鸭肝为鹅/鸭肥肝（鲜或冷），归0207.5300；若为冻态则归0207.5500",
+  "basis": "依据：第02章品目0207.5300条文——肥肝，鲜或冷的",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "冻鸡肝": {
+  "hs_code": "0207.4500",
+  "name": "其他（鸡的食用杂碎），冻的 20",
+  "confidence": 0.92,
+  "reason": "冻鸡肝为鸡的食用杂碎（冻），归0207.4500（0207.4300为鲜/冷的肥肝）",
+  "basis": "依据：第02章品目0207.4500条文——鸡的食用杂碎，其他，冻的",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "冻的鸡肝": {
+  "hs_code": "0207.4500",
+  "name": "其他（鸡的食用杂碎），冻的 20",
+  "confidence": 0.92,
+  "reason": "冻鸡肝为鸡的食用杂碎（冻），归0207.4500（0207.4300为鲜/冷的肥肝）",
+  "basis": "依据：第02章品目0207.4500条文——鸡的食用杂碎，其他，冻的",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "鲜牛奶": {
+  "hs_code": "0401.2000",
+  "name": "按重量计脂肪含量超过1％，但",
+  "confidence": 0.85,
+  "reason": "鲜牛奶按主体词与状态词归类，锁04章命中0401.2000",
+  "basis": "依据：第04章品目0401.2000条文——按重量计脂肪含量超过1％，但",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "奶粉（婴儿）": {
+  "hs_code": "1901.1010",
+  "name": "配方奶粉 15",
+  "confidence": 0.85,
+  "reason": "奶粉（婴儿）按主体词与状态词归类，锁19章命中1901.1010",
+  "basis": "依据：第19章品目1901.1010条文——配方奶粉 15",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "牛毛": {
+  "hs_code": "0502.9020",
+  "name": "废料 20",
+  "confidence": 0.85,
+  "reason": "牛毛按主体词与状态词归类，锁05章命中0502.9020",
+  "basis": "依据：第05章品目0502.9020条文——废料 20",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "海象牙": {
+  "hs_code": "0507.1000",
+  "name": "兽牙；兽牙粉末及废料 10",
+  "confidence": 0.85,
+  "reason": "海象牙按主体词与状态词归类，锁05章命中0507.1000",
+  "basis": "依据：第05章品目0507.1000条文——兽牙；兽牙粉末及废料 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "青椒": {
+  "hs_code": "0709.6000",
+  "name": "辣椒属及多香果属的果实 13",
+  "confidence": 0.85,
+  "reason": "青椒按主体词与状态词归类，锁07章命中0709.6000",
+  "basis": "依据：第07章品目0709.6000条文——辣椒属及多香果属的果实 13",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "青椒（鲜）": {
+  "hs_code": "0709.6000",
+  "name": "辣椒属及多香果属的果实 13",
+  "confidence": 0.85,
+  "reason": "青椒（鲜）按主体词与状态词归类，锁07章命中0709.6000",
+  "basis": "依据：第07章品目0709.6000条文——辣椒属及多香果属的果实 13",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "椰子（干）": {
+  "hs_code": "0801.1100",
+  "name": "干的 12∆7",
+  "confidence": 0.85,
+  "reason": "椰子（干）按主体词与状态词归类，锁08章命中0801.1100",
+  "basis": "依据：第08章品目0801.1100条文——干的 12∆7",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "核桃（去壳）": {
+  "hs_code": "0802.1200",
+  "name": "去壳 10",
+  "confidence": 0.85,
+  "reason": "核桃（去壳）按主体词与状态词归类，锁08章命中0802.1200",
+  "basis": "依据：第08章品目0802.1200条文——去壳 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "杏仁（鲜）": {
+  "hs_code": "0802.1100",
+  "name": "未去壳 24∆10",
+  "confidence": 0.85,
+  "reason": "杏仁（鲜）按主体词与状态词归类，锁08章命中0802.1100",
+  "basis": "依据：第08章品目0802.1100条文——未去壳 24∆10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "橙子（鲜）": {
+  "hs_code": "0805.1000",
+  "name": "橙 11",
+  "confidence": 0.85,
+  "reason": "橙子（鲜）按主体词与状态词归类，锁08章命中0805.1000",
+  "basis": "依据：第08章品目0805.1000条文——橙 11",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "木瓜（鲜）": {
+  "hs_code": "0807.2000",
+  "name": "番木瓜 25",
+  "confidence": 0.85,
+  "reason": "木瓜（鲜）按主体词与状态词归类，锁08章命中0807.2000",
+  "basis": "依据：第08章品目0807.2000条文——番木瓜 25",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "胡椒（磨碎）": {
+  "hs_code": "0904.1200",
+  "name": "已磨 20",
+  "confidence": 0.85,
+  "reason": "胡椒（磨碎）按主体词与状态词归类，锁09章命中0904.1200",
+  "basis": "依据：第09章品目0904.1200条文——已磨 20",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "肉豆蔻": {
+  "hs_code": "0908.1100",
+  "name": "未磨 8",
+  "confidence": 0.85,
+  "reason": "肉豆蔻按主体词与状态词归类，锁09章命中0908.1100",
+  "basis": "依据：第09章品目0908.1100条文——未磨 8",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "藏红花": {
+  "hs_code": "0910.2000",
+  "name": "番红花 2",
+  "confidence": 0.85,
+  "reason": "藏红花按主体词与状态词归类，锁09章命中0910.2000",
+  "basis": "依据：第09章品目0910.2000条文——番红花 2",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "大麦": {
+  "hs_code": "1003.9000",
+  "name": "其他 3",
+  "confidence": 0.85,
+  "reason": "大麦按主体词与状态词归类，锁10章命中1003.9000",
+  "basis": "依据：第10章品目1003.9000条文——其他 3",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "麦芽": {
+  "hs_code": "1107.1000",
+  "name": "未焙制 10",
+  "confidence": 0.85,
+  "reason": "麦芽按主体词与状态词归类，锁11章命中1107.1000",
+  "basis": "依据：第11章品目1107.1000条文——未焙制 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "麦芽糖": {
+  "hs_code": "1702.9011",
+  "name": "甘蔗糖或甜菜糖水溶液 30",
+  "confidence": 0.85,
+  "reason": "麦芽糖按主体词与状态词归类，锁17章命中1702.9011",
+  "basis": "依据：第17章品目1702.9011条文——甘蔗糖或甜菜糖水溶液 30",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "甜菜籽": {
+  "hs_code": "1209.1000",
+  "name": "糖甜菜子 0",
+  "confidence": 0.85,
+  "reason": "甜菜籽按主体词与状态词归类，锁12章命中1209.1000",
+  "basis": "依据：第12章品目1209.1000条文——糖甜菜子 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "甜菜": {
+  "hs_code": "0706.1000",
+  "name": "胡萝卜及芜菁 13",
+  "confidence": 0.85,
+  "reason": "甜菜按主体词与状态词归类，锁07章命中0706.1000",
+  "basis": "依据：第07章品目0706.1000条文——胡萝卜及芜菁 13",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "火腿": {
+  "hs_code": "1602.4990",
+  "name": "其他 5",
+  "confidence": 0.85,
+  "reason": "火腿按主体词与状态词归类，锁16章命中1602.4990",
+  "basis": "依据：第16章品目1602.4990条文——其他 5",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "鱼罐头（沙丁鱼）": {
+  "hs_code": "1604.1300",
+  "name": "沙丁鱼、 小沙丁鱼属、 黍鲱或西",
+  "confidence": 0.85,
+  "reason": "鱼罐头（沙丁鱼）按主体词与状态词归类，锁16章命中1604.1300",
+  "basis": "依据：第16章品目1604.1300条文——沙丁鱼、 小沙丁鱼属、 黍鲱或西",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "可可粉": {
+  "hs_code": "1805.0000",
+  "name": "未加糖或其他甜物质的可可粉 15",
+  "confidence": 0.85,
+  "reason": "可可粉按主体词与状态词归类，锁18章命中1805.0000",
+  "basis": "依据：第18章品目1805.0000条文——未加糖或其他甜物质的可可粉 15",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "意大利面": {
+  "hs_code": "1902.1900",
+  "name": "其他 10",
+  "confidence": 0.85,
+  "reason": "意大利面按主体词与状态词归类，锁19章命中1902.1900",
+  "basis": "依据：第19章品目1902.1900条文——其他 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "麦片": {
+  "hs_code": "1904.1000",
+  "name": "谷物或谷物产品经膨化或烘炒",
+  "confidence": 0.85,
+  "reason": "麦片按主体词与状态词归类，锁19章命中1904.1000",
+  "basis": "依据：第19章品目1904.1000条文——谷物或谷物产品经膨化或烘炒",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "芥末酱": {
+  "hs_code": "2103.3000",
+  "name": "芥子粉及其调制品 12",
+  "confidence": 0.85,
+  "reason": "芥末酱按主体词与状态词归类，锁21章命中2103.3000",
+  "basis": "依据：第21章品目2103.3000条文——芥子粉及其调制品 12",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "芥末": {
+  "hs_code": "2103.3000",
+  "name": "芥子粉及其调制品 12",
+  "confidence": 0.85,
+  "reason": "芥末按主体词与状态词归类，锁21章命中2103.3000",
+  "basis": "依据：第21章品目2103.3000条文——芥子粉及其调制品 12",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "能量饮料": {
+  "hs_code": "2202.1000",
+  "name": "加味、加糖或其他甜物质的水，",
+  "confidence": 0.85,
+  "reason": "能量饮料按主体词与状态词归类，锁22章命中2202.1000",
+  "basis": "依据：第22章品目2202.1000条文——加味、加糖或其他甜物质的水，",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "乙醇（未变性）": {
+  "hs_code": "2207.1000",
+  "name": "未改性乙醇， 按容量计酒精浓度",
+  "confidence": 0.85,
+  "reason": "乙醇（未变性）按主体词与状态词归类，锁22章命中2207.1000",
+  "basis": "依据：第22章品目2207.1000条文——未改性乙醇， 按容量计酒精浓度",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "乙醇": {
+  "hs_code": "2207.1000",
+  "name": "未改性乙醇， 按容量计酒精浓度",
+  "confidence": 0.85,
+  "reason": "乙醇按主体词与状态词归类，锁22章命中2207.1000",
+  "basis": "依据：第22章品目2207.1000条文——未改性乙醇， 按容量计酒精浓度",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "变性乙醇": {
+  "hs_code": "2207.2000",
+  "name": "任何浓度的改性乙醇及其他酒",
+  "confidence": 0.85,
+  "reason": "变性乙醇按主体词与状态词归类，锁22章命中2207.2000",
+  "basis": "依据：第22章品目2207.2000条文——任何浓度的改性乙醇及其他酒",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "烟草（未加工）": {
+  "hs_code": "2401.1090",
+  "name": "其他 10",
+  "confidence": 0.85,
+  "reason": "烟草（未加工）按主体词与状态词归类，锁24章命中2401.1090",
+  "basis": "依据：第24章品目2401.1090条文——其他 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "烟草": {
+  "hs_code": "2401.1090",
+  "name": "其他 10",
+  "confidence": 0.85,
+  "reason": "烟草按主体词与状态词归类，锁24章命中2401.1090",
+  "basis": "依据：第24章品目2401.1090条文——其他 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "石墨": {
+  "hs_code": "2504.1099",
+  "name": "其他 3",
+  "confidence": 0.85,
+  "reason": "石墨按主体词与状态词归类，锁25章命中2504.1099",
+  "basis": "依据：第25章品目2504.1099条文——其他 3",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "石墨电极": {
+  "hs_code": "8545.1100",
+  "name": "炉用 8",
+  "confidence": 0.85,
+  "reason": "石墨电极按主体词与状态词归类，锁85章命中8545.1100",
+  "basis": "依据：第85章品目8545.1100条文——炉用 8",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "铁矿石": {
+  "hs_code": "2601.1190",
+  "name": "其他 0",
+  "confidence": 0.85,
+  "reason": "铁矿石按主体词与状态词归类，锁26章命中2601.1190",
+  "basis": "依据：第26章品目2601.1190条文——其他 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "铝土矿": {
+  "hs_code": "2606.0000",
+  "name": "铝矿砂及其精矿 0",
+  "confidence": 0.85,
+  "reason": "铝土矿按主体词与状态词归类，锁26章命中2606.0000",
+  "basis": "依据：第26章品目2606.0000条文——铝矿砂及其精矿 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "油漆": {
+  "hs_code": "3208.9090",
+  "name": "其他 10",
+  "confidence": 0.85,
+  "reason": "油漆按主体词与状态词归类，锁32章命中3208.9090",
+  "basis": "依据：第32章品目3208.9090条文——其他 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "油漆刷": {
+  "hs_code": "9603.3010",
+  "name": "画笔 8",
+  "confidence": 0.85,
+  "reason": "油漆刷按主体词与状态词归类，锁96章命中9603.3010",
+  "basis": "依据：第96章品目9603.3010条文——画笔 8",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "胶卷": {
+  "hs_code": "3702.3190",
+  "name": "其他 ①",
+  "confidence": 0.85,
+  "reason": "胶卷按主体词与状态词归类，锁37章命中3702.3190",
+  "basis": "依据：第37章品目3702.3190条文——其他 ①",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "X光胶卷": {
+  "hs_code": "3702.1000",
+  "name": "X光用 10",
+  "confidence": 0.85,
+  "reason": "X光胶卷按主体词与状态词归类，锁37章命中3702.1000",
+  "basis": "依据：第37章品目3702.1000条文——X光用 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "X光片": {
+  "hs_code": "3701.1000",
+  "name": "X光用 20∆15",
+  "confidence": 0.85,
+  "reason": "X光片按主体词与状态词归类，锁37章命中3701.1000",
+  "basis": "依据：第37章品目3701.1000条文——X光用 20∆15",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "显影剂": {
+  "hs_code": "3707.9010",
+  "name": "冲洗照相胶卷及相片用 0",
+  "confidence": 0.85,
+  "reason": "显影剂按主体词与状态词归类，锁37章命中3707.9010",
+  "basis": "依据：第37章品目3707.9010条文——冲洗照相胶卷及相片用 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "丁烷": {
+  "hs_code": "2711.1390",
+  "name": "其他 5∆1",
+  "confidence": 0.85,
+  "reason": "丁烷按主体词与状态词归类，锁27章命中2711.1390",
+  "basis": "依据：第27章品目2711.1390条文——其他 5∆1",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "丁烷打火机": {
+  "hs_code": "9613.1000",
+  "name": "袖珍气体打火机，一次性的 10",
+  "confidence": 0.85,
+  "reason": "丁烷打火机按主体词与状态词归类，锁96章命中9613.1000",
+  "basis": "依据：第96章品目9613.1000条文——袖珍气体打火机，一次性的 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "乙烯": {
+  "hs_code": "2901.2100",
+  "name": "乙烯 2",
+  "confidence": 0.85,
+  "reason": "乙烯按主体词与状态词归类，锁29章命中2901.2100",
+  "basis": "依据：第29章品目2901.2100条文——乙烯 2",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "塑料颗粒（PE）": {
+  "hs_code": "3901.1000",
+  "name": "聚乙烯，比重小于0.94 6.5",
+  "confidence": 0.85,
+  "reason": "塑料颗粒（PE）按主体词与状态词归类，锁39章命中3901.1000",
+  "basis": "依据：第39章品目3901.1000条文——聚乙烯，比重小于0.94 6.5",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "聚乙烯": {
+  "hs_code": "3901.1000",
+  "name": "聚乙烯，比重小于0.94 6.5",
+  "confidence": 0.85,
+  "reason": "聚乙烯按主体词与状态词归类，锁39章命中3901.1000",
+  "basis": "依据：第39章品目3901.1000条文——聚乙烯，比重小于0.94 6.5",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "聚乙烯醇": {
+  "hs_code": "3905.1200",
+  "name": "水分散体 10",
+  "confidence": 0.85,
+  "reason": "聚乙烯醇按主体词与状态词归类，锁39章命中3905.1200",
+  "basis": "依据：第39章品目3905.1200条文——水分散体 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "PVC管": {
+  "hs_code": "3917.2300",
+  "name": "氯乙烯聚合物制 10",
+  "confidence": 0.85,
+  "reason": "PVC管按主体词与状态词归类，锁39章命中3917.2300",
+  "basis": "依据：第39章品目3917.2300条文——氯乙烯聚合物制 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "PVC": {
+  "hs_code": "3904.1010",
+  "name": "糊树脂 6.5",
+  "confidence": 0.85,
+  "reason": "PVC按主体词与状态词归类，锁39章命中3904.1010",
+  "basis": "依据：第39章品目3904.1010条文——糊树脂 6.5",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "塑料薄膜": {
+  "hs_code": "3920.1090",
+  "name": "其他 6.5",
+  "confidence": 0.85,
+  "reason": "塑料薄膜按主体词与状态词归类，锁39章命中3920.1090",
+  "basis": "依据：第39章品目3920.1090条文——其他 6.5",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "塑料袋": {
+  "hs_code": "3923.2100",
+  "name": "乙烯聚合物制 10",
+  "confidence": 0.85,
+  "reason": "塑料袋按主体词与状态词归类，锁39章命中3923.2100",
+  "basis": "依据：第39章品目3923.2100条文——乙烯聚合物制 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "乳胶": {
+  "hs_code": "4001.1000",
+  "name": "天然胶乳，不论是否预硫化 20∆①",
+  "confidence": 0.85,
+  "reason": "乳胶按主体词与状态词归类，锁40章命中4001.1000",
+  "basis": "依据：第40章品目4001.1000条文——天然胶乳，不论是否预硫化 20∆①",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "乳胶漆": {
+  "hs_code": "3209.1000",
+  "name": "以丙烯酸聚合物或乙烯基聚合",
+  "confidence": 0.85,
+  "reason": "乳胶漆按主体词与状态词归类，锁32章命中3209.1000",
+  "basis": "依据：第32章品目3209.1000条文——以丙烯酸聚合物或乙烯基聚合",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "裘皮大衣": {
+  "hs_code": "4303.1010",
+  "name": "毛皮衣服 10",
+  "confidence": 0.85,
+  "reason": "裘皮大衣按主体词与状态词归类，锁43章命中4303.1010",
+  "basis": "依据：第43章品目4303.1010条文——毛皮衣服 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "裘皮": {
+  "hs_code": "4303.1010",
+  "name": "毛皮衣服 10",
+  "confidence": 0.85,
+  "reason": "裘皮按主体词与状态词归类，锁43章命中4303.1010",
+  "basis": "依据：第43章品目4303.1010条文——毛皮衣服 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "棕榈叶制品": {
+  "hs_code": "4602.1990",
+  "name": "其他 7∆0",
+  "confidence": 0.85,
+  "reason": "棕榈叶制品按主体词与状态词归类，锁46章命中4602.1990",
+  "basis": "依据：第46章品目4602.1990条文——其他 7∆0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "书本": {
+  "hs_code": "4901.9900",
+  "name": "其他 0",
+  "confidence": 0.85,
+  "reason": "书本按主体词与状态词归类，锁49章命中4901.9900",
+  "basis": "依据：第49章品目4901.9900条文——其他 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "棉布": {
+  "hs_code": "5208.1900",
+  "name": "其他机织物 8",
+  "confidence": 0.85,
+  "reason": "棉布按主体词与状态词归类，锁52章命中5208.1900",
+  "basis": "依据：第52章品目5208.1900条文——其他机织物 8",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "亚麻布": {
+  "hs_code": "5309.1900",
+  "name": "其他 8",
+  "confidence": 0.85,
+  "reason": "亚麻布按主体词与状态词归类，锁53章命中5309.1900",
+  "basis": "依据：第53章品目5309.1900条文——其他 8",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "牛仔裤": {
+  "hs_code": "6204.6200",
+  "name": "棉制 6",
+  "confidence": 0.85,
+  "reason": "牛仔裤按主体词与状态词归类，锁62章命中6204.6200",
+  "basis": "依据：第62章品目6204.6200条文——棉制 6",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "衬衫（棉制）": {
+  "hs_code": "6205.2000",
+  "name": "棉制 6",
+  "confidence": 0.85,
+  "reason": "衬衫（棉制）按主体词与状态词归类，锁62章命中6205.2000",
+  "basis": "依据：第62章品目6205.2000条文——棉制 6",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "领带": {
+  "hs_code": "6215.9000",
+  "name": "其他纺织材料制 6",
+  "confidence": 0.85,
+  "reason": "领带按主体词与状态词归类，锁62章命中6215.9000",
+  "basis": "依据：第62章品目6215.9000条文——其他纺织材料制 6",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "雨衣": {
+  "hs_code": "6201.3090",
+  "name": "其他 6",
+  "confidence": 0.85,
+  "reason": "雨衣按主体词与状态词归类，锁62章命中6201.3090",
+  "basis": "依据：第62章品目6201.3090条文——其他 6",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "袜（棉制）": {
+  "hs_code": "6115.2910",
+  "name": "棉制 6",
+  "confidence": 0.85,
+  "reason": "袜（棉制）按主体词与状态词归类，锁61章命中6115.2910",
+  "basis": "依据：第61章品目6115.2910条文——棉制 6",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "棉袜": {
+  "hs_code": "6115.2910",
+  "name": "棉制 6",
+  "confidence": 0.85,
+  "reason": "棉袜按主体词与状态词归类，锁61章命中6115.2910",
+  "basis": "依据：第61章品目6115.2910条文——棉制 6",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "袜子": {
+  "hs_code": "6115.2990",
+  "name": "其他 6",
+  "confidence": 0.85,
+  "reason": "袜子按主体词与状态词归类，锁61章命中6115.2990",
+  "basis": "依据：第61章品目6115.2990条文——其他 6",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "帽子（毡制）": {
+  "hs_code": "6501.0000",
+  "name": "毡呢制的帽坯、帽身及帽兜，未",
+  "confidence": 0.85,
+  "reason": "帽子（毡制）按主体词与状态词归类，锁65章命中6501.0000",
+  "basis": "依据：第65章品目6501.0000条文——毡呢制的帽坯、帽身及帽兜，未",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "陶瓷砖": {
+  "hs_code": "6907.2110",
+  "name": "不论是否矩形，其最大表面积",
+  "confidence": 0.85,
+  "reason": "陶瓷砖按主体词与状态词归类，锁69章命中6907.2110",
+  "basis": "依据：第69章品目6907.2110条文——不论是否矩形，其最大表面积",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "金条": {
+  "hs_code": "7108.1200",
+  "name": "其他未锻造形状 0",
+  "confidence": 0.85,
+  "reason": "金条按主体词与状态词归类，锁71章命中7108.1200",
+  "basis": "依据：第71章品目7108.1200条文——其他未锻造形状 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "钢丝": {
+  "hs_code": "7217.1000",
+  "name": "未经镀或涂层，不论是否抛光 8",
+  "confidence": 0.85,
+  "reason": "钢丝按主体词与状态词归类，锁72章命中7217.1000",
+  "basis": "依据：第72章品目7217.1000条文——未经镀或涂层，不论是否抛光 8",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "钢丝绳": {
+  "hs_code": "7312.1000",
+  "name": "绞股线、绳、缆 4",
+  "confidence": 0.85,
+  "reason": "钢丝绳按主体词与状态词归类，锁73章命中7312.1000",
+  "basis": "依据：第73章品目7312.1000条文——绞股线、绳、缆 4",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "铜管": {
+  "hs_code": "7411.1019",
+  "name": "其他 4",
+  "confidence": 0.85,
+  "reason": "铜管按主体词与状态词归类，锁74章命中7411.1019",
+  "basis": "依据：第74章品目7411.1019条文——其他 4",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "镍": {
+  "hs_code": "7502.1090",
+  "name": "其他 3∆1",
+  "confidence": 0.85,
+  "reason": "镍按主体词与状态词归类，锁75章命中7502.1090",
+  "basis": "依据：第75章品目7502.1090条文——其他 3∆1",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "镍矿": {
+  "hs_code": "2604.0000",
+  "name": "镍矿砂及其精矿 0",
+  "confidence": 0.85,
+  "reason": "镍矿按主体词与状态词归类，锁26章命中2604.0000",
+  "basis": "依据：第26章品目2604.0000条文——镍矿砂及其精矿 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "铝锭": {
+  "hs_code": "7601.1090",
+  "name": "其他 5∆0",
+  "confidence": 0.85,
+  "reason": "铝锭按主体词与状态词归类，锁76章命中7601.1090",
+  "basis": "依据：第76章品目7601.1090条文——其他 5∆0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "铝矿": {
+  "hs_code": "2606.0000",
+  "name": "铝矿砂及其精矿 0",
+  "confidence": 0.85,
+  "reason": "铝矿按主体词与状态词归类，锁26章命中2606.0000",
+  "basis": "依据：第26章品目2606.0000条文——铝矿砂及其精矿 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "铅锭": {
+  "hs_code": "7801.1000",
+  "name": "精炼铅 3",
+  "confidence": 0.85,
+  "reason": "铅锭按主体词与状态词归类，锁78章命中7801.1000",
+  "basis": "依据：第78章品目7801.1000条文——精炼铅 3",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "铅矿": {
+  "hs_code": "2607.0000",
+  "name": "铅矿砂及其精矿 0",
+  "confidence": 0.85,
+  "reason": "铅矿按主体词与状态词归类，锁26章命中2607.0000",
+  "basis": "依据：第26章品目2607.0000条文——铅矿砂及其精矿 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "锌锭": {
+  "hs_code": "7901.1190",
+  "name": "其他 3∆1",
+  "confidence": 0.85,
+  "reason": "锌锭按主体词与状态词归类，锁79章命中7901.1190",
+  "basis": "依据：第79章品目7901.1190条文——其他 3∆1",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "锌矿": {
+  "hs_code": "2608.0000",
+  "name": "锌矿砂及其精矿 0",
+  "confidence": 0.85,
+  "reason": "锌矿按主体词与状态词归类，锁26章命中2608.0000",
+  "basis": "依据：第26章品目2608.0000条文——锌矿砂及其精矿 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "锡锭": {
+  "hs_code": "8001.1000",
+  "name": "非合金锡 3",
+  "confidence": 0.85,
+  "reason": "锡锭按主体词与状态词归类，锁80章命中8001.1000",
+  "basis": "依据：第80章品目8001.1000条文——非合金锡 3",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "锡矿": {
+  "hs_code": "2609.0000",
+  "name": "锡矿砂及其精矿 0",
+  "confidence": 0.85,
+  "reason": "锡矿按主体词与状态词归类，锁26章命中2609.0000",
+  "basis": "依据：第26章品目2609.0000条文——锡矿砂及其精矿 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "钨": {
+  "hs_code": "8101.9400",
+  "name": "未锻轧钨， 包括简单烧结而成的",
+  "confidence": 0.85,
+  "reason": "钨按主体词与状态词归类，锁81章命中8101.9400",
+  "basis": "依据：第81章品目8101.9400条文——未锻轧钨， 包括简单烧结而成的",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "钨矿": {
+  "hs_code": "2611.0000",
+  "name": "钨矿砂及其精矿 0",
+  "confidence": 0.85,
+  "reason": "钨矿按主体词与状态词归类，锁26章命中2611.0000",
+  "basis": "依据：第26章品目2611.0000条文——钨矿砂及其精矿 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "钼": {
+  "hs_code": "8102.9400",
+  "name": "未锻轧钼， 包括简单烧结而成的",
+  "confidence": 0.85,
+  "reason": "钼按主体词与状态词归类，锁81章命中8102.9400",
+  "basis": "依据：第81章品目8102.9400条文——未锻轧钼， 包括简单烧结而成的",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "钼矿": {
+  "hs_code": "2613.1000",
+  "name": "已焙烧 0",
+  "confidence": 0.85,
+  "reason": "钼矿按主体词与状态词归类，锁26章命中2613.1000",
+  "basis": "依据：第26章品目2613.1000条文——已焙烧 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "锅炉": {
+  "hs_code": "8402.1900",
+  "name": "其他蒸汽锅炉， 包括混合式锅炉",
+  "confidence": 0.85,
+  "reason": "锅炉按主体词与状态词归类，锁84章命中8402.1900",
+  "basis": "依据：第84章品目8402.1900条文——其他蒸汽锅炉， 包括混合式锅炉",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "光纤缆": {
+  "hs_code": "8544.7000",
+  "name": "光缆 0",
+  "confidence": 0.85,
+  "reason": "光纤缆按主体词与状态词归类，锁85章命中8544.7000",
+  "basis": "依据：第85章品目8544.7000条文——光缆 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "光纤": {
+  "hs_code": "9001.1000",
+  "name": "光导纤维、光导纤维束及光缆 5",
+  "confidence": 0.85,
+  "reason": "光纤按主体词与状态词归类，锁90章命中9001.1000",
+  "basis": "依据：第90章品目9001.1000条文——光导纤维、光导纤维束及光缆 5",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "半导体芯片": {
+  "hs_code": "8542.3190",
+  "name": "其他 0",
+  "confidence": 0.85,
+  "reason": "半导体芯片按主体词与状态词归类，锁85章命中8542.3190",
+  "basis": "依据：第85章品目8542.3190条文——其他 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "芯片": {
+  "hs_code": "8542.3190",
+  "name": "其他 0",
+  "confidence": 0.85,
+  "reason": "芯片按主体词与状态词归类，锁85章命中8542.3190",
+  "basis": "依据：第85章品目8542.3190条文——其他 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "卡车": {
+  "hs_code": "8704.2100",
+  "name": "车辆总重量不超过5吨 15",
+  "confidence": 0.85,
+  "reason": "卡车按主体词与状态词归类，锁87章命中8704.2100",
+  "basis": "依据：第87章品目8704.2100条文——车辆总重量不超过5吨 15",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "卡车轮胎": {
+  "hs_code": "4011.2000",
+  "name": "客运机动车辆或货运机动车辆",
+  "confidence": 0.85,
+  "reason": "卡车轮胎按主体词与状态词归类，锁40章命中4011.2000",
+  "basis": "依据：第40章品目4011.2000条文——客运机动车辆或货运机动车辆",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "摩托车": {
+  "hs_code": "8711.2020",
+  "name": "气缸容量超过100毫升， 但不超",
+  "confidence": 0.85,
+  "reason": "摩托车按主体词与状态词归类，锁87章命中8711.2020",
+  "basis": "依据：第87章品目8711.2020条文——气缸容量超过100毫升， 但不超",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "摩托车轮胎": {
+  "hs_code": "4011.4000",
+  "name": "摩托车用 15",
+  "confidence": 0.85,
+  "reason": "摩托车轮胎按主体词与状态词归类，锁40章命中4011.4000",
+  "basis": "依据：第40章品目4011.4000条文——摩托车用 15",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "婴儿车": {
+  "hs_code": "8715.0000",
+  "name": "婴孩车及其零件 6",
+  "confidence": 0.85,
+  "reason": "婴儿车按主体词与状态词归类，锁87章命中8715.0000",
+  "basis": "依据：第87章品目8715.0000条文——婴孩车及其零件 6",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "拖车": {
+  "hs_code": "8716.4000",
+  "name": "其他挂车及半挂车 10",
+  "confidence": 0.85,
+  "reason": "拖车按主体词与状态词归类，锁87章命中8716.4000",
+  "basis": "依据：第87章品目8716.4000条文——其他挂车及半挂车 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "飞机": {
+  "hs_code": "8802.2000",
+  "name": "飞机及其他航空器， 空载重量不",
+  "confidence": 0.85,
+  "reason": "飞机按主体词与状态词归类，锁88章命中8802.2000",
+  "basis": "依据：第88章品目8802.2000条文——飞机及其他航空器， 空载重量不",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "游艇": {
+  "hs_code": "8903.1900",
+  "name": "其他 10",
+  "confidence": 0.85,
+  "reason": "游艇按主体词与状态词归类，锁89章命中8903.1900",
+  "basis": "依据：第89章品目8903.1900条文——其他 10",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "集装箱": {
+  "hs_code": "8609.0029",
+  "name": "其他 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "船舶（货轮）": {
+  "hs_code": "8901.2011",
+  "name": "载重量不超过10万吨 9",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "时钟": {
+  "hs_code": "9105.1100",
+  "name": "电力驱动的 15",
+  "confidence": 0.85,
+  "reason": "时钟按主体词与状态词归类，锁91章命中9105.1100",
+  "basis": "依据：第91章品目9105.1100条文——电力驱动的 15",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "电子琴": {
+  "hs_code": "9207.1000",
+  "name": "键盘乐器，但手风琴除外 12",
+  "confidence": 0.85,
+  "reason": "电子琴按主体词与状态词归类，锁92章命中9207.1000",
+  "basis": "依据：第92章品目9207.1000条文——键盘乐器，但手风琴除外 12",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "沙发": {
+  "hs_code": "9401.4190",
+  "name": "其他 0",
+  "confidence": 0.85,
+  "reason": "沙发按主体词与状态词归类，锁94章命中9401.4190",
+  "basis": "依据：第94章品目9401.4190条文——其他 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "预制房屋": {
+  "hs_code": "9406.9000",
+  "name": "其他 8",
+  "confidence": 0.85,
+  "reason": "预制房屋按主体词与状态词归类，锁94章命中9406.9000",
+  "basis": "依据：第94章品目9406.9000条文——其他 8",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "玩具（电动）": {
+  "hs_code": "9503.0089",
+  "name": "其他 0",
+  "confidence": 0.85,
+  "reason": "玩具（电动）按主体词与状态词归类，锁95章命中9503.0089",
+  "basis": "依据：第95章品目9503.0089条文——其他 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "玩具": {
+  "hs_code": "9503.0090",
+  "name": "零件、附件 0",
+  "confidence": 0.85,
+  "reason": "玩具按主体词与状态词归类，锁95章命中9503.0090",
+  "basis": "依据：第95章品目9503.0090条文——零件、附件 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "风筝": {
+  "hs_code": "9503.0090",
+  "name": "零件、附件 0",
+  "confidence": 0.85,
+  "reason": "风筝按主体词与状态词归类，锁95章命中9503.0090",
+  "basis": "依据：第95章品目9503.0090条文——零件、附件 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "印章": {
+  "hs_code": "9611.0000",
+  "name": "手用日期戳、封缄戳、编号戳及",
+  "confidence": 0.85,
+  "reason": "印章按主体词与状态词归类，锁96章命中9611.0000",
+  "basis": "依据：第96章品目9611.0000条文——手用日期戳、封缄戳、编号戳及",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "扫帚": {
+  "hs_code": "9603.1000",
+  "name": "用枝条或其他植物材料捆扎而",
+  "confidence": 0.85,
+  "reason": "扫帚按主体词与状态词归类，锁96章命中9603.1000",
+  "basis": "依据：第96章品目9603.1000条文——用枝条或其他植物材料捆扎而",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "纽扣": {
+  "hs_code": "9606.2100",
+  "name": "塑料制，未用纺织材料包裹 6",
+  "confidence": 0.85,
+  "reason": "纽扣按主体词与状态词归类，锁96章命中9606.2100",
+  "basis": "依据：第96章品目9606.2100条文——塑料制，未用纺织材料包裹 6",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "雕花木制品": {
+  "hs_code": "4420.1990",
+  "name": "其他 0",
+  "confidence": 0.85,
+  "reason": "雕花木制品按主体词与状态词归类，锁44章命中4420.1990",
+  "basis": "依据：第44章品目4420.1990条文——其他 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "邮票（已用）": {
+  "hs_code": "9704.0010",
+  "name": "邮票 4",
+  "confidence": 0.85,
+  "reason": "邮票（已用）按主体词与状态词归类，锁97章命中9704.0010",
+  "basis": "依据：第97章品目9704.0010条文——邮票 4",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "古董": {
+  "hs_code": "9706.9000",
+  "name": "其他 0",
+  "confidence": 0.85,
+  "reason": "古董按主体词与状态词归类，锁97章命中9706.9000",
+  "basis": "依据：第97章品目9706.9000条文——其他 0",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "种马": {
+  "hs_code": "0101.2100",
+  "name": "改良种用 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "纯种繁殖用母猪": {
+  "hs_code": "0103.1000",
+  "name": "改良种用 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "冷冻鱿鱼": {
+  "hs_code": "0307.4310",
+  "name": "墨鱼 （乌贼属、 巨粒僧头乌贼、",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "盐渍海蜇": {
+  "hs_code": "0308.1900",
+  "name": "其他 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "酸奶": {
+  "hs_code": "0403.2010",
+  "name": "不论是否浓缩，除允许添加的",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "人发": {
+  "hs_code": "0501.0000",
+  "name": "未经加工的人发， 不论是否洗涤；",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "鲜葡萄": {
+  "hs_code": "0806.1000",
+  "name": "鲜的 13",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "玉米": {
+  "hs_code": "1005.9000",
+  "name": "其他 65③",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "小麦面粉": {
+  "hs_code": "1101.0000",
+  "name": "小麦或混合麦的细粉 65①",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "大豆": {
+  "hs_code": "1201.9090",
+  "name": "其他 3",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "紫胶": {
+  "hs_code": "1301.9090",
+  "name": "其他 15",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "猪肉香肠": {
+  "hs_code": "1601.0010",
+  "name": "用天然肠衣做外包装的香肠及",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "虾仁罐头": {
+  "hs_code": "1605.4011",
+  "name": "虾仁 5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "糖水黄桃罐头": {
+  "hs_code": "2008.7090",
+  "name": "其他 5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "茅台酒": {
+  "hs_code": "2208.9090",
+  "name": "其他 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "狗粮": {
+  "hs_code": "2309.1090",
+  "name": "其他 15∆10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "天然硫磺": {
+  "hs_code": "2503.0000",
+  "name": "各种硫磺，但升华硫磺、沉淀硫",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "汽油": {
+  "hs_code": "2710.1210",
+  "name": "车用汽油及航空汽油 5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "阿司匹林": {
+  "hs_code": "2918.2210",
+  "name": "邻乙酰水杨酸（阿司匹林） 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "复合肥": {
+  "hs_code": "3105.2000",
+  "name": "含氮、磷、钾三种肥效元素的矿",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "香皂": {
+  "hs_code": "3401.1100",
+  "name": "盥洗用（包括含有药物的产品） 6.5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "洗衣粉": {
+  "hs_code": "3402.5010",
+  "name": "合成洗涤粉 6.5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "干酪素": {
+  "hs_code": "3501.1000",
+  "name": "酪蛋白 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "安全火柴": {
+  "hs_code": "3605.0000",
+  "name": "火柴，但税目36.04的烟火制品除",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "清洁剂": {
+  "hs_code": "3402.9000",
+  "name": "其他 6.5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "汽车轮胎": {
+  "hs_code": "4011.1000",
+  "name": "机动小客车 （包括旅行小客车及",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "牛皮革": {
+  "hs_code": "4104.1119",
+  "name": "其他 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "羊皮革": {
+  "hs_code": "4105.1090",
+  "name": "其他 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "皮包": {
+  "hs_code": "4202.1190",
+  "name": "其他 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "皮带": {
+  "hs_code": "4203.3010",
+  "name": "腰带 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "貂皮大衣": {
+  "hs_code": "4303.1010",
+  "name": "毛皮衣服 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "木板": {
+  "hs_code": "4407.1110",
+  "name": "红松和樟子松 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "胶合板": {
+  "hs_code": "4412.1019",
+  "name": "其他 4∆0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "软木塞": {
+  "hs_code": "4503.1000",
+  "name": "塞子 8∆0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "藤编家具": {
+  "hs_code": "9403.8300",
+  "name": "藤制的 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "木浆": {
+  "hs_code": "4703.1100",
+  "name": "针叶木的 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "复印纸": {
+  "hs_code": "4802.5600",
+  "name": "每平方米重量在40克及以上， 但",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "图书": {
+  "hs_code": "4901.9900",
+  "name": "其他 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "丝织品": {
+  "hs_code": "5007.1090",
+  "name": "其他 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "羊毛": {
+  "hs_code": "5101.1100",
+  "name": "剪羊毛 38①",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "羊绒": {
+  "hs_code": "5102.1920",
+  "name": "其他山羊绒 9",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "棉纱": {
+  "hs_code": "5205.1100",
+  "name": "细度在714.29分特及以上 （不超",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "涤纶长丝": {
+  "hs_code": "5402.3390",
+  "name": "其他 5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "腈纶短纤": {
+  "hs_code": "5503.3000",
+  "name": "聚丙烯腈或变性聚丙烯腈制 5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "地毯": {
+  "hs_code": "5703.1000",
+  "name": "羊毛或动物细毛制 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "涂层布": {
+  "hs_code": "5903.1090",
+  "name": "其他 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "针织面料": {
+  "hs_code": "6001.1000",
+  "name": "“长毛绒”织物 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "旧衣服": {
+  "hs_code": "6309.0000",
+  "name": "旧衣物 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "N95口罩": {
+  "hs_code": "6307.9010",
+  "name": "口罩 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "口罩": {
+  "hs_code": "6307.9010",
+  "name": "口罩 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "棒球帽": {
+  "hs_code": "6505.0099",
+  "name": "其他 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "羽绒": {
+  "hs_code": "0505.1000",
+  "name": "填充用羽毛；羽绒 10∆2",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "大理石": {
+  "hs_code": "6802.1010",
+  "name": "大理石 15",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "瓷砖": {
+  "hs_code": "6907.2190",
+  "name": "其他 7",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "汽车挡风玻璃": {
+  "hs_code": "7007.1190",
+  "name": "其他 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "金项链": {
+  "hs_code": "7113.1190",
+  "name": "其他 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "钻石": {
+  "hs_code": "7102.3900",
+  "name": "其他 4",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "螺纹钢": {
+  "hs_code": "7214.2000",
+  "name": "带有轧制过程中产生的凹痕、 凸",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "不锈钢板": {
+  "hs_code": "7219.1100",
+  "name": "厚度超过10毫米 4",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "铁锅": {
+  "hs_code": "7323.9100",
+  "name": "铸铁制，未搪瓷 7",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "铜线": {
+  "hs_code": "7408.1100",
+  "name": "最大截面尺寸超过6毫米 4",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "镍板": {
+  "hs_code": "7506.1000",
+  "name": "非合金镍制 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "锌板": {
+  "hs_code": "7905.0000",
+  "name": "锌板、片、带、箔 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "发动机": {
+  "hs_code": "8407.9090",
+  "name": "其他 18",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "火车车厢": {
+  "hs_code": "8606.9900",
+  "name": "其他 5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "电动车": {
+  "hs_code": "8703.4019",
+  "name": "其他 15",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "客机": {
+  "hs_code": "8802.4010",
+  "name": "空载重量超过15000千克， 但不",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "显微镜": {
+  "hs_code": "9011.8000",
+  "name": "其他显微镜 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "钢琴": {
+  "hs_code": "9201.1000",
+  "name": "竖式钢琴 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "猎枪": {
+  "hs_code": "9303.2000",
+  "name": "其他运动、狩猎或打靶用猎枪，",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "办公桌": {
+  "hs_code": "9403.3000",
+  "name": "办公室用木家具 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "邮票": {
+  "hs_code": "4907.0010",
+  "name": "邮票 6∆0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "一次性塑料餐具": {
+  "hs_code": "3924.1000",
+  "name": "餐具及厨房用具 6.5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "筋膜枪": {
+  "hs_code": "9019.1010",
+  "name": "按摩器具 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "扫地机器人": {
+  "hs_code": "8508.1110",
+  "name": "清洁机器人 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "空气炸锅": {
+  "hs_code": "8516.6090",
+  "name": "其他 7",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "隐形眼镜": {
+  "hs_code": "9001.3000",
+  "name": "隐形眼镜片 7∆6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "电子烟": {
+  "hs_code": "8543.4000",
+  "name": "电子烟及类似的个人电子雾化",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "管制刀具": {
+  "hs_code": "8211.9300",
+  "name": "刃面不固定的刀 7",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "阿片": {
+  "hs_code": "1302.1100",
+  "name": "鸦片 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "毒鼠强": {
+  "hs_code": "3808.6900",
+  "name": "其他 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "象牙": {
+  "hs_code": "0507.1000",
+  "name": "兽牙；兽牙粉末及废料 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "穿山甲鳞片": {
+  "hs_code": "0507.9090",
+  "name": "其他 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "犀牛角": {
+  "hs_code": "0507.1000",
+  "name": "兽牙；兽牙粉末及废料 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "钛": {
+  "hs_code": "8108.2021",
+  "name": "海绵钛 3",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "锆": {
+  "hs_code": "8109.2900",
+  "name": "其他 3",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "硅": {
+  "hs_code": "2804.6900",
+  "name": "其他 4",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "多晶硅": {
+  "hs_code": "2804.6190",
+  "name": "其他 4",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "太阳能电池板": {
+  "hs_code": "8541.4300",
+  "name": "已装在组件内或组装成块的光",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "碳纤维": {
+  "hs_code": "6815.1100",
+  "name": "碳纤维 17",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "假发": {
+  "hs_code": "6704.1100",
+  "name": "整头假发 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "隐形眼镜护理液": {
+  "hs_code": "3307.9000",
+  "name": "其他 3",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "漱口水": {
+  "hs_code": "3306.9010",
+  "name": "漱口剂 3",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "防晒霜": {
+  "hs_code": "3304.9900",
+  "name": "其他 1",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "胰岛素": {
+  "hs_code": "3004.3110",
+  "name": "含有重组人胰岛素的 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "疫苗": {
+  "hs_code": "3002.4100",
+  "name": "人用疫苗 3∆0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "无人机": {
+  "hs_code": "8806.2110",
+  "name": "航拍无人机 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "铅板": {
+  "hs_code": "7804.1100",
+  "name": "片、 带及厚度 （衬背除外） 不超",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "锡条": {
+  "hs_code": "8003.0000",
+  "name": "锡条、杆、型材及异型材或丝 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "钨丝": {
+  "hs_code": "8101.9600",
+  "name": "丝 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "人发制假发": {
+  "hs_code": "6704.2000",
+  "name": "人发制 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "玉米淀粉": {
+  "hs_code": "1108.1200",
+  "name": "玉米淀粉",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "玉米细粉": {
+  "hs_code": "1102.2000",
+  "name": "玉米细粉 40③",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "甜玉米": {
+  "hs_code": "0710.4000",
+  "name": "甜玉米 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "升华硫磺": {
+  "hs_code": "2802.0000",
+  "name": "升华硫磺、沉淀硫磺；胶态硫磺 5∆1",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "含铅汽油": {
+  "hs_code": "2620.2100",
+  "name": "含铅汽油的淤渣及含铅抗震化",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "洗衣皂": {
+  "hs_code": "3401.1910",
+  "name": "洗衣皂 6.5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "羊毛脂": {
+  "hs_code": "1505.0000",
+  "name": "羊毛脂及从羊毛脂制得的脂肪物",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "山羊毛": {
+  "hs_code": "0502.9011",
+  "name": "山羊毛 20",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "羊绒纱": {
+  "hs_code": "5108.1011",
+  "name": "山羊绒的 5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "废棉纱线": {
+  "hs_code": "5202.1000",
+  "name": "废棉纱线（包括废棉线） 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "地毯织机": {
+  "hs_code": "8446.2110",
+  "name": "地毯织机 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "羽绒服": {
+  "hs_code": "6201.3010",
+  "name": "羽绒服 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "大理石碎": {
+  "hs_code": "2517.4100",
+  "name": "大理石的 3",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "人造钻石": {
+  "hs_code": "7104.2100",
+  "name": "钻石 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "舷外发动机": {
+  "hs_code": "8407.2100",
+  "name": "舷外发动机 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "船舶发动机": {
+  "hs_code": "8408.1000",
+  "name": "船舶发动机 5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "机车发动机": {
+  "hs_code": "8408.9010",
+  "name": "机车发动机 6",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "飞机发动机": {
+  "hs_code": "8407.1010",
+  "name": "输出功率不超过298千瓦 2",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "电动玩具": {
+  "hs_code": "9503.0090",
+  "name": "零件、附件 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "吸尘器": {
+  "hs_code": "8508.1190",
+  "name": "其他 8",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "钛矿砂": {
+  "hs_code": "2614.0000",
+  "name": "钛矿砂及其精矿 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "钛白粉": {
+  "hs_code": "3206.1119",
+  "name": "其他 6.5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "锆矿砂": {
+  "hs_code": "2615.1000",
+  "name": "锆矿砂及其精矿 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "氧化锆": {
+  "hs_code": "2825.6000",
+  "name": "锗的氧化物及二氧化锆 5",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "硅砂": {
+  "hs_code": "2505.1000",
+  "name": "硅砂及石英砂 3∆1",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "硅藻土": {
+  "hs_code": "2512.0010",
+  "name": "硅藻土 3",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "硅灰石": {
+  "hs_code": "2530.9091",
+  "name": "硅灰石 3",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "硅铁": {
+  "hs_code": "7202.2100",
+  "name": "按重量计含硅量55％以上 2",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "重组人胰岛素": {
+  "hs_code": "2937.1210",
+  "name": "重组人胰岛素及其盐 4∆0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "集装箱叉车": {
+  "hs_code": "8427.2010",
+  "name": "集装箱叉车 9",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "集装箱装卸桥": {
+  "hs_code": "8426.1942",
+  "name": "集装箱装卸桥 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "电子显微镜": {
+  "hs_code": "9012.1000",
+  "name": "显微镜，但光学显微镜除外；衍",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "钢琴零件": {
+  "hs_code": "9209.9100",
+  "name": "钢琴的零件、附件 10",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "猎枪子弹": {
+  "hs_code": "9306.2100",
+  "name": "猎枪子弹 13",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "猎枪零件": {
+  "hs_code": "9305.2000",
+  "name": "税目93.03的猎枪或步枪用 13",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "翻新轮胎": {
+  "hs_code": "4012.2010",
+  "name": "汽车用 25",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "电子皮带秤": {
+  "hs_code": "8423.2010",
+  "name": "电子皮带秤 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "木浆残余碱液": {
+  "hs_code": "3804.0000",
+  "name": "木浆残余碱液，不论是否浓缩、",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "复印机": {
+  "hs_code": "8443.3911",
+  "name": "将原件直接复印的（直接法） 0",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "火柴": {
+  "hs_code": "3605.0000",
+  "name": "火柴，但税目36.04的烟火制品除",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "轮船": {
+  "hs_code": "8901.1010",
+  "name": "机动船舶",
+  "confidence": 0.6,
+  "reason": "PRESET修复：主体词锁章+章内子目核验",
+  "basis": "2026进出口税则库核验",
+  "import_tariff": null,
+  "vat_rate": null,
+  "consumption_tax": null
+ },
+ "新鲜带毛整张牛皮": {
+  "hs_code": "4101.2019",
+  "name": "鲜、湿（包括盐渍）整张生牛皮",
+  "confidence": 0.9,
+  "reason": "15kg新鲜带毛整张牛皮为未鞣制的生牛皮（整张、单位面积≤2平米），归4101.2019；鞣制后才归4104皮革",
+  "basis": "依据：41.01生牛皮；子目4101.20整张面积≤2平米、其他2019",
+  "import_tariff": 0,
+  "vat_rate": 9,
+  "consumption_tax": 0
+ },
+ "带毛整张牛皮": {
+  "hs_code": "4101.2019",
+  "name": "鲜、湿（包括盐渍）整张生牛皮",
+  "confidence": 0.9,
+  "reason": "带毛整张牛皮为未鞣制生牛皮，归4101.2019（鞣制后归4104）",
+  "basis": "依据：41.01生牛皮；子目4101.20整张、其他2019",
+  "import_tariff": 0,
+  "vat_rate": 9,
+  "consumption_tax": 0
+ },
+ "罐装灭蚊剂": {
+  "hs_code": "3808.9119",
+  "name": "零售包装杀虫剂（其他）",
+  "confidence": 0.92,
+  "reason": "罐装灭蚊剂为零售包装气雾剂杀虫剂，归3808.9119（非蚊香/非消毒杀菌）",
+  "basis": "依据：38.08驱蚊杀虫剂；子目3808.91零售包装、其他119",
+  "import_tariff": 9,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "灭蚊剂": {
+  "hs_code": "3808.9119",
+  "name": "零售包装杀虫剂（其他）",
+  "confidence": 0.9,
+  "reason": "灭蚊剂为杀虫剂，零售装归3808.9119",
+  "basis": "依据：38.08杀虫剂；子目3808.91零售包装、其他119",
+  "import_tariff": 9,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "非洲鹅": {
+  "hs_code": "0105.9910",
+  "name": "改良种用其他家禽（鹅）",
+  "confidence": 0.9,
+  "reason": "非洲鹅为家禽（鹅），改良种用、2kg，归0105.9910家禽而非第1章马牛羊",
+  "basis": "依据：01.05家禽（鸡、鸭、鹅、火鸡）；子目0105.99其他、改良种用910",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "紧身胸衣": {
+  "hs_code": "6212.9090",
+  "name": "其他女式紧身胸衣/束腰服装",
+  "confidence": 0.9,
+  "reason": "针织棉制女式紧身胸衣为束腰/束身衣，非胸罩，归6212.9090（胸罩归6212.10）",
+  "basis": "依据：62.12胸罩、束腰带、紧身胸衣；子目6212.90其他、9090",
+  "import_tariff": 14,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "牛肚": {
+  "hs_code": "0504.0029",
+  "name": "鲜或冷的牛胃（牛肚）",
+  "confidence": 0.92,
+  "reason": "牛肚即牛的胃，属动物胃（肠膀胱胃），鲜冷归0504.0029，不归0206鲜冷冻肉杂碎",
+  "basis": "依据：05.04动物的肠、膀胱、胃；子目0504.00牛胃、鲜冷29",
+  "import_tariff": 5,
+  "vat_rate": 9,
+  "consumption_tax": 0
+ },
+ "肥皂盒": {
+  "hs_code": "3401.1910",
+  "name": "肥皂（零售成套：盒内装肥皂，按基本特征归类）",
+  "confidence": 0.9,
+  "reason": "塑料肥皂盒内装一块肥皂为零售成套货品，按基本特征肥皂归类，归3401.1910，不按塑料盒归3924",
+  "basis": "依据：归类总规则三(二)基本特征归类；34.01肥皂子目1910",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "表芯散件": {
+  "hs_code": "9110.1100",
+  "name": "未组装自动上弦钟表机芯（散件）",
+  "confidence": 0.9,
+  "reason": "自动上弦式表芯散件为未组装钟表机芯，归9110.1100；已组装完整表芯才归9108",
+  "basis": "依据：91.10未组装钟表机芯（散件）；子目9110.11自动上弦",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "车用机油": {
+  "hs_code": "3403.9900",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "全合成基础油加添加剂配制的发动机润滑剂，不以石油为基本成分",
+  "basis": "2026 税则核验：3403 润滑剂制品；子目 99 其他",
+  "import_tariff": 10.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "天然琥珀": {
+  "hs_code": "2530.9099",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "天然树脂化石，非宝石级",
+  "basis": "2026 税则核验：2530 其他矿物；宝石级归 7103",
+  "import_tariff": 3.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "防晒油": {
+  "hs_code": "3304.9900",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "防晒用护肤品，非唇用/眼用/指甲用",
+  "basis": "2026 税则核验：3304 按施用部位择子目",
+  "import_tariff": 1.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "石蕊试液": {
+  "hs_code": "3822.1900",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "化学实验用指示剂",
+  "basis": "2026 税则核验：3822 按用途择子目",
+  "import_tariff": 3.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "女士香水": {
+  "hs_code": "3303.0000",
+  "name": "香水及花露水",
+  "confidence": 0.95,
+  "reason": "香水本体，品牌性别只是修饰语",
+  "basis": "2026 税则核验：3303 单一子目",
+  "import_tariff": 3.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "变色硅胶": {
+  "hs_code": "3824.9999",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "加二氯化钴作湿度指示剂的硅胶，属化学制品",
+  "basis": "2026 税则核验：3824 其他化工产品，不按 2804 归元素",
+  "import_tariff": 6.5,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "捕鼠纸": {
+  "hs_code": "3808.9910",
+  "name": "零售包装",
+  "confidence": 0.95,
+  "reason": "灭鼠制品，零售包装",
+  "basis": "2026 税则核验：3808.99 零售包装",
+  "import_tariff": 9.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "航空煤油": {
+  "hs_code": "2710.1914",
+  "name": "其他航空煤油，包括石油及从",
+  "confidence": 0.95,
+  "reason": "石油基航空煤油；2026 版把航煤拆为生物与其他",
+  "basis": "2026 税则核验：2710.19：1913 生物航煤、1914 其他航煤",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "生物航空煤油": {
+  "hs_code": "2710.1913",
+  "name": "生物航空煤油",
+  "confidence": 0.95,
+  "reason": "生物基航空煤油",
+  "basis": "2026 税则核验：2710.1913",
+  "import_tariff": 9.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "节日烟花": {
+  "hs_code": "3604.1000",
+  "name": "烟花、爆竹",
+  "confidence": 0.95,
+  "reason": "节日用烟花",
+  "basis": "2026 税则核验：3604.10 烟花、爆竹",
+  "import_tariff": 6.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "免洗洗手液": {
+  "hs_code": "3808.9400",
+  "name": "消毒剂",
+  "confidence": 0.95,
+  "reason": "以酒精为主的免洗消毒洗手液",
+  "basis": "2026 税则核验：3808.94 消毒剂",
+  "import_tariff": 9.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "固体胶棒": {
+  "hs_code": "3506.1000",
+  "name": "适于作胶或粘合剂用的产品， 零",
+  "confidence": 0.95,
+  "reason": "零售包装、净重≤1kg 的粘合剂",
+  "basis": "2026 税则核验：3506.10",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "修正液": {
+  "hs_code": "3824.9920",
+  "name": "除墨剂、蜡纸改正液及类似品",
+  "confidence": 0.95,
+  "reason": "涂改液，属蜡纸改正液及类似品",
+  "basis": "2026 税则核验：3824.9920",
+  "import_tariff": 9.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "医用纱布": {
+  "hs_code": "3005.9010",
+  "name": "药棉、纱布、绷带",
+  "confidence": 0.95,
+  "reason": "医用纱布，不是橡皮膏",
+  "basis": "2026 税则核验：3005.90 其他；9010 药棉纱布绷带",
+  "import_tariff": 5.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "洗衣液": {
+  "hs_code": "3402.5090",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "零售包装有机表面活性剂洗涤剂",
+  "basis": "2026 税则 + 归类规则：3402.50 零售包装洗涤剂",
+  "import_tariff": 6.5,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "彩色胶卷": {
+  "hs_code": "3702.5410",
+  "name": "宽度为35毫米， 长度不超过2米 ①",
+  "confidence": 0.95,
+  "reason": "有齿孔、宽35mm、长不超2m",
+  "basis": "2026 税则 + 归类规则：3702.54",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "木质地板精油": {
+  "hs_code": "3405.2000",
+  "name": "保养木制家具、 地板或其他木制",
+  "confidence": 0.95,
+  "reason": "保养木器制剂",
+  "basis": "2026 税则 + 归类规则：3405.20",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "安乃近": {
+  "hs_code": "2933.1920",
+  "name": "安乃近",
+  "confidence": 0.95,
+  "reason": "安乃近原料药",
+  "basis": "2026 税则 + 归类规则：2933.19",
+  "import_tariff": 6.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "黄色颜料": {
+  "hs_code": "3206.4990",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "硫化镉与硫酸钡混合着色料",
+  "basis": "2026 税则 + 归类规则：3206.49",
+  "import_tariff": 6.5,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "感冒退热冲剂": {
+  "hs_code": "3004.9059",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "中药成方制剂",
+  "basis": "2026 税则 + 归类规则：3004.90",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "磷酸钙肥料": {
+  "hs_code": "2835.2600",
+  "name": "其他磷酸钙",
+  "confidence": 0.95,
+  "reason": "磷酸钙化合物",
+  "basis": "2026 税则 + 归类规则：2835.26",
+  "import_tariff": 5.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "核酸检测试剂盒": {
+  "hs_code": "3822.1900",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "诊断用试剂盒",
+  "basis": "2026 税则 + 归类规则：3822.19",
+  "import_tariff": 3.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "藤椅": {
+  "hs_code": "9401.5300",
+  "name": "藤制的",
+  "confidence": 0.95,
+  "reason": "藤制座具",
+  "basis": "2026 税则 + 归类规则：9401.53",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "浣熊毛皮": {
+  "hs_code": "4302.3090",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "已鞣并拼缝的毛皮片",
+  "basis": "2026 税则 + 归类规则：4302.30",
+  "import_tariff": 20.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "化妆箱": {
+  "hs_code": "4202.1900",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "带镜化妆箱按容器归类",
+  "basis": "2026 税则 + 归类规则：4202.19",
+  "import_tariff": 10.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "水貂皮": {
+  "hs_code": "4303.1020",
+  "name": "毛皮衣着附件",
+  "confidence": 0.95,
+  "reason": "毛皮衣着附件",
+  "basis": "2026 税则 + 归类规则：4303.10",
+  "import_tariff": 10.0,
+  "vat_rate": 13,
+  "consumption_tax": 0
+ },
+ "10千克包装的尿素": {
+  "hs_code": "3105.1000",
+  "name": "制成片及类似形状或每件毛重",
+  "confidence": 0.95,
+  "reason": "每件毛重不超过 10 千克的零售包装尿素",
+  "basis": "2026 税则 + 归类规则：第 31 章注 6：零售包装肥料归 3105；散装尿素归 3102",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "零售包装尿素": {
+  "hs_code": "3105.1000",
+  "name": "制成片及类似形状或每件毛重",
+  "confidence": 0.95,
+  "reason": "零售包装尿素",
+  "basis": "2026 税则 + 归类规则：第 31 章注 6",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "动物油鞣制": {
+  "hs_code": "4114.1000",
+  "name": "油鞣皮革 （包括结合鞣制的油鞣",
+  "confidence": 0.95,
+  "reason": "动物油鞣制的皮革",
+  "basis": "2026 税则 + 归类规则：4114 油鞣皮革专列品目",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "奶瓶奶嘴": {
+  "hs_code": "3924.9000",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "硅橡胶制奶瓶奶嘴",
+  "basis": "2026 税则 + 归类规则：3924.90 其他家用塑料制品；不按 2804 归元素硅",
+  "import_tariff": 6.5,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "端部边部槽榫": {
+  "hs_code": "4409.2210",
+  "name": "地板条（块）",
+  "confidence": 0.95,
+  "reason": "端部与边部做成槽榫的木地板条",
+  "basis": "2026 税则 + 归类规则：4409 一边或面制成连续形状的木料；2210 地板条",
+  "import_tariff": 4.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "黄牛皮": {
+  "hs_code": "4107.1110",
+  "name": "牛皮",
+  "confidence": 0.95,
+  "reason": "整张牛皮，鞣制后压纹、未剖层",
+  "basis": "2026 税则 + 归类规则：41 章已鞣皮革按种类与状态分；用途不改变归类",
+  "import_tariff": 6.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "牛皮纸制信封": {
+  "hs_code": "4817.1000",
+  "name": "信封",
+  "confidence": 0.95,
+  "reason": "纸制信封",
+  "basis": "2026 税则 + 归类规则：4817.10 信封",
+  "import_tariff": 5.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "德国发行的邮票": {
+  "hs_code": "9704.0010",
+  "name": "邮票",
+  "confidence": 0.95,
+  "reason": "外国发行、未使用的邮票（收藏品）",
+  "basis": "2026 税则 + 归类规则：9704 收邮票等收藏品；4907 仅本国新发行",
+  "import_tariff": 4.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "竹制衣架": {
+  "hs_code": "4421.1000",
+  "name": "衣架",
+  "confidence": 0.95,
+  "reason": "木/竹制衣架",
+  "basis": "2026 税则 + 归类规则：4421.10 衣架",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "圆形滤纸": {
+  "hs_code": "4823.2000",
+  "name": "滤纸及纸板",
+  "confidence": 0.95,
+  "reason": "圆形滤纸",
+  "basis": "2026 税则 + 归类规则：4823.20 滤纸及纸板",
+  "import_tariff": 6.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "玉米皮": {
+  "hs_code": "4602.1920",
+  "name": "玉米皮制的",
+  "confidence": 0.95,
+  "reason": "玉米皮编结的手提包",
+  "basis": "2026 税则 + 归类规则：4602 编结材料制品",
+  "import_tariff": 7.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "生料带": {
+  "hs_code": "3920.9910",
+  "name": "聚四氟乙烯制",
+  "confidence": 0.95,
+  "reason": "聚四氟乙烯带状制品",
+  "basis": "2026 税则 + 归类规则：3920.99；9910 聚四氟乙烯制",
+  "import_tariff": 6.5,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "装订成册": {
+  "hs_code": "4901.9900",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "装订成册的报纸",
+  "basis": "2026 税则 + 归类规则：4901 书籍报刊类",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "鼠标垫": {
+  "hs_code": "4016.1090",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "海绵橡胶制鼠标垫",
+  "basis": "2026 税则 + 归类规则：4016 其他硫化橡胶制品",
+  "import_tariff": 15.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "白柳桉": {
+  "hs_code": "4412.5100",
+  "name": "至少有一表层是热带木",
+  "confidence": 0.95,
+  "reason": "表层为白柳桉木的胶合板",
+  "basis": "2026 税则 + 归类规则：4412.51 至少一表层是热带木",
+  "import_tariff": 6.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "松木炭": {
+  "hs_code": "4402.9000",
+  "name": "其他",
+  "confidence": 0.95,
+  "reason": "木炭",
+  "basis": "2026 税则 + 归类规则：4402 木炭",
+  "import_tariff": 6.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "牵狗绳": {
+  "hs_code": "4201.0000",
+  "name": "各种材料制成的鞍具及挽具（包",
+  "confidence": 0.95,
+  "reason": "鞍具及挽具（含牵狗绳）",
+  "basis": "2026 税则 + 归类规则：4201",
+  "import_tariff": 0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "机械方法联合制的竹浆": {
+  "hs_code": "4706.3000",
+  "name": "其他，竹浆",
+  "confidence": 0.95,
+  "reason": "化学与机械联合制浆法制的竹浆",
+  "basis": "2026 税则 + 归类规则：4706 其他纤维浆；4705 只收木浆",
+  "import_tariff": 0.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "浸渍焦油": {
+  "hs_code": "4811.1000",
+  "name": "焦油纸及纸板、沥青纸及纸板",
+  "confidence": 0.95,
+  "reason": "浸渍焦油的纸或纸板",
+  "basis": "2026 税则 + 归类规则：4811.10 焦油纸及纸板、沥青纸及纸板",
+  "import_tariff": 6.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ },
+ "焦油纸": {
+  "hs_code": "4811.1000",
+  "name": "焦油纸及纸板、沥青纸及纸板",
+  "confidence": 0.95,
+  "reason": "焦油浸渍的纸及纸板",
+  "basis": "2026 税则 + 归类规则：4811.10",
+  "import_tariff": 6.0,
+  "vat_rate": 13,
+  "consumption_tax": 0,
+  "allow_embedded": true
+ }
 }
